@@ -1,0 +1,15 @@
+# Data acquisition conventions (shared by all pull scripts)
+
+Root: `/home/user/stars-web-scrape/market_study` (call it `$ROOT`).
+
+1. **Never fabricate.** Never type a data value from memory. Every value comes from a downloaded file, or from a published figure quoted verbatim with its URL (stored in `data/raw/<source>/quoted_figures.csv`: `source,url,retrieved_utc,geography,period,metric,value,units,verbatim_quote`). If something can't be retrieved, write it in the gaps file.
+2. **Raw files are immutable.** Save downloads byte-for-byte in `data/raw/<source>/`. Caching: skip the download if the file exists, unless `--refresh` is passed.
+3. **Scripts.** Write a reproducible Python script in `code/` (e.g. `code/01a_pull_fred.py`), using `requests` with `User-Agent: Mozilla/5.0 (housing-research)`, timeout=180, 4 retries with exponential backoff, and sequential polite pacing (~1 s). Log every request (url, status, bytes, utc time) to `data/raw/_logs/<agent>.log`. Run Python that parses downloaded files with `python3 -I code/<script>.py` (do not run from inside data/raw).
+4. **Tidy output.** Write `data/clean/<prefix>_*.parquet` (plus a CSV twin) in **long format**, with columns:
+   `date` (timestamp; month-start for monthly data, quarter-start for quarterly, the week date for weekly), `freq` (W/M/Q/A), `geo_level` (nation/state/metro/county/zip/city), `geo` (e.g. "United States", "California", "Orange County, CA", "92688"), `source` (e.g. FRED, Redfin, Realtor.com, Zillow, CAR, Census, FHFA, NYFed), `series` (snake_case, source-prefixed when ambiguous, e.g. `rdc_active_listing_count`), `value` (float), `units`, `sa` (SA/NSA), `vintage` (pull date).
+   Do not splice sources. Do not seasonally adjust (the lead does that).
+5. **Sources log.** Write `data/sources_log_<prefix>.csv` with columns: `source,series_id,description,url_or_endpoint,pull_date_utc,frequency,units,sa,geography,coverage_start,coverage_end,raw_file,notes`. Write one row per series (or per file family, for wide files).
+6. **Definitions.** Write `data/dict_<prefix>.md` covering how the source defines each metric (active listing, DOM, pending, sale-to-list, price cut, etc.) with a link to the methodology page.
+7. **Gaps.** Write `data/gaps_<prefix>.md` listing what was requested but not obtained, why, and the substitute used.
+8. **Network.** The sandbox allows only: fred.stlouisfed.org (slow; use timeout 180), files.zillowstatic.com, www.redfin.com, www.census.gov, www.fhfa.gov, download.bls.gov, www.car.org, shillerdata.com, www.newyorkfed.org, www.nar.realtor, www.freddiemac.com, www.fanniemae.com, www.federalreserve.gov, www.attomdata.com, www.cotality.com, www.zillow.com, www.mba.org, www.huduser.gov, econdata.s3-us-west-2.amazonaws.com (Realtor.com), *.amazonaws.com, *.googleapis.com, github/raw.githubusercontent.com, PyPI. Any other host gets a proxy 403. For pages on other hosts, use the WebSearch tool or the web-fetch agent and record figures in quoted_figures.csv. Don't hammer hosts. If a host keeps failing, log it as a gap and move on.
+9. **Licensing.** Public data only. No listing-level or personal data.
