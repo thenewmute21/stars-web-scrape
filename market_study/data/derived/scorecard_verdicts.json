@@ -1,0 +1,373 @@
+{
+ "national": {
+  "dimensions": {
+   "Liquidity": {
+    "weight": 0.3,
+    "metrics_compared": 4,
+    "worse": 0,
+    "h1_holds": false,
+    "confidence": "high"
+   },
+   "Pricing power": {
+    "weight": 0.25,
+    "metrics_compared": 3,
+    "worse": 0,
+    "h1_holds": false,
+    "confidence": "high"
+   },
+   "Supply imbalance": {
+    "weight": 0.25,
+    "metrics_compared": 1,
+    "worse": 1,
+    "h1_holds": true,
+    "confidence": "low"
+   },
+   "Financial stress": {
+    "weight": 0.2,
+    "metrics_compared": 4,
+    "worse": 0,
+    "h1_holds": false,
+    "confidence": "high"
+   }
+  },
+  "weight_covered": 1.0,
+  "weight_worse": 0.25,
+  "verdict": "Partially proved",
+  "falsification": {
+   "months_supply_worse": false,
+   "dom_worse": false,
+   "distress_worse": false,
+   "h1_falsified": true
+  }
+ },
+ "socal": {
+  "Southern California (C.A.R. region)": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 0,
+     "worse": 0,
+     "h1_holds": null,
+     "confidence": "n/a"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 0.75,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "Los Angeles County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 1.0,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "Orange County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 1.0,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "San Diego County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 1.0,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "Riverside County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 1.0,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "San Bernardino County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 1,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "low"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 1.0,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "Ventura County, CA": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 3,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 0,
+     "worse": 0,
+     "h1_holds": null,
+     "confidence": "n/a"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 0.75,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  },
+  "California": {
+   "dimensions": {
+    "Liquidity": {
+     "weight": 0.3,
+     "metrics_compared": 4,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Pricing power": {
+     "weight": 0.25,
+     "metrics_compared": 4,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    },
+    "Supply imbalance": {
+     "weight": 0.25,
+     "metrics_compared": 0,
+     "worse": 0,
+     "h1_holds": null,
+     "confidence": "n/a"
+    },
+    "Financial stress": {
+     "weight": 0.2,
+     "metrics_compared": 2,
+     "worse": 0,
+     "h1_holds": false,
+     "confidence": "high"
+    }
+   },
+   "weight_covered": 0.75,
+   "weight_worse": 0,
+   "verdict": "Disproved",
+   "falsification": {
+    "months_supply_worse": false,
+    "dom_worse": false,
+    "distress_worse": false,
+    "h1_falsified": true
+   }
+  }
+ }
+}

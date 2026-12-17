@@ -1,0 +1,750 @@
+{
+ "national": {
+  "sai_equal": {
+   "series": "sai_equal",
+   "latest_month": "2026-10-01",
+   "today_3mo": -0.5149614349400976,
+   "w2008_min_3mo": -1.7323828753394481,
+   "w2008_min_month": "2008-10-01",
+   "pctile_from_bottom": 16.97674418604651,
+   "min_ever": -1.7847671882820588,
+   "min_ever_month": "2008-10-01",
+   "today_below_2008": false
+  },
+  "sai_pca": {
+   "series": "sai_pca",
+   "latest_month": "2026-10-01",
+   "today_3mo": -0.5864902485554548,
+   "w2008_min_3mo": -2.806585882066338,
+   "w2008_min_month": "2009-03-01",
+   "pctile_from_bottom": 17.674418604651162,
+   "min_ever": -2.8978249592991583,
+   "min_ever_month": "2009-01-01",
+   "today_below_2008": false
+  },
+  "sai_rank": {
+   "series": "sai_rank",
+   "latest_month": "2026-10-01",
+   "today_3mo": -17.088268016078093,
+   "w2008_min_3mo": -37.64911714039621,
+   "w2008_min_month": "2008-08-01",
+   "pctile_from_bottom": 22.790697674418606,
+   "min_ever": -40.00080749354005,
+   "min_ever_month": "1991-01-01",
+   "today_below_2008": false
+  },
+  "sai_equal_with_distress": {
+   "series": "sai_equal_with_distress",
+   "latest_month": "2026-07-01",
+   "today_3mo": -0.1636916520168706,
+   "w2008_min_3mo": -1.6103076321244039,
+   "w2008_min_month": "2009-03-01",
+   "pctile_from_bottom": 24.59016393442623,
+   "min_ever": -1.65502057561398,
+   "min_ever_month": "2009-01-01",
+   "today_below_2008": false
+  }
+ },
+ "national_lenses": {
+  "supply_demand": {
+   "series": "supply_demand",
+   "latest_month": "2026-10-01",
+   "today_3mo": -1.371079470780589,
+   "w2008_min_3mo": -2.570703451309364,
+   "w2008_min_month": "2008-12-01",
+   "pctile_from_bottom": 8.837209302325581,
+   "min_ever": -2.623721812139909,
+   "min_ever_month": "2008-10-01",
+   "today_below_2008": false
+  },
+  "speed_liquidity": {
+   "series": "speed_liquidity",
+   "latest_month": "2026-10-01",
+   "today_3mo": 0.4198350349226354,
+   "w2008_min_3mo": -2.941816997763359,
+   "w2008_min_month": "2010-02-01",
+   "pctile_from_bottom": 65.34883720930232,
+   "min_ever": -3.0476206498638474,
+   "min_ever_month": "2010-05-01",
+   "today_below_2008": false
+  },
+  "pricing": {
+   "series": "pricing",
+   "latest_month": "2026-10-01",
+   "today_3mo": -0.502823153151481,
+   "w2008_min_3mo": -2.684380566782849,
+   "w2008_min_month": "2009-03-01",
+   "pctile_from_bottom": 26.27906976744186,
+   "min_ever": -2.701243702097103,
+   "min_ever_month": "2009-02-01",
+   "today_below_2008": false
+  },
+  "affordability": {
+   "series": "affordability",
+   "latest_month": "2026-12-01",
+   "today_3mo": -0.7783822298034752,
+   "w2008_min_3mo": -0.9429844881982673,
+   "w2008_min_month": "2007-08-01",
+   "pctile_from_bottom": 21.99074074074074,
+   "min_ever": -1.8008264547968538,
+   "min_ever_month": "2023-10-01",
+   "today_below_2008": false
+  },
+  "lens_distress": {
+   "series": "lens_distress",
+   "latest_month": "2026-07-01",
+   "today_3mo": 0.6653575833799583,
+   "w2008_min_3mo": -2.7560165120056683,
+   "w2008_min_month": "2010-03-01",
+   "pctile_from_bottom": 80.79625292740047,
+   "min_ever": -2.7560165120056683,
+   "min_ever_month": "2010-01-01",
+   "today_below_2008": false
+  }
+ },
+ "national_pca_weights": {
+  "supply_demand": 0.337,
+  "speed_liquidity": 0.341,
+  "pricing": 0.347,
+  "affordability": -0.024
+ },
+ "national_pca_var_explained": 0.5981793824491592,
+ "national_extended_2012": {
+  "sai_equal": {
+   "series": "sai_equal",
+   "latest_month": "2026-11-01",
+   "today_3mo": -0.9424293143427462,
+   "w2008_min_3mo": null,
+   "w2008_min_month": null,
+   "pctile_from_bottom": 1.6853932584269662,
+   "min_ever": -1.0498665102308786,
+   "min_ever_month": "2026-11-01",
+   "today_below_2008": null
+  },
+  "sai_pca": {
+   "series": "sai_pca",
+   "latest_month": "2026-11-01",
+   "today_3mo": -0.918742971268479,
+   "w2008_min_3mo": null,
+   "w2008_min_month": null,
+   "pctile_from_bottom": 7.303370786516854,
+   "min_ever": -2.0624618400534467,
+   "min_ever_month": "2012-03-01",
+   "today_below_2008": null
+  },
+  "sai_rank": {
+   "series": "sai_rank",
+   "latest_month": "2026-11-01",
+   "today_3mo": -36.9928650639215,
+   "w2008_min_3mo": null,
+   "w2008_min_month": null,
+   "pctile_from_bottom": 0.5617977528089888,
+   "min_ever": -39.751898813633794,
+   "min_ever_month": "2026-11-01",
+   "today_below_2008": null
+  }
+ },
+ "national_extended_pca_weights": {
+  "supply_demand": 0.367,
+  "speed_liquidity": 0.334,
+  "pricing": 0.298,
+  "affordability": 0.001
+ },
+ "socal": {
+  "Los Angeles County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.17990031098695436,
+    "w2008_min_3mo": -1.647974859102785,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 28.708133971291865,
+    "min_ever": -1.7786838967497882,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.11034262696962314,
+    "w2008_min_3mo": -2.147804208416005,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 28.4688995215311,
+    "min_ever": -2.373250210039312,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -12.843567251461991,
+    "w2008_min_3mo": -41.095826687931954,
+    "w2008_min_month": "2008-01-01",
+    "pctile_from_bottom": 25.358851674641148,
+    "min_ever": -42.78537252221463,
+    "min_ever_month": "2007-12-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.41553556577000395,
+    "w2008_min_3mo": -3.450627781938499,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 51.43540669856459,
+    "min_ever": -3.975039913567401,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.021916679827679437,
+    "w2008_min_3mo": -1.563691924576867,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 44.49760765550239,
+    "min_ever": -1.9172981404232092,
+    "min_ever_month": "1993-02-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.4657257225782634,
+    "w2008_min_3mo": -3.5243738025217226,
+    "w2008_min_month": "2008-10-01",
+    "pctile_from_bottom": 28.708133971291865,
+    "min_ever": -3.582187553733964,
+    "min_ever_month": "2008-09-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -0.8717275069202938,
+    "w2008_min_3mo": -1.1527958673344745,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 14.285714285714285,
+    "min_ever": -1.3850455583802543,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": false
+   },
+   "pca_weights": {
+    "supply_demand": 0.338,
+    "speed_liquidity": 0.291,
+    "pricing": 0.205,
+    "affordability": 0.166
+   }
+  },
+  "Orange County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.0027494246450912216,
+    "w2008_min_3mo": -1.5086271094015782,
+    "w2008_min_month": "2008-01-01",
+    "pctile_from_bottom": 39.08872901678657,
+    "min_ever": -1.6946856061562117,
+    "min_ever_month": "1995-04-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.2956713470498743,
+    "w2008_min_3mo": -2.1207043699485486,
+    "w2008_min_month": "2008-01-01",
+    "pctile_from_bottom": 56.35491606714629,
+    "min_ever": -2.564926958045523,
+    "min_ever_month": "1995-04-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -2.791108193417926,
+    "w2008_min_3mo": -40.974821646442244,
+    "w2008_min_month": "2008-01-01",
+    "pctile_from_bottom": 39.328537170263786,
+    "min_ever": -41.82642471122214,
+    "min_ever_month": "2007-12-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.6483553823890417,
+    "w2008_min_3mo": -2.7075008778224814,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 68.10551558752998,
+    "min_ever": -4.783765837023422,
+    "min_ever_month": "1995-04-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.2365675604691578,
+    "w2008_min_3mo": -1.8261360922360204,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 61.72248803827751,
+    "min_ever": -1.884888704355074,
+    "min_ever_month": "2007-11-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.18259747731059708,
+    "w2008_min_3mo": -3.2884234445789935,
+    "w2008_min_month": "2008-11-01",
+    "pctile_from_bottom": 40.430622009569376,
+    "min_ever": -3.299499616215847,
+    "min_ever_month": "2008-10-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -0.8717275069202938,
+    "w2008_min_3mo": -0.9369345191801125,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 7.380952380952381,
+    "min_ever": -1.2420609241172549,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": false
+   },
+   "pca_weights": {
+    "supply_demand": 0.378,
+    "speed_liquidity": 0.322,
+    "pricing": 0.299,
+    "affordability": 0.001
+   }
+  },
+  "San Diego County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.0012547722262798526,
+    "w2008_min_3mo": -1.5921796343748513,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 40.19138755980861,
+    "min_ever": -1.7220836715810552,
+    "min_ever_month": "2007-12-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.13261374068321113,
+    "w2008_min_3mo": -2.1350436224498823,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 47.60765550239234,
+    "min_ever": -2.313264542686335,
+    "min_ever_month": "1995-04-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -3.1951089845826695,
+    "w2008_min_3mo": -41.98754461912356,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 37.55980861244019,
+    "min_ever": -43.13083845978583,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.7730666178435525,
+    "w2008_min_3mo": -2.9019314351279264,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 76.79425837320574,
+    "min_ever": -3.439557426398144,
+    "min_ever_month": "1995-04-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.008101102620885814,
+    "w2008_min_3mo": -1.587000168040156,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 42.3444976076555,
+    "min_ever": -2.3388990448117943,
+    "min_ever_month": "1995-01-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.07865683716054882,
+    "w2008_min_3mo": -3.638663127533144,
+    "w2008_min_month": "2008-10-01",
+    "pctile_from_bottom": 44.73684210526316,
+    "min_ever": -3.6697827676342767,
+    "min_ever_month": "2008-08-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -0.8717275069202938,
+    "w2008_min_3mo": -1.0451188646623544,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 11.904761904761903,
+    "min_ever": -1.2964133332731875,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": false
+   },
+   "pca_weights": {
+    "supply_demand": 0.343,
+    "speed_liquidity": 0.332,
+    "pricing": 0.211,
+    "affordability": 0.113
+   }
+  },
+  "Riverside County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.44047751784489847,
+    "w2008_min_3mo": -2.5229260883050912,
+    "w2008_min_month": "2007-10-01",
+    "pctile_from_bottom": 12.290502793296088,
+    "min_ever": -2.6999225899957544,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.30914533104191905,
+    "w2008_min_3mo": -3.573998124875081,
+    "w2008_min_month": "2007-10-01",
+    "pctile_from_bottom": 18.156424581005588,
+    "min_ever": -3.840809465157679,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -23.43394372025657,
+    "w2008_min_3mo": -45.21428201944963,
+    "w2008_min_month": "2007-09-01",
+    "pctile_from_bottom": 10.335195530726256,
+    "min_ever": -45.5431409062694,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.08847915431413883,
+    "w2008_min_3mo": -6.149385763758024,
+    "w2008_min_month": "2007-10-01",
+    "pctile_from_bottom": 43.575418994413404,
+    "min_ever": -6.852001615564886,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.31413469554185275,
+    "w2008_min_3mo": -2.003250276113118,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 32.122905027932966,
+    "min_ever": -2.1570355742953766,
+    "min_ever_month": "2007-08-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.523362753010766,
+    "w2008_min_3mo": -3.3378282099991714,
+    "w2008_min_month": "2008-10-01",
+    "pctile_from_bottom": 17.877094972067038,
+    "min_ever": -3.3814952007564494,
+    "min_ever_month": "2008-09-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -1.2136926103163421,
+    "w2008_min_3mo": -1.0897689688901027,
+    "w2008_min_month": "2007-09-01",
+    "pctile_from_bottom": 2.2222222222222223,
+    "min_ever": -1.47026102586277,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": true
+   },
+   "pca_weights": {
+    "supply_demand": 0.394,
+    "speed_liquidity": 0.324,
+    "pricing": 0.204,
+    "affordability": 0.078
+   }
+  },
+  "San Bernardino County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.4155495187355724,
+    "w2008_min_3mo": -2.574090236539426,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 13.005780346820808,
+    "min_ever": -2.8347983005996746,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.31099088828008264,
+    "w2008_min_3mo": -3.4977521204334185,
+    "w2008_min_month": "2007-10-01",
+    "pctile_from_bottom": 15.31791907514451,
+    "min_ever": -3.8939660699032976,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -24.46279870661972,
+    "w2008_min_3mo": -44.61788253272207,
+    "w2008_min_month": "2007-09-01",
+    "pctile_from_bottom": 9.826589595375722,
+    "min_ever": -44.886137133745265,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.2082161000627701,
+    "w2008_min_3mo": -5.674348484628877,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 15.028901734104046,
+    "min_ever": -6.571617086079048,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.10767475007637763,
+    "w2008_min_3mo": -2.409555505948512,
+    "w2008_min_month": "2007-10-01",
+    "pctile_from_bottom": 40.7514450867052,
+    "min_ever": -2.495966065565892,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.2602309525832582,
+    "w2008_min_3mo": -3.0718011824734073,
+    "w2008_min_month": "2009-05-01",
+    "pctile_from_bottom": 33.52601156069364,
+    "min_ever": -3.0872637787877086,
+    "min_ever_month": "2009-05-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -1.291252747982728,
+    "w2008_min_3mo": -1.0982487196514414,
+    "w2008_min_month": "2007-09-01",
+    "pctile_from_bottom": 1.4367816091954022,
+    "min_ever": -1.560572841516525,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": true
+   },
+   "pca_weights": {
+    "supply_demand": 0.368,
+    "speed_liquidity": 0.307,
+    "pricing": 0.225,
+    "affordability": 0.101
+   }
+  },
+  "Ventura County, CA": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.16435443104990402,
+    "w2008_min_3mo": -1.3427722577023598,
+    "w2008_min_month": "2008-07-01",
+    "pctile_from_bottom": 30.917874396135264,
+    "min_ever": -2.4477212155827415,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.1959368180896631,
+    "w2008_min_3mo": -1.983670935767474,
+    "w2008_min_month": "2008-06-01",
+    "pctile_from_bottom": 57.00483091787439,
+    "min_ever": -4.113938290455746,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -7.386245312446686,
+    "w2008_min_3mo": -31.244979488686585,
+    "w2008_min_month": "2008-06-01",
+    "pctile_from_bottom": 31.642512077294686,
+    "min_ever": -38.841615732348004,
+    "min_ever_month": "1992-06-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.4257315505740078,
+    "w2008_min_3mo": -1.7404081695499147,
+    "w2008_min_month": "2008-07-01",
+    "pctile_from_bottom": 65.70048309178745,
+    "min_ever": -6.860608852820474,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.18371134566533312,
+    "w2008_min_3mo": -1.672460163281869,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 60.526315789473685,
+    "min_ever": -1.8097713660417165,
+    "min_ever_month": "1992-08-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.5755328534717198,
+    "w2008_min_3mo": -3.5787983107100114,
+    "w2008_min_month": "2009-01-01",
+    "pctile_from_bottom": 23.205741626794257,
+    "min_ever": -3.6570085859889967,
+    "min_ever_month": "2009-01-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -0.8717275069202938,
+    "w2008_min_3mo": -1.1075191743238373,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 13.095238095238097,
+    "min_ever": -1.3231693394677944,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": false
+   },
+   "pca_weights": {
+    "supply_demand": 0.435,
+    "speed_liquidity": 0.35,
+    "pricing": 0.337,
+    "affordability": -0.122
+   }
+  },
+  "California": {
+   "sai_equal": {
+    "series": "sai_equal",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.13752580089920194,
+    "w2008_min_3mo": -1.7320500470764275,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 30.861244019138756,
+    "min_ever": -1.8101832157420508,
+    "min_ever_month": "2007-12-01",
+    "today_below_2008": false
+   },
+   "sai_pca": {
+    "series": "sai_pca",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.014728388096431006,
+    "w2008_min_3mo": -2.259951045755369,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 34.44976076555024,
+    "min_ever": -2.3246126683562074,
+    "min_ever_month": "2007-12-01",
+    "today_below_2008": false
+   },
+   "sai_rank": {
+    "series": "sai_rank",
+    "latest_month": "2026-10-01",
+    "today_3mo": -11.190191387559807,
+    "w2008_min_3mo": -43.02498670919724,
+    "w2008_min_month": "2007-12-01",
+    "pctile_from_bottom": 27.751196172248804,
+    "min_ever": -43.4438368648895,
+    "min_ever_month": "2007-11-01",
+    "today_below_2008": false
+   },
+   "supply_demand": {
+    "series": "supply_demand",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.45221074987589566,
+    "w2008_min_3mo": -3.426747153575351,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 52.63157894736842,
+    "min_ever": -3.7002284721533254,
+    "min_ever_month": "2007-09-01",
+    "today_below_2008": false
+   },
+   "speed_liquidity": {
+    "series": "speed_liquidity",
+    "latest_month": "2026-10-01",
+    "today_3mo": 0.15007460300469036,
+    "w2008_min_3mo": -1.74118827337052,
+    "w2008_min_month": "2007-11-01",
+    "pctile_from_bottom": 52.87081339712919,
+    "min_ever": -1.786445583414244,
+    "min_ever_month": "2007-10-01",
+    "today_below_2008": false
+   },
+   "pricing": {
+    "series": "pricing",
+    "latest_month": "2026-10-01",
+    "today_3mo": -0.4610607895101566,
+    "w2008_min_3mo": -3.6755834785840005,
+    "w2008_min_month": "2008-10-01",
+    "pctile_from_bottom": 26.555023923444978,
+    "min_ever": -3.724853176418369,
+    "min_ever_month": "2008-09-01",
+    "today_below_2008": false
+   },
+   "affordability": {
+    "series": "affordability",
+    "latest_month": "2026-12-01",
+    "today_3mo": -0.8717275069202938,
+    "w2008_min_3mo": -1.164891514681653,
+    "w2008_min_month": "2007-08-01",
+    "pctile_from_bottom": 12.857142857142856,
+    "min_ever": -1.2964664547411757,
+    "min_ever_month": "2023-10-01",
+    "today_below_2008": false
+   },
+   "pca_weights": {
+    "supply_demand": 0.341,
+    "speed_liquidity": 0.304,
+    "pricing": 0.212,
+    "affordability": 0.144
+   }
+  }
+ }
+}

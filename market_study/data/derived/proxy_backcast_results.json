@@ -1,0 +1,504 @@
+{
+ "national": {
+  "active_to_pending": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 167,
+     "r2": 0.4632126307795249,
+     "rmse": 16.57380329456786,
+     "cv_rmse": 22.779759529178445,
+     "slope": 67.74543956989162,
+     "resid_trend_pp_per_yr": 3.450825303054585,
+     "x_min": 2.3730959216938747,
+     "x_max": 5.803792217790373
+    },
+    "linear": {
+     "form": "linear",
+     "n": 167,
+     "r2": 0.4080330252691672,
+     "rmse": 17.404829582790246,
+     "cv_rmse": 25.5469821077282,
+     "slope": 16.342399935461795,
+     "resid_trend_pp_per_yr": 3.503040616804542,
+     "x_min": 2.3730959216938747,
+     "x_max": 5.803792217790373
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 167,
+     "r2": 0.5035945805744293,
+     "rmse": 15.938200766268848,
+     "cv_rmse": 20.989768062121083,
+     "slope": 260.04122736498675,
+     "resid_trend_pp_per_yr": 3.31917238045951,
+     "x_min": 2.3730959216938747,
+     "x_max": 5.803792217790373
+    }
+   },
+   "lag": {
+    "best_shift_months": -5,
+    "corr": 0.6604990190576818,
+    "note": "positive shift = predictor leads the gap"
+   }
+  },
+  "months_supply": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 167,
+     "r2": 0.4463987099249158,
+     "rmse": 16.83137448401466,
+     "cv_rmse": 22.103584926164334,
+     "slope": 48.0552874773813,
+     "resid_trend_pp_per_yr": 3.3764780956947815,
+     "x_min": 1.5,
+     "x_max": 5.5
+    },
+    "linear": {
+     "form": "linear",
+     "n": 167,
+     "r2": 0.37481695257278513,
+     "rmse": 17.88646975839404,
+     "cv_rmse": 25.17264556523294,
+     "slope": 13.429495472451162,
+     "resid_trend_pp_per_yr": 3.4747590355836975,
+     "x_min": 1.5,
+     "x_max": 5.5
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 167,
+     "r2": 0.48524321618055677,
+     "rmse": 16.230132876392332,
+     "cv_rmse": 20.549921477884258,
+     "slope": 146.72118165470002,
+     "resid_trend_pp_per_yr": 3.1259627844338995,
+     "x_min": 1.5,
+     "x_max": 5.5
+    }
+   },
+   "lag": {
+    "best_shift_months": -6,
+    "corr": 0.6589884023127781,
+    "note": "positive shift = predictor leads the gap"
+   }
+  },
+  "newhome_months_supply": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 166,
+     "r2": 0.25400015845309465,
+     "rmse": 19.120580509039655,
+     "cv_rmse": 28.36996421302852,
+     "slope": 42.387993190373976,
+     "resid_trend_pp_per_yr": -0.7153438551341478,
+     "x_min": 3.3,
+     "x_max": 10.3,
+     "pred_2008_window_worst3": 35.093923331733656,
+     "pred_latest": 19.373086170788877
+    },
+    "linear": {
+     "form": "linear",
+     "n": 166,
+     "r2": 0.25332568978350045,
+     "rmse": 19.12922214552643,
+     "cv_rmse": 28.868888419293054,
+     "slope": 6.540038269059074,
+     "resid_trend_pp_per_yr": -0.7971831760666486,
+     "x_min": 3.3,
+     "x_max": 10.3,
+     "pred_2008_window_worst3": 42.47427006642035,
+     "pred_latest": 18.93013229780769
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 166,
+     "r2": 0.24762432967282888,
+     "rmse": 19.202115495503712,
+     "cv_rmse": 27.637358077246176,
+     "slope": 252.29695988695295,
+     "resid_trend_pp_per_yr": -0.5268239735996404,
+     "x_min": 3.3,
+     "x_max": 10.3,
+     "pred_2008_window_worst3": 28.887420539365653,
+     "pred_latest": 19.12960229538473
+    }
+   },
+   "lag": {
+    "best_shift_months": 6,
+    "corr": 0.5729900706944445,
+    "note": "positive shift = predictor leads the gap"
+   },
+   "nh_ms_2008_window_max": 12.2,
+   "nh_ms_latest": 8.0,
+   "nh_ms_fit_max": 10.3
+  },
+  "residual_by_year": {
+   "2013": -20.2,
+   "2014": -7.0,
+   "2015": -10.1,
+   "2016": -14.4,
+   "2017": -11.1,
+   "2018": -6.1,
+   "2019": -0.4,
+   "2020": -8.0,
+   "2021": -9.3,
+   "2022": -0.7,
+   "2023": 6.4,
+   "2024": 14.8,
+   "2025": 29.7,
+   "2026": 39.5
+  },
+  "backcast": "pending: NAR history file not present"
+ },
+ "socal": {
+  "Los Angeles, CA metro area": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 130,
+     "r2": 0.3458065274265436,
+     "rmse": 24.719843762271577,
+     "cv_rmse": 31.7477170607757,
+     "slope": 66.93579845718016,
+     "resid_trend_pp_per_yr": 6.517344298826723,
+     "x_min": 1.3,
+     "x_max": 5.1
+    },
+    "linear": {
+     "form": "linear",
+     "n": 130,
+     "r2": 0.340673092728245,
+     "rmse": 24.816642141066986,
+     "cv_rmse": 32.29707742110334,
+     "slope": 23.518862405625363,
+     "resid_trend_pp_per_yr": 6.495113314354256,
+     "x_min": 1.3,
+     "x_max": 5.1
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 130,
+     "r2": 0.3281586515443452,
+     "rmse": 25.051052825970068,
+     "cv_rmse": 31.728696025914267,
+     "slope": 167.5342389418741,
+     "resid_trend_pp_per_yr": 6.538383086058325,
+     "x_min": 1.3,
+     "x_max": 5.1
+    }
+   },
+   "lag": {
+    "best_shift_months": -1,
+    "corr": 0.5491381287415971,
+    "note": "positive shift = predictor leads the gap"
+   },
+   "fit_window_uii_range": [
+    1.3,
+    5.1
+   ],
+   "latest_published": {
+    "month": "2026-11-01",
+    "value": 64.84
+   },
+   "latest_uii": {
+    "month": "2026-10-01",
+    "value": 4.1
+   },
+   "backcast_2007_2011_peak": {
+    "month": "2007-09-01",
+    "uii": 19.660764872521245,
+    "mean": 196.79760962097205,
+    "lo80": 23.2578192574816,
+    "hi80": 471.4030326669753,
+    "extrapolated": true
+   },
+   "backcast_1990_1996_peak": {
+    "month": "1991-02-01",
+    "uii": 27.93095238095238,
+    "mean": 255.95786785356677,
+    "lo80": 14.169938835816218,
+    "hi80": 677.4034300247
+   },
+   "uii_start": "1990-01-01",
+   "uii_peak_2007_2011": {
+    "month": "2007-09-01",
+    "value": 19.660764872521245
+   },
+   "uii_latest_vs_2008_peak_ratio": 0.20853715644249127,
+   "conservative_inverse_2008_window": {
+    "worst_3mo_end": "2007-12-01",
+    "mean": 63.83622958840837,
+    "lo80": 28.253638598563356,
+    "hi80": 99.41882057825339,
+    "p_2008_window_gap_exceeds_latest_published": 0.48558001578075594,
+    "per_form_mean_at_month": {
+     "log": 136.95860669745676,
+     "linear": 332.8344083061207,
+     "inverse": 71.7229409016368
+    }
+   },
+   "fitted_latest_inverse": 28.53976616090368
+  },
+  "Anaheim, CA metro area": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 130,
+     "r2": 0.5557139816666714,
+     "rmse": 19.186976359230947,
+     "cv_rmse": 24.505764267924874,
+     "slope": 68.3519261491494,
+     "resid_trend_pp_per_yr": 3.3809078715526386,
+     "x_min": 1.0,
+     "x_max": 5.9
+    },
+    "linear": {
+     "form": "linear",
+     "n": 130,
+     "r2": 0.527409142537008,
+     "rmse": 19.788727822721242,
+     "cv_rmse": 25.75786267959634,
+     "slope": 23.890979959423404,
+     "resid_trend_pp_per_yr": 3.6392751618827845,
+     "x_min": 1.0,
+     "x_max": 5.9
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 130,
+     "r2": 0.5317356766498107,
+     "rmse": 19.697937385108066,
+     "cv_rmse": 24.40554664887776,
+     "slope": 161.65692306637024,
+     "resid_trend_pp_per_yr": 2.846864176890417,
+     "x_min": 1.0,
+     "x_max": 5.9
+    }
+   },
+   "lag": {
+    "best_shift_months": -1,
+    "corr": 0.7100885982154574,
+    "note": "positive shift = predictor leads the gap"
+   },
+   "fit_window_uii_range": [
+    1.0,
+    5.9
+   ],
+   "latest_published": {
+    "month": "2026-11-01",
+    "value": 43.38
+   },
+   "latest_uii": {
+    "month": "2026-10-01",
+    "value": 3.5
+   },
+   "backcast_2007_2011_peak": {
+    "month": "2008-01-01",
+    "uii": 21.5,
+    "mean": 213.00844075387815,
+    "lo80": 28.715240367526597,
+    "hi80": 499.20346944696223,
+    "extrapolated": true
+   },
+   "backcast_1990_1996_peak": {
+    "month": "1995-04-01",
+    "uii": 26.2,
+    "mean": 269.5514958375193,
+    "lo80": 42.68760305531967,
+    "hi80": 639.3326428923573
+   },
+   "uii_start": "1992-01-01",
+   "uii_peak_2007_2011": {
+    "month": "2008-01-01",
+    "value": 21.5
+   },
+   "uii_latest_vs_2008_peak_ratio": 0.16279069767441862,
+   "conservative_inverse_2008_window": {
+    "worst_3mo_end": "2007-12-01",
+    "mean": 65.76930821460017,
+    "lo80": 38.048833516006326,
+    "hi80": 93.48978291319402,
+    "p_2008_window_gap_exceeds_latest_published": 0.849694570931889,
+    "per_form_mean_at_month": {
+     "log": 133.73704275504707,
+     "linear": 274.36480417006476,
+     "inverse": 76.81836597164161
+    }
+   },
+   "fitted_latest_inverse": 24.598026767638217
+  },
+  "San Diego, CA metro area": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 130,
+     "r2": 0.5994486347229999,
+     "rmse": 14.594803039895025,
+     "cv_rmse": 18.403751544151724,
+     "slope": 60.26914885206314,
+     "resid_trend_pp_per_yr": 3.3216813355254167,
+     "x_min": 1.0,
+     "x_max": 4.6
+    },
+    "linear": {
+     "form": "linear",
+     "n": 130,
+     "r2": 0.5665727462086773,
+     "rmse": 15.181938868400502,
+     "cv_rmse": 19.752005137020635,
+     "slope": 23.888404728440225,
+     "resid_trend_pp_per_yr": 3.462941942888071,
+     "x_min": 1.0,
+     "x_max": 4.6
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 130,
+     "r2": 0.5810488396310245,
+     "rmse": 14.926254046667603,
+     "cv_rmse": 18.640831152104205,
+     "slope": 130.76585371880674,
+     "resid_trend_pp_per_yr": 3.122755912735895,
+     "x_min": 1.0,
+     "x_max": 4.6
+    }
+   },
+   "lag": {
+    "best_shift_months": -1,
+    "corr": 0.7366551230739341,
+    "note": "positive shift = predictor leads the gap"
+   },
+   "fit_window_uii_range": [
+    1.0,
+    4.6
+   ],
+   "latest_published": {
+    "month": "2026-11-01",
+    "value": 46.98
+   },
+   "latest_uii": {
+    "month": "2026-10-01",
+    "value": 3.6
+   },
+   "backcast_2007_2011_peak": {
+    "month": "2007-09-01",
+    "uii": 16.8,
+    "mean": 156.71465931154117,
+    "lo80": 16.67472962991085,
+    "hi80": 368.8820265643885,
+    "extrapolated": true
+   },
+   "backcast_1990_1996_peak": {
+    "month": "1992-02-01",
+    "uii": 23.0,
+    "mean": 207.79119862902175,
+    "lo80": 14.753962053074925,
+    "hi80": 523.8580527113637
+   },
+   "uii_start": "1992-01-01",
+   "uii_peak_2007_2011": {
+    "month": "2007-09-01",
+    "value": 16.8
+   },
+   "uii_latest_vs_2008_peak_ratio": 0.21428571428571427,
+   "conservative_inverse_2008_window": {
+    "worst_3mo_end": "2007-12-01",
+    "mean": 42.43722254826167,
+    "lo80": 21.434386857409663,
+    "hi80": 63.44005823911368,
+    "p_2008_window_gap_exceeds_latest_published": 0.39081258383759254,
+    "per_form_mean_at_month": {
+     "log": 106.39210261589189,
+     "linear": 261.7562255976432,
+     "inverse": 51.606214226560795
+    }
+   },
+   "fitted_latest_inverse": 11.546778549742745
+  },
+  "Riverside, CA metro area": {
+   "fits": {
+    "log": {
+     "form": "log",
+     "n": 130,
+     "r2": 0.6324576439097774,
+     "rmse": 20.60099224574887,
+     "cv_rmse": 31.200883083836697,
+     "slope": 81.85323369006488,
+     "resid_trend_pp_per_yr": 4.66900229801228,
+     "x_min": 1.35,
+     "x_max": 5.968288407257676
+    },
+    "linear": {
+     "form": "linear",
+     "n": 130,
+     "r2": 0.6554769378486596,
+     "rmse": 19.945438580062174,
+     "cv_rmse": 26.54779555326559,
+     "slope": 27.078945949716786,
+     "resid_trend_pp_per_yr": 4.476761352796306,
+     "x_min": 1.35,
+     "x_max": 5.968288407257676
+    },
+    "inverse": {
+     "form": "inverse",
+     "n": 130,
+     "r2": 0.5749285696206254,
+     "rmse": 22.154675809485358,
+     "cv_rmse": 43.198636603657384,
+     "slope": 215.65751944659988,
+     "resid_trend_pp_per_yr": 4.846246934161633,
+     "x_min": 1.35,
+     "x_max": 5.968288407257676
+    }
+   },
+   "lag": {
+    "best_shift_months": -1,
+    "corr": 0.7763492418466881,
+    "note": "positive shift = predictor leads the gap"
+   },
+   "fit_window_uii_range": [
+    1.35,
+    5.968288407257676
+   ],
+   "latest_published": {
+    "month": "2026-11-01",
+    "value": 93.63
+   },
+   "latest_uii": {
+    "month": "2026-10-01",
+    "value": 5.05
+   },
+   "backcast_2007_2011_peak": {
+    "month": "2007-09-01",
+    "uii": 24.202869213166696,
+    "mean": 281.1485261910452,
+    "lo80": 49.72634687301898,
+    "hi80": 636.0022917261927,
+    "extrapolated": true
+   },
+   "backcast_1990_1996_peak": "n/a: county UII starts after 1996",
+   "uii_start": "1998-01-01",
+   "uii_peak_2007_2011": {
+    "month": "2007-09-01",
+    "value": 24.202869213166696
+   },
+   "uii_latest_vs_2008_peak_ratio": 0.20865294752957347,
+   "conservative_inverse_2008_window": {
+    "worst_3mo_end": "2007-12-01",
+    "mean": 82.96555758526482,
+    "lo80": 52.22594014918593,
+    "hi80": 113.7051750213437,
+    "p_2008_window_gap_exceeds_latest_published": 0.3282960119672089,
+    "per_form_mean_at_month": {
+     "log": 176.29057297540595,
+     "linear": 464.4723581858922,
+     "inverse": 90.69888235384893
+    }
+   },
+   "fitted_latest_inverse": 48.542659299152014
+  }
+ }
+}
