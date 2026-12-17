@@ -58,4 +58,4 @@
 
 > *Market statistics are aggregates from public sources (Redfin, Realtor.com, Zillow, C.A.R., Census, FHFA, Federal Reserve, NY Fed) and CRMLS data as of the dates shown. CRMLS data is deemed reliable but not guaranteed. Forecasts are estimates with wide uncertainty and are not guarantees. This is not legal, tax or financial advice. Equal Housing Opportunity.*
 
-Before using CRMLS-derived aggregates in marketing, confirm the IDX/VOW licence permits that use (see `gaps.md`).
+The agency holds written confirmation that its CRMLS/Trestle data may be used for this analysis. Quote CRMLS figures as aggregates ("CRMLS data, Jul–Nov 2026 closings"), never as individual listings or sales.

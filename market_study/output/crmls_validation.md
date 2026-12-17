@@ -60,17 +60,17 @@ Pull date 2026-12-17. CRMLS = agency IDX gateway mirror of the CRMLS Trestle fee
 
 | County | CRMLS actives (Dec 17) | Realtor.com actives (Nov) | CRMLS pendings | Realtor.com pendings (Nov) | CRMLS months' supply | Redfin months' supply (Nov) | C.A.R. SFH months' supply (Oct) |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Los Angeles County | 16,787 | 15,137 | 2,691 | 4,379 | 4.2 | 5.4 | 4.1 |
-| Orange County | 4,835 | 4,486 | 755 | 1,333 | 2.8 | 4.1 | 3.5 |
-| Riverside County | 9,337 | 7,846 | 1,564 | 2,138 | 4.6 | 5.5 | 4.8 |
-| San Bernardino County | 6,283 | 5,986 | 1,107 | 1,619 | 4.3 | 5.2 | 5.3 |
-| San Diego County | 5,590 | 5,516 | 1,861 | 1,791 | 2.9 | 3.7 | 3.6 |
-| Ventura County | 1,479 | 1,517 | 186 | 490 | 2.8 | 4.4 | 3.6 |
+| Los Angeles County | 16,748 | 15,137 | 4,857 | 4,379 | 4.2 | 5.4 | 4.1 |
+| Orange County | 4,812 | 4,486 | 1,472 | 1,333 | 2.8 | 4.1 | 3.5 |
+| Riverside County | 9,318 | 7,846 | 2,414 | 2,138 | 4.6 | 5.5 | 4.8 |
+| San Bernardino County | 6,273 | 5,986 | 1,669 | 1,619 | 4.3 | 5.2 | 5.3 |
+| San Diego County | 5,588 | 5,516 | 2,062 | 1,791 | 2.9 | 3.7 | 3.6 |
+| Ventura County | 1,471 | 1,517 | 470 | 490 | 2.8 | 4.4 | 3.6 |
 
-* CRMLS actives run at or above Realtor.com's count while CRMLS pendings run well below Realtor.com's pending (which includes contingent listings). The gateway most likely files CRMLS *Active Under Contract* listings under Active, except in San Diego, where the pending ratio is twice the other counties'. So CRMLS pending ratios understate contract activity, and actives (and so months' supply) are somewhat overstated outside San Diego. Use the pending ratio only for comparisons within a county.
+* Pendings here are CRMLS *Pending* plus *Active Under Contract* (contingent), the same definition Realtor.com uses. On that basis CRMLS pendings run at 96-115% of Realtor.com's November count in every county, and actives at 97-119%, so pending ratios are usable across counties. (An earlier pull without Active Under Contract undercounted pendings by 27-62%.) *Coming Soon* listings are excluded from actives and reported separately.
 * Months' supply here (December actives over the Jul-Nov average of closings) is seasonally low relative to Redfin's November figure, which divides by a single (lower) November sales month.
 * `isAssumable` is False on 100% of records, including closed sales. The gateway does not populate the field, so assumable share is not reported. YearBuilt / NewConstruction is not exposed, so new construction cannot be segmented.
 
 ## Verdict
 
-**Fit for segment shares in the Jul-Nov 2026 window.** Closed-sale coverage is 92-102% of Redfin's count in every county-month, and all-residential medians match Redfin within about 1%. No county is below the 70% bar. The caveats: (1) use only closings from 2026-07 on; (2) treat pending counts and ratios as lower bounds; (3) the C.A.R. SFH median gap in LA and San Bernardino (CRMLS about 8-9% higher) reflects C.A.R.'s own sample and definition. Redfin agrees, so this is not a mirror gap, but SFR-only price levels for those two counties should be cited against C.A.R. with care.
+**Fit for segment shares in the Jul-Nov 2026 window.** Closed-sale coverage is 92-102% of Redfin's count in every county-month, and all-residential medians match Redfin within about 1%. No county is below the 70% bar. The caveats: (1) use only closings from 2026-07 on; (2) pendings include Active Under Contract (Realtor.com definition); (3) the C.A.R. SFH median gap in LA and San Bernardino (CRMLS about 8-9% higher) reflects C.A.R.'s own sample and definition. Redfin agrees, so this is not a mirror gap, but SFR-only price levels for those two counties should be cited against C.A.R. with care.

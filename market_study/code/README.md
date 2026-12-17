@@ -49,6 +49,6 @@ NODE_PATH=$PWD/node_modules node build_deck.js deck_data.json ../../output/Marke
 ## Notes
 
 - `common.py` has shared paths, the palette (today #257DE0, 2008 #F47230, third series #00B894) and chart export. `a_fetch.py` and `01c_lib.py` hold the cached, logged, retrying HTTP helpers.
-- **CRMLS (step 1d)** goes through the agency's own website gateway, which forwards to the Trestle feed server-side, so no credentials are stored here. Only aggregates with n ≥ 10 leave the machine. The IDX licence covers display; confirm analytic use with CRMLS before external publication.
+- **CRMLS (step 1d)** goes through the agency's own website gateway, which forwards to the Trestle feed server-side, so no credentials are stored here. Only aggregates with n ≥ 10 leave the machine. The agency holds written confirmation that its CRMLS/Trestle data may be used for this analysis; publication stays aggregate-only. The gateway serves statuses Active, Pending, Active Under Contract, Coming Soon and Closed (not Withdrawn or Expired). Pull all five: `--status "Active,Pending,Closed,Active Under Contract,Coming Soon"`.
 - Some sources can't be scripted end to end: NAR history before 2013, distress figures and some forecasts are **quoted** from press releases or search results. Each sits in `data/raw/<source>/quoted_figures.csv` with its URL and verbatim text.
 - Seasonal adjustment (STL) is done in the analysis steps, never in the pull scripts.

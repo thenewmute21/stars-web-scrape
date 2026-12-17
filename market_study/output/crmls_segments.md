@@ -1,6 +1,6 @@
 # CRMLS segment read: SoCal, Dec 2026
 
-**Data:** CRMLS (agency Trestle IDX gateway). Closings are Jul–Nov 2026; actives are as of 2026-12-17. Land and leases are excluded and cells with n < 10 are suppressed. Months' supply = actives ÷ average monthly closings. CIs are in `data/derived/crmls_effects.csv`.
+**Data:** CRMLS (agency Trestle IDX gateway; analytic use confirmed in writing by the agency). Closings are Jul–Nov 2026; actives are as of 2026-12-17. Land and leases are excluded and cells with n < 10 are suppressed. Months' supply = actives ÷ average monthly closings. CIs are in `data/derived/crmls_effects.csv`.
 
 ## Validation
 The mirror captures **97% of Redfin's closed count** for Jul–Oct (92–102% in every county-month); medians match Redfin within about 1%. No county is below 70%, so the mirror is **fit for segment shares** in this window. H1 2026 is sparse (about 2,500 closings a month vs 12,300), so no trends are drawn.
@@ -18,10 +18,10 @@ The mirror captures **97% of Redfin's closed count** for Jul–Oct (92–102% in
 ## Rancho Santa Margarita (ZIPs 92688 + 92679)
 | Metric | RSM | OC | SoCal |
 |---|---:|---:|---:|
-| Actives / pendings | 153 / 20 | 4,835 / 755 | 44,311 / 8,164 |
+| Actives / pendings | 153 / 39 | 4,812 / 1,472 | 44,210 / 12,944 |
 | Avg monthly closed | 58.8 | 1,705 | 11,661 |
 | Months' supply | **2.6** | 2.8 | 3.8 |
-| Pending ratio | 0.13 | 0.16 | 0.18 |
+| Pending ratio | 0.26 | 0.31 | 0.29 |
 | Median DOM, closed | 28.5 | 22 | 26 |
 | Median age of actives | 69 | 65 | 70 |
 | Actives > 90 days | 33% | 35% | 38% |
@@ -31,12 +31,15 @@ The mirror captures **97% of Redfin's closed count** for Jul–Oct (92–102% in
 | Above / at / below list | 24/17/59% | 26/17/57% | 31/18/50% |
 | Median close price | $1.18M | $1.20M | $807K |
 
+- Contract activity in RSM is a little slower than across OC: 0.26 pendings per active vs 0.31 (SoCal 0.29). San Diego has the most contract activity of the six counties (0.37); Riverside the least (0.26).
 - RSM is **32% tighter than SoCal** (ratio 0.68, CI 0.56–0.83) and in line with OC (0.92, CI 0.75–1.12).
 - Its one weak spot is pricing. Cuts are 11 pp more common than across OC (±8 pp) but shallower: sellers list high and trim.
 - The two ZIPs differ. **92688** has 2.2 months of supply, sells at 100.0% of list, closes in a median 22 days at $825K, and ranks 24th tightest of 78 OC ZIPs. **92679** (Coto, Trabuco, Dove Canyon) has 3.0 months and 37 days, sells at 98.3% of list at a median $1.71M, and ranks 47th.
 
 ## Caveats
-- **Pendings are understated.** The gateway appears to file "Active Under Contract" listings as Active. CRMLS pendings are 27–62% below Realtor.com's except in San Diego. Treat pending ratios as lower bounds.
+- **Pendings = Pending + Active Under Contract**, the definition Realtor.com uses. On that basis CRMLS pendings are 96–115% of Realtor.com's count in every county. (Before Active Under Contract was pulled on 2026-12-17, pendings ran 27–62% short.)
+- **Coming Soon** listings (712 across SoCal, about 1.6% of actives; OC highest at 2.8%; 7 in RSM) are excluded from actives. Shadow supply waiting to list is small.
+- **Not available from the feed:** withdrawn, expired and canceled listings, so relist and withdrawal shares are not reported.
 - **Active DOM in the feed is stale**, so the age of actives is pull date − on-market date.
 - **Price-cut share is lifetime** (any cut over the listing's life), not monthly like Redfin's (about 16%).
 - Sale-to-list uses the final list price, not the original.

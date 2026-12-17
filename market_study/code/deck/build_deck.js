@@ -308,7 +308,7 @@ col(6.8, "Avoid", [
 source(s, "Source: Agent_Playbook.md.");
 
 s = add("SECTION", "Outlook", "Gaps and next steps", null);
-s.addText("No Redfin data before 2013 (2008 values are estimates) · NAR 2007–11 monthly history from press releases only · SoCal distress uses state proxies · CRMLS complete only from Jul 2026, under an IDX display licence (confirm analytic use) · Refresh monthly: Redfin mid-month, C.A.R. ~17th, NMDB quarterly",
+s.addText("No Redfin data before 2013 (2008 values are estimates) · NAR 2007–11 monthly history from press releases only · SoCal distress uses state proxies · CRMLS complete only from Jul 2026 (no MLS history for 2006–12; withdrawn/expired not served) · Refresh monthly: Redfin mid-month, C.A.R. ~17th, NMDB quarterly",
   { placeholder: "body" });
 s.addText("Market research only, not investment, legal or tax advice. Forecasts and pre-2013 gap values are estimates. Aggregates only (n ≥ 10); no listing-level or personal data.",
   { x: 0.8, y: 6.3, w: 11.7, h: 0.5, fontSize: 12, italic: true, color: C.background2, isTextBox: true, margin: 0 });

@@ -1,4 +1,4 @@
-"""CRMLS segment analysis (aggregates only; IDX licence: publish cells with n >= 10).
+"""CRMLS segment analysis (aggregates only: publish cells with n >= 10, per the study brief).
 
 Inputs : data/clean/d_crmls_listings.parquet (listing-level, never written out)
          data/clean/b_zip_county_xwalk.csv
@@ -42,6 +42,10 @@ def load():
     x = pd.read_csv(CLEAN / "b_zip_county_xwalk.csv", dtype=str)[["zip", "county"]]
     d = d.merge(x, left_on="postalCode", right_on="zip", how="inner").drop(columns="zip")
     d = d[d["propertyType"] != "Land"]
+    # "Active Under Contract" / "Coming Soon" were pulled after Active/Pending; a listing that moved status
+    # between pulls appears twice, so keep its later (AUC / Coming Soon) record.
+    later = set(d.loc[d["status"].isin(["Active Under Contract", "Coming Soon"]), "id"])
+    d = d[~(d["status"].isin(["Active", "Pending"]) & d["id"].isin(later))]
     # lease screen: < $100K list or close for House/Condo/Townhome/Multi Family; Manufactured < $10K
     lp = d["price"]
     cp = d["closePrice"]
@@ -60,7 +64,7 @@ def load():
 
 def frames(d):
     act = d[d["status"] == "Active"]
-    pen = d[d["status"] == "Pending"]
+    pen = d[d["status"].isin(["Pending", "Active Under Contract"])]  # under contract incl. contingent, as Realtor.com counts
     clo = d[(d["status"] == "Closed") & d["closeDate"].between(WIN0, WIN1)]
     return act, pen, clo
 
@@ -289,11 +293,10 @@ def snapshot_check(seg):
                  f"{bm.loc[cty, 'rdc_pending']:,.0f} | {g('months_supply'):.1f} | {bm.loc[cty, 'rf_months_supply']:.1f} | "
                  f"{car.get(cty, np.nan):.1f} |")
     L += ["",
-          "* CRMLS actives run at or above Realtor.com's count while CRMLS pendings run well below Realtor.com's "
-          "pending (which includes contingent listings). The gateway most likely files CRMLS *Active Under Contract* "
-          "listings under Active, except in San Diego, where the pending ratio is twice the other counties'. So CRMLS "
-          "pending ratios understate contract activity, and actives (and so months' supply) are somewhat overstated "
-          "outside San Diego. Use the pending ratio only for comparisons within a county.",
+          "* Pendings here are CRMLS *Pending* plus *Active Under Contract* (contingent), the same definition Realtor.com "
+          "uses. On that basis CRMLS pendings run at 96-115% of Realtor.com's November count in every county, and actives "
+          "at 97-119%, so pending ratios are usable across counties. (An earlier pull without Active Under Contract "
+          "undercounted pendings by 27-62%.) *Coming Soon* listings are excluded from actives and reported separately.",
           "* Months' supply here (December actives over the Jul-Nov average of closings) is seasonally low relative to "
           "Redfin's November figure, which divides by a single (lower) November sales month.",
           "* `isAssumable` is False on 100% of records, including closed sales. The gateway does not populate the "
@@ -303,8 +306,7 @@ def snapshot_check(seg):
           "## Verdict", "",
           "**Fit for segment shares in the Jul-Nov 2026 window.** Closed-sale coverage is 92-102% of Redfin's count "
           "in every county-month, and all-residential medians match Redfin within about 1%. No county is below the "
-          "70% bar. The caveats: (1) use only closings from 2026-07 on; (2) treat pending counts and ratios as "
-          "lower bounds; (3) the C.A.R. SFH median gap in LA and San Bernardino (CRMLS about 8-9% higher) reflects "
+          "70% bar. The caveats: (1) use only closings from 2026-07 on; (2) pendings include Active Under Contract (Realtor.com definition); (3) the C.A.R. SFH median gap in LA and San Bernardino (CRMLS about 8-9% higher) reflects "
           "C.A.R.'s own sample and definition. Redfin agrees, so this is not a mirror gap, but SFR-only price levels "
           "for those two counties should be cited against C.A.R. with care."]
     return L
@@ -429,7 +431,7 @@ def heat(seg, pull):
 def main():
     d, pull = load()
     seg = build_segments(d)
-    # licence: publish only cells with n >= 10; suppressed cells are dropped entirely (value and n)
+    # brief: publish only cells with n >= 10; suppressed cells are dropped entirely (value and n)
     seg[(seg["n"] >= MIN_N) & seg["value"].notna()].to_csv(DERIVED / "crmls_segments.csv", index=False)
     # ZIP wide, n>=10 cells only (suppressed cells blank; ZIPs with no publishable cell dropped)
     z = seg[seg.segment_type == "zip"]

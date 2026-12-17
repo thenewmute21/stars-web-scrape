@@ -125,10 +125,11 @@ From the `05_forecast.py` backtest (rolling origins 2016-01..2024-06, every 6 mo
 
 | Item | Check | Result |
 |---|---|---|
-| CRMLS licence | Accessed via the agency's own IDX gateway (server-side Trestle) | ⚠️ The IDX licence covers display. **Get written CRMLS confirmation for analytic and statistical use before external publication.** |
+| CRMLS licence | Accessed via the agency's own IDX gateway (server-side Trestle) | ✅ The agency holds written confirmation that its CRMLS/Trestle data may be used for this analysis (stated by the agency, 2026-12-17). Publication stays aggregate-only per the study brief. |
 | Listing-level data | `data/clean/d_*` and `data/raw/` are gitignored. The `git check-ignore` test passed | ✅ Not committed |
 | Small cells | Every published CRMLS aggregate has n ≥ 10. ZIP rows below the threshold are blanked | ✅ min n = 10 |
 | PII / agent data | No agent, office, address, listing-key, name, phone, email or coordinate columns in any published CRMLS file | ✅ |
+| Pending definition | Pendings = CRMLS Pending + Active Under Contract (pulled 2026-12-17), matching Realtor.com | ✅ 96–115% of Realtor.com's count in every county (was 27–62% short before the fix) |
 | Gateway security | The gateway answers unauthenticated requests (an open proxy to the MLS feed) | ⚠️ Flagged to the user as a separate task |
 | Fair Housing | Segments are price tier, property type and geography only. No demographic or neighbourhood-character language. The playbook has a Fair Housing section | ✅ |
 | Disclaimers | Report, deck and playbook all carry "not investment or legal advice; estimates labelled" | ✅ |

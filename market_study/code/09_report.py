@@ -151,7 +151,7 @@ STL seasonal adjustment versus raw 3-month averages does not change any sign.</p
 
 <h2>8. Data, gaps and compliance</h2>
 <p>Sources (616 entries with URL, access date and series ID): <code>sources_log.csv</code>. Gaps and substitutes: <code>gaps.md</code>. Dictionary: <code>data_dictionary.md</code>. Pre-mortem and pre-registered test: <code>00_premortem.md</code>. Post-mortem: <code>99_postmortem.md</code>. Code: <code>code/</code> (see README).</p>
-<p><b>MLS data.</b> CRMLS data was accessed through the agency's own IDX gateway. Only aggregates are published; every cell has n ≥ 10. No addresses, agent, brokerage or personal data appear anywhere in this report. An IDX licence is a display licence, so confirm with CRMLS that analytic use is permitted before external distribution.
+<p><b>MLS data.</b> CRMLS data was accessed through the agency's own IDX gateway. Only aggregates are published; every cell has n ≥ 10. No addresses, agent, brokerage or personal data appear anywhere in this report. The agency holds written confirmation that its CRMLS/Trestle data may be used for this analysis.
 <b>Fair Housing:</b> this report describes market conditions only and makes no statements about neighbourhood demographics.</p>
 <p class="sub"><i>Disclaimer: market statistics are aggregates from public sources and CRMLS data as of the dates shown, deemed reliable but not guaranteed. Forecasts are estimates, not guarantees. Not legal, tax or financial advice. Equal Housing Opportunity.</i></p>
 </body></html>"""

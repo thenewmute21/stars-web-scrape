@@ -49,9 +49,9 @@ hdr = ["# Gaps — what was requested but not obtained, and substitutes\n",
        "| Case-Shiller after Sep 2026; CPI Oct 2025 | Not yet published / not collected (shutdown) | Latest 3-month windows end Sep 2026 for CS; Oct-2025 CPI interpolated |",
        "| C.A.R. November 2026 release | Not out at pull time | SoCal 'today' = Aug–Oct 2026 |",
        "| CRMLS history before Jul 2026 | User's mirror only complete from 2026-07 | CRMLS used for current segment snapshot only, not history |",
-       "| CRMLS pendings | Undercounted vs Realtor.com (27–62%) | Pending ratios are lower bounds |",
+       "| CRMLS withdrawn / expired / canceled | The gateway serves only Active, Pending, Active Under Contract, Coming Soon and Closed | Relist and withdrawal shares not reported |",
        "| CRMLS new construction, assumable loans | No year-built field; assumable flag unpopulated | Not reported |",
-       "| CRMLS licence | Accessed through the user's IDX gateway; IDX is a display licence | Only aggregates (n≥10) published; analytic use must be confirmed with CRMLS |",
+       "| CRMLS history before Jul 2026 for tier-level trends | Mirror holds ~4–12k closings a year before 2026 (about 5% of the market); CRMLS sold history does not reach 2006–08 in any case | Tier history uses Zillow ZHVI tiers; CRMLS gives the current snapshot |",
        "| MBA, Fannie Mae, Realtor.com, UCLA forecasts | Blocked (Cloudflare) / unverified | Consensus comparison uses Redfin, NAR, C.A.R., Zillow only |",
        ""]
 body = []
