@@ -1,0 +1,815 @@
+{
+ "event_peaks_national": {
+  "cycle_2006": "2006-03-01",
+  "cycle_2022": "2022-05-01",
+  "basis": "CPI-deflated S&P CoreLogic Case-Shiller National (SA)"
+ },
+ "event_peaks_socal": {
+  "Los Angeles County, CA": {
+   "1990 cycle": "1991-09-01",
+   "2006 cycle": "2007-09-01",
+   "2022 cycle": "2021-10-01"
+  },
+  "Orange County, CA": {
+   "1990 cycle": "1990-05-01",
+   "2006 cycle": "2006-04-01",
+   "2022 cycle": "2024-06-01"
+  },
+  "San Diego County, CA": {
+   "1990 cycle": "1990-08-01",
+   "2006 cycle": "2005-07-01",
+   "2022 cycle": "2024-06-01"
+  },
+  "Riverside County, CA": {
+   "1990 cycle": "1990-09-01",
+   "2006 cycle": "2006-06-01",
+   "2022 cycle": "2022-06-01"
+  },
+  "San Bernardino County, CA": {
+   "1990 cycle": "1990-06-01",
+   "2006 cycle": "2006-05-01",
+   "2022 cycle": "2022-05-01"
+  },
+  "Ventura County, CA": {
+   "1990 cycle": "1990-03-01",
+   "2006 cycle": "2005-08-01",
+   "2022 cycle": "2022-05-01"
+  },
+  "California": {
+   "1990 cycle": "1991-06-01",
+   "2006 cycle": "2007-06-01",
+   "2022 cycle": "2021-06-01"
+  }
+ },
+ "event_headline": [
+  {
+   "geo": "California",
+   "metric": "dom",
+   "months_since_peak": 64,
+   "cycle_2022": 28.67,
+   "cycle_2006": 39.43,
+   "cycle_1990": 55.0,
+   "cycle_2006_worst_0_72": 68.93
+  },
+  {
+   "geo": "California",
+   "metric": "real_median_index",
+   "months_since_peak": 64,
+   "cycle_2022": 88.28,
+   "cycle_2006": 51.74,
+   "cycle_1990": 73.54,
+   "cycle_2006_worst_0_72": 40.82
+  },
+  {
+   "geo": "California",
+   "metric": "uii",
+   "months_since_peak": 64,
+   "cycle_2022": 3.73,
+   "cycle_2006": 3.32,
+   "cycle_1990": 8.43,
+   "cycle_2006_worst_0_72": 15.17
+  },
+  {
+   "geo": "Los Angeles County, CA",
+   "metric": "dom",
+   "months_since_peak": 60,
+   "cycle_2022": 30.33,
+   "cycle_2006": 44.97,
+   "cycle_1990": 55.21,
+   "cycle_2006_worst_0_72": 66.99
+  },
+  {
+   "geo": "Los Angeles County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 60,
+   "cycle_2022": 92.54,
+   "cycle_2006": 51.2,
+   "cycle_1990": 68.78,
+   "cycle_2006_worst_0_72": 39.97
+  },
+  {
+   "geo": "Los Angeles County, CA",
+   "metric": "uii",
+   "months_since_peak": 60,
+   "cycle_2022": 4.0,
+   "cycle_2006": 3.38,
+   "cycle_1990": 9.02,
+   "cycle_2006_worst_0_72": 18.87
+  },
+  {
+   "geo": "Orange County, CA",
+   "metric": "dom",
+   "months_since_peak": 28,
+   "cycle_2022": 30.0,
+   "cycle_2006": 71.89,
+   "cycle_1990": 83.9,
+   "cycle_2006_worst_0_72": 92.86
+  },
+  {
+   "geo": "Orange County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 28,
+   "cycle_2022": 95.34,
+   "cycle_2006": 66.99,
+   "cycle_1990": 84.17,
+   "cycle_2006_worst_0_72": 56.99
+  },
+  {
+   "geo": "Orange County, CA",
+   "metric": "uii",
+   "months_since_peak": 28,
+   "cycle_2022": 3.2,
+   "cycle_2006": 8.1,
+   "cycle_1990": 17.0,
+   "cycle_2006_worst_0_72": 17.13
+  },
+  {
+   "geo": "Riverside County, CA",
+   "metric": "dom",
+   "months_since_peak": 52,
+   "cycle_2022": 41.0,
+   "cycle_2006": 46.91,
+   "cycle_1990": 106.17,
+   "cycle_2006_worst_0_72": 74.85
+  },
+  {
+   "geo": "Riverside County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 52,
+   "cycle_2022": 84.59,
+   "cycle_2006": 45.12,
+   "cycle_1990": 80.29,
+   "cycle_2006_worst_0_72": 38.56
+  },
+  {
+   "geo": "Riverside County, CA",
+   "metric": "uii",
+   "months_since_peak": 52,
+   "cycle_2022": 4.4,
+   "cycle_2006": 5.01,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 22.04
+  },
+  {
+   "geo": "San Bernardino County, CA",
+   "metric": "dom",
+   "months_since_peak": 53,
+   "cycle_2022": 37.17,
+   "cycle_2006": 43.38,
+   "cycle_1990": 117.41,
+   "cycle_2006_worst_0_72": 80.2
+  },
+  {
+   "geo": "San Bernardino County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 53,
+   "cycle_2022": 91.93,
+   "cycle_2006": 37.55,
+   "cycle_1990": 86.39,
+   "cycle_2006_worst_0_72": 32.85
+  },
+  {
+   "geo": "San Bernardino County, CA",
+   "metric": "uii",
+   "months_since_peak": 53,
+   "cycle_2022": 5.33,
+   "cycle_2006": 5.75,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 22.64
+  },
+  {
+   "geo": "San Diego County, CA",
+   "metric": "dom",
+   "months_since_peak": 28,
+   "cycle_2022": 21.33,
+   "cycle_2006": 62.07,
+   "cycle_1990": 84.13,
+   "cycle_2006_worst_0_72": 67.98
+  },
+  {
+   "geo": "San Diego County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 28,
+   "cycle_2022": 94.25,
+   "cycle_2006": 82.25,
+   "cycle_1990": 90.22,
+   "cycle_2006_worst_0_72": 49.49
+  },
+  {
+   "geo": "San Diego County, CA",
+   "metric": "uii",
+   "months_since_peak": 28,
+   "cycle_2022": 3.33,
+   "cycle_2006": 15.9,
+   "cycle_1990": 12.8,
+   "cycle_2006_worst_0_72": 15.9
+  },
+  {
+   "geo": "United States",
+   "metric": "dlq_90plus_banks",
+   "months_since_peak": 50,
+   "cycle_2022": 1.81,
+   "cycle_2006": 11.08,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 11.48
+  },
+  {
+   "geo": "United States",
+   "metric": "mort30",
+   "months_since_peak": 55,
+   "cycle_2022": 7.22,
+   "cycle_2006": 4.22,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 6.76
+  },
+  {
+   "geo": "United States",
+   "metric": "nh_months_supply",
+   "months_since_peak": 53,
+   "cycle_2022": 8.0,
+   "cycle_2006": 8.8,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 12.2
+  },
+  {
+   "geo": "United States",
+   "metric": "nh_sales_index",
+   "months_since_peak": 53,
+   "cycle_2022": 109.7,
+   "cycle_2006": 25.27,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 24.19
+  },
+  {
+   "geo": "United States",
+   "metric": "real_price_index",
+   "months_since_peak": 52,
+   "cycle_2022": 95.63,
+   "cycle_2006": 72.17,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 64.77
+  },
+  {
+   "geo": "United States",
+   "metric": "sai_equal",
+   "months_since_peak": 53,
+   "cycle_2022": -0.49,
+   "cycle_2006": -0.92,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": -1.78
+  },
+  {
+   "geo": "United States",
+   "metric": "unrate",
+   "months_since_peak": 54,
+   "cycle_2022": 4.0,
+   "cycle_2006": 9.5,
+   "cycle_1990": NaN,
+   "cycle_2006_worst_0_72": 10.0
+  },
+  {
+   "geo": "Ventura County, CA",
+   "metric": "dom",
+   "months_since_peak": 53,
+   "cycle_2022": 38.5,
+   "cycle_2006": 49.79,
+   "cycle_1990": 66.31,
+   "cycle_2006_worst_0_72": 82.26
+  },
+  {
+   "geo": "Ventura County, CA",
+   "metric": "real_median_index",
+   "months_since_peak": 53,
+   "cycle_2022": 85.42,
+   "cycle_2006": 56.27,
+   "cycle_1990": 75.15,
+   "cycle_2006_worst_0_72": 48.84
+  },
+  {
+   "geo": "Ventura County, CA",
+   "metric": "uii",
+   "months_since_peak": 53,
+   "cycle_2022": 3.67,
+   "cycle_2006": 3.93,
+   "cycle_1990": 5.5,
+   "cycle_2006_worst_0_72": 8.37
+  }
+ ],
+ "downturns": [
+  {
+   "episode": "1980-82",
+   "window": "1979-01..1983-12",
+   "US real price drawdown % (FHFA all-transactions, CPI-defl.)": -17.56,
+   "us_dd_peak": "1979-04",
+   "us_dd_trough": "1982-07",
+   "US real price drawdown % (Case-Shiller, CPI-defl.)": NaN,
+   "US max months' supply, new homes": 11.6,
+   "us_nh_ms_month": "1980-04",
+   "US new-home sales peak-to-trough %": -57.38,
+   "US max unemployment %": 10.8,
+   "US max 30y mortgage rate %": 18.45,
+   "mort_month": "1981-10",
+   "US max bank SFR delinquency %": NaN,
+   "CA real median price drawdown % (C.A.R.)": NaN,
+   "CA max months' supply (C.A.R. UII, 3mo)": NaN,
+   "ca_uii_month": NaN,
+   "CA max median DOM (C.A.R., 3mo)": NaN,
+   "CA sales SAAR peak-to-trough %": -67.11,
+   "CA max unemployment %": 11.1,
+   "OC max months' supply (C.A.R. UII, 3mo)": NaN,
+   "OC real median drawdown %": NaN,
+   "Riverside max months' supply (C.A.R. UII, 3mo)": NaN,
+   "Riverside real median drawdown %": NaN,
+   "LA max months' supply (C.A.R. UII, 3mo)": NaN,
+   "LA real median drawdown %": NaN
+  },
+  {
+   "episode": "1990-96 (CA)",
+   "window": "1989-01..1997-12",
+   "US real price drawdown % (FHFA all-transactions, CPI-defl.)": -6.88,
+   "us_dd_peak": "1989-09",
+   "us_dd_trough": "1995-01",
+   "US real price drawdown % (Case-Shiller, CPI-defl.)": -14.0,
+   "US max months' supply, new homes": 9.4,
+   "us_nh_ms_month": "1991-01",
+   "US new-home sales peak-to-trough %": -8.22,
+   "US max unemployment %": 7.8,
+   "US max 30y mortgage rate %": 11.05,
+   "mort_month": "1989-04",
+   "US max bank SFR delinquency %": 3.28,
+   "CA real median price drawdown % (C.A.R.)": -29.83,
+   "CA max months' supply (C.A.R. UII, 3mo)": 16.33,
+   "ca_uii_month": "1991-02",
+   "CA max median DOM (C.A.R., 3mo)": 87.33,
+   "CA sales SAAR peak-to-trough %": -47.65,
+   "CA max unemployment %": 9.8,
+   "OC max months' supply (C.A.R. UII, 3mo)": 22.73,
+   "OC real median drawdown %": -32.38,
+   "Riverside max months' supply (C.A.R. UII, 3mo)": 9.25,
+   "Riverside real median drawdown %": -33.18,
+   "LA max months' supply (C.A.R. UII, 3mo)": 24.07,
+   "LA real median drawdown %": -40.48
+  },
+  {
+   "episode": "2006-12",
+   "window": "2005-06..2012-12",
+   "US real price drawdown % (FHFA all-transactions, CPI-defl.)": -28.42,
+   "us_dd_peak": "2006-11",
+   "us_dd_trough": "2012-04",
+   "US real price drawdown % (Case-Shiller, CPI-defl.)": -35.23,
+   "US max months' supply, new homes": 12.2,
+   "us_nh_ms_month": "2009-01",
+   "US new-home sales peak-to-trough %": -80.56,
+   "US max unemployment %": 10.0,
+   "US max 30y mortgage rate %": 6.76,
+   "mort_month": "2006-07",
+   "US max bank SFR delinquency %": 11.48,
+   "CA real median price drawdown % (C.A.R.)": -59.18,
+   "CA max months' supply (C.A.R. UII, 3mo)": 15.17,
+   "ca_uii_month": "2007-11",
+   "CA max median DOM (C.A.R., 3mo)": 69.53,
+   "CA sales SAAR peak-to-trough %": -62.3,
+   "CA max unemployment %": 12.4,
+   "OC max months' supply (C.A.R. UII, 3mo)": 17.13,
+   "OC real median drawdown %": -43.01,
+   "Riverside max months' supply (C.A.R. UII, 3mo)": 22.04,
+   "Riverside real median drawdown %": -61.44,
+   "LA max months' supply (C.A.R. UII, 3mo)": 18.87,
+   "LA real median drawdown %": -60.03
+  },
+  {
+   "episode": "2022-26",
+   "window": "2022-01..2026-12",
+   "US real price drawdown % (FHFA all-transactions, CPI-defl.)": -1.07,
+   "us_dd_peak": "2025-05",
+   "us_dd_trough": "2026-05",
+   "US real price drawdown % (Case-Shiller, CPI-defl.)": -5.19,
+   "US max months' supply, new homes": 10.3,
+   "us_nh_ms_month": "2022-07",
+   "US new-home sales peak-to-trough %": -33.87,
+   "US max unemployment %": 4.5,
+   "US max 30y mortgage rate %": 7.62,
+   "mort_month": "2023-10",
+   "US max bank SFR delinquency %": 2.09,
+   "CA real median price drawdown % (C.A.R.)": -16.79,
+   "CA max months' supply (C.A.R. UII, 3mo)": 3.9,
+   "ca_uii_month": "2026-03",
+   "CA max median DOM (C.A.R., 3mo)": 36.0,
+   "CA sales SAAR peak-to-trough %": -45.27,
+   "CA max unemployment %": 5.5,
+   "OC max months' supply (C.A.R. UII, 3mo)": 3.33,
+   "OC real median drawdown %": -6.91,
+   "Riverside max months' supply (C.A.R. UII, 3mo)": 4.77,
+   "Riverside real median drawdown %": -15.41,
+   "LA max months' supply (C.A.R. UII, 3mo)": 4.07,
+   "LA real median drawdown %": -16.57
+  }
+ ],
+ "decomposition": [
+  {
+   "geo": "Anaheim, CA metro area",
+   "comparison": "YoY",
+   "month": "2026-11",
+   "sellers_then": 7337.0,
+   "sellers_now": 7753.0,
+   "buyers_then": 5632.0,
+   "buyers_now": 5407.0,
+   "sellers_chg_pct": 5.7,
+   "buyers_chg_pct": -4.0,
+   "gap_then": 30.3,
+   "gap_now": 43.4,
+   "share_of_change_from_more_sellers": 57.5,
+   "share_of_change_from_fewer_buyers": 42.5
+  },
+  {
+   "geo": "Anaheim, CA metro area",
+   "comparison": "vs 2017-19 same month",
+   "month": "2026-11",
+   "sellers_then": 10692.0,
+   "sellers_now": 7753.0,
+   "buyers_then": 9021.7,
+   "buyers_now": 5407.0,
+   "sellers_chg_pct": -27.5,
+   "buyers_chg_pct": -40.1,
+   "gap_then": 18.5,
+   "gap_now": 43.4,
+   "share_of_change_from_more_sellers": -168.7,
+   "share_of_change_from_fewer_buyers": 268.7
+  },
+  {
+   "geo": "Los Angeles, CA metro area",
+   "comparison": "YoY",
+   "month": "2026-11",
+   "sellers_then": 22611.0,
+   "sellers_now": 23476.0,
+   "buyers_then": 15090.0,
+   "buyers_now": 14242.0,
+   "sellers_chg_pct": 3.8,
+   "buyers_chg_pct": -5.6,
+   "gap_then": 49.8,
+   "gap_now": 64.8,
+   "share_of_change_from_more_sellers": 39.4,
+   "share_of_change_from_fewer_buyers": 60.6
+  },
+  {
+   "geo": "Los Angeles, CA metro area",
+   "comparison": "vs 2017-19 same month",
+   "month": "2026-11",
+   "sellers_then": 24142.3,
+   "sellers_now": 23476.0,
+   "buyers_then": 23205.7,
+   "buyers_now": 14242.0,
+   "sellers_chg_pct": -2.8,
+   "buyers_chg_pct": -38.6,
+   "gap_then": 4.0,
+   "gap_now": 64.8,
+   "share_of_change_from_more_sellers": -6.1,
+   "share_of_change_from_fewer_buyers": 106.1
+  },
+  {
+   "geo": "Riverside, CA metro area",
+   "comparison": "YoY",
+   "month": "2026-11",
+   "sellers_then": 19652.0,
+   "sellers_now": 19521.0,
+   "buyers_then": 12077.0,
+   "buyers_now": 10082.0,
+   "sellers_chg_pct": -0.7,
+   "buyers_chg_pct": -16.5,
+   "gap_then": 62.7,
+   "gap_now": 93.6,
+   "share_of_change_from_more_sellers": -3.8,
+   "share_of_change_from_fewer_buyers": 103.8
+  },
+  {
+   "geo": "Riverside, CA metro area",
+   "comparison": "vs 2017-19 same month",
+   "month": "2026-11",
+   "sellers_then": 22637.3,
+   "sellers_now": 19521.0,
+   "buyers_then": 18618.7,
+   "buyers_now": 10082.0,
+   "sellers_chg_pct": -13.8,
+   "buyers_chg_pct": -45.9,
+   "gap_then": 21.6,
+   "gap_now": 93.6,
+   "share_of_change_from_more_sellers": -31.8,
+   "share_of_change_from_fewer_buyers": 131.8
+  },
+  {
+   "geo": "San Diego, CA metro area",
+   "comparison": "YoY",
+   "month": "2026-11",
+   "sellers_then": 7988.0,
+   "sellers_now": 8221.0,
+   "buyers_then": 6622.0,
+   "buyers_now": 5593.0,
+   "sellers_chg_pct": 2.9,
+   "buyers_chg_pct": -15.5,
+   "gap_then": 20.6,
+   "gap_now": 47.0,
+   "share_of_change_from_more_sellers": 14.5,
+   "share_of_change_from_fewer_buyers": 85.5
+  },
+  {
+   "geo": "San Diego, CA metro area",
+   "comparison": "vs 2017-19 same month",
+   "month": "2026-11",
+   "sellers_then": 10455.0,
+   "sellers_now": 8221.0,
+   "buyers_then": 10144.3,
+   "buyers_now": 5593.0,
+   "sellers_chg_pct": -21.4,
+   "buyers_chg_pct": -44.9,
+   "gap_then": 3.1,
+   "gap_now": 47.0,
+   "share_of_change_from_more_sellers": -67.7,
+   "share_of_change_from_fewer_buyers": 167.7
+  },
+  {
+   "geo": "United States",
+   "comparison": "YoY",
+   "month": "2026-11",
+   "sellers_then": 1506710.0,
+   "sellers_now": 1548366.0,
+   "buyers_then": 1029436.0,
+   "buyers_now": 897035.0,
+   "sellers_chg_pct": 2.8,
+   "buyers_chg_pct": -12.9,
+   "gap_then": 46.4,
+   "gap_now": 72.6,
+   "share_of_change_from_more_sellers": 16.5,
+   "share_of_change_from_fewer_buyers": 83.5
+  },
+  {
+   "geo": "United States",
+   "comparison": "vs 2017-19 same month",
+   "month": "2026-11",
+   "sellers_then": 1605772.0,
+   "sellers_now": 1548366.0,
+   "buyers_then": 1549973.7,
+   "buyers_now": 897035.0,
+   "sellers_chg_pct": -3.6,
+   "buyers_chg_pct": -42.1,
+   "gap_then": 3.6,
+   "gap_now": 72.6,
+   "share_of_change_from_more_sellers": -7.1,
+   "share_of_change_from_fewer_buyers": 107.1
+  }
+ ],
+ "structural_breaks": {
+  "rf_gap_US": [
+   "2020-07",
+   "2022-08",
+   "2024-09"
+  ],
+  "sai_equal_US": [
+   "1992-09",
+   "1997-09",
+   "2006-11",
+   "2011-11",
+   "2020-03",
+   "2022-09"
+  ],
+  "real_cs_yoy_US": [
+   "1998-02",
+   "2006-11",
+   "2012-04",
+   "2021-01",
+   "2022-09"
+  ],
+  "nh_months_supply_US": [
+   "1996-11",
+   "2006-01",
+   "2007-09",
+   "2009-05",
+   "2011-06",
+   "2022-04"
+  ],
+  "cusum_gap_on_ln_active_pending": {
+   "stat": 4.956371074615856,
+   "p_value": 9.19620379435943e-22,
+   "reading": "p<0.05 => relationship between Redfin gap and supply fundamentals is NOT stable over 2013-2026"
+  },
+  "post2023_intercept_shift_pts": {
+   "coef": 31.048860471786845,
+   "p_value_HAC": 2.435465981728274e-10
+  }
+ },
+ "leading_indicators": [
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "mort30 (3m chg)",
+   "best_lead_months": 2,
+   "corr_at_best_lead": 0.482,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 176
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "new listings/pending (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": 0.598,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 176
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "price-drop share (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": 0.405,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 176
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "pending cancellations % (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": 0.569,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 176
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "consumer sentiment (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": -0.265,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 175
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "new-home months' supply (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": 0.56,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 175
+  },
+  {
+   "target": "Redfin months' supply, 3-mo change (US)",
+   "indicator": "Realtor.com pending ratio (3m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": -0.393,
+   "granger_min_p_lags1to6": 0.003,
+   "n": 122
+  },
+  {
+   "target": "SAI (equal), 6-mo change (US, 1991+)",
+   "indicator": "mort30 (6m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": -0.606,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 424
+  },
+  {
+   "target": "SAI (equal), 6-mo change (US, 1991+)",
+   "indicator": "unemployment (6m chg)",
+   "best_lead_months": 17,
+   "corr_at_best_lead": 0.258,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 422
+  },
+  {
+   "target": "SAI (equal), 6-mo change (US, 1991+)",
+   "indicator": "10y Treasury (6m chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": -0.483,
+   "granger_min_p_lags1to6": 0.0,
+   "n": 424
+  },
+  {
+   "target": "SAI (equal), 6-mo change (US, 1991+)",
+   "indicator": "housing starts 1-unit (6m % chg)",
+   "best_lead_months": 1,
+   "corr_at_best_lead": 0.401,
+   "granger_min_p_lags1to6": 0.003,
+   "n": 424
+  }
+ ],
+ "reconciliation": [
+  {
+   "concept": "Months' supply",
+   "source": "Redfin (all homes, SA)",
+   "latest": 4.6,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Months' supply",
+   "source": "NAR existing homes (FRED, SA)",
+   "latest": 5.2,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Months' supply",
+   "source": "Census new homes (SA)",
+   "latest": 8.0,
+   "month": "2026-10"
+  },
+  {
+   "concept": "Months' supply",
+   "source": "Realtor.com active/pending (not months' supply; ratio)",
+   "latest": 3.29,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Months' supply",
+   "source": "Zillow inventory / sales count",
+   "latest": 5.63,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Days on market",
+   "source": "Redfin median DOM (SA)",
+   "latest": 52.0,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Days on market",
+   "source": "Realtor.com median DOM (active listings)",
+   "latest": 67.0,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Price YoY %",
+   "source": "Case-Shiller National (SA)",
+   "latest": 2.1,
+   "month": "2026-09"
+  },
+  {
+   "concept": "Price YoY %",
+   "source": "FHFA purchase-only (SA)",
+   "latest": 2.52,
+   "month": "2026-09"
+  },
+  {
+   "concept": "Price YoY %",
+   "source": "Zillow ZHVI",
+   "latest": 0.77,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Price YoY %",
+   "source": "Redfin median sale price (SA)",
+   "latest": -0.9,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Price YoY %",
+   "source": "Redfin RHPI repeat-sales",
+   "latest": 3.2,
+   "month": "2026-10"
+  },
+  {
+   "concept": "Price-cut share %",
+   "source": "Redfin share of active listings with price drop",
+   "latest": 20.32,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Price-cut share %",
+   "source": "Realtor.com price-reduced share",
+   "latest": 19.04,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Price-cut share %",
+   "source": "Zillow share of listings with price cut",
+   "latest": 25.35,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Sale-to-list %",
+   "source": "Redfin (SA)",
+   "latest": 98.37,
+   "month": "2026-11"
+  },
+  {
+   "concept": "Sale-to-list %",
+   "source": "Zillow mean sale-to-list",
+   "latest": 98.3,
+   "month": "2026-10"
+  }
+ ],
+ "robustness_any_worse": {
+  "CA C.A.R. DOM": false,
+  "CA C.A.R. UII": false,
+  "Census new-home months' supply": false,
+  "NMDB 90+ dlq": false,
+  "OC C.A.R. UII": false,
+  "Real Case-Shiller YoY": false,
+  "Riverside C.A.R. UII": false,
+  "Zillow sales count": false
+ },
+ "lockin_latest": {
+  "quarter": "2026-04-01",
+  "nmdb_rate_lt3": 19.2,
+  "nmdb_rate_3_4": 29.9,
+  "nmdb_rate_4_5": 16.5,
+  "nmdb_rate_5_6": 12.0,
+  "nmdb_rate_ge6": 22.5,
+  "nmdb_avg_rate": 4.4,
+  "share_below_5pct": 65.6,
+  "share_below_5pct_peak": 85.5,
+  "peak_quarter": "2022-01-01"
+ }
+}

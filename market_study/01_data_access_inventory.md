@@ -21,3 +21,17 @@
 1. **No listing-level SoCal data**, so price-tier splits come from Zillow ZHVI tiers (bottom, middle, top third), not from fixed $ bands. The $750K/$1.5M/$3M bands are a gap. CDOM, relist share and withdrawn/expired share are gaps; Realtor.com's "pending ratio" and price-reduced share, and Zillow's price-cut share, substitute for them.
 2. **2006–2011 SoCal liquidity** comes from C.A.R. (Unsold Inventory Index, median time on market, sales) where available.
 3. **The national 2006–2011 sellers/buyers backcast** uses Census new-home inventory ÷ sales (from 1963) plus any NAR existing-home inventory ÷ sales points we can retrieve, validated against the Redfin points over 2013–2026.
+
+## Update after execution (2026-12-17)
+
+The inventory above was the plan. Here is what actually happened:
+
+| Source | Outcome |
+|---|---|
+| **CRMLS** | Reached through the agency's own IDX gateway (a server-side proxy to the Trestle feed), so no client secret was needed in this sandbox. The mirror is complete only from **Jul 2026**, so CRMLS is used for a current-segment snapshot (price tiers, property types, sub-markets, Rancho Santa Margarita), not for history. Coverage checks: closings match 97% of Redfin's count; pendings are undercounted by 27–62%. Listing-level rows stay local and gitignored. Only aggregates with n ≥ 10 are published. **The IDX licence caveat still stands:** analytic use needs written confirmation from CRMLS before external publication. |
+| **Shiller** | Obtained (Fig3-1.xls via the shillerdata.com asset host): real home price index from 1890 (`g_shiller`). |
+| **NAR history** | Rebuilt from NAR releases and press quotes (`f_nar_history`, 226 quoted figures). HUD's mirror was blocked. Values are labelled as quoted. |
+| **Redfin** | The current Data Center CSVs (redfin-public-data S3 bucket) worked: buyers-and-sellers monthly for the country and top-50 metros from 2013, plus 31 quoted figures from Redfin news articles. |
+| **MBA / Fannie / Realtor.com / UCLA forecasts** | Partly blocked. The consensus comparison uses the sources that could be retrieved (see `gaps.md`). |
+
+**Plan change 1 above was reversed:** fixed $ price tiers (<$750K, $750K–1.5M, $1.5–3M, >$3M) came from CRMLS for the current snapshot. Zillow tiers are still used for history.

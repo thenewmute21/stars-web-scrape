@@ -1,0 +1,12 @@
+target,indicator,best_lead_months,corr_at_best_lead,granger_min_p_lags1to6,n
+"Redfin months' supply, 3-mo change (US)",mort30 (3m chg),2,0.4822922644840901,1.767187146655513e-05,176
+"Redfin months' supply, 3-mo change (US)",new listings/pending (3m chg),1,0.597843571595085,1.1603271743790082e-07,176
+"Redfin months' supply, 3-mo change (US)",price-drop share (3m chg),1,0.40514654120822585,0.00042686410021877165,176
+"Redfin months' supply, 3-mo change (US)",pending cancellations % (3m chg),1,0.5690975352858023,7.487416919695524e-11,176
+"Redfin months' supply, 3-mo change (US)",consumer sentiment (3m chg),1,-0.26527912396356196,1.2861301693085022e-05,175
+"Redfin months' supply, 3-mo change (US)",new-home months' supply (3m chg),1,0.5597174250760462,3.284255922058097e-08,175
+"Redfin months' supply, 3-mo change (US)",Realtor.com pending ratio (3m chg),1,-0.3928236106918221,0.0027788401851789888,122
+"SAI (equal), 6-mo change (US, 1991+)",mort30 (6m chg),1,-0.6060513562396178,6.378676638792247e-10,424
+"SAI (equal), 6-mo change (US, 1991+)",unemployment (6m chg),17,0.2582046166519203,0.00021958146925486684,422
+"SAI (equal), 6-mo change (US, 1991+)",10y Treasury (6m chg),1,-0.4830734144856873,1.8068467531620722e-10,424
+"SAI (equal), 6-mo change (US, 1991+)",housing starts 1-unit (6m % chg),1,0.40062231938675413,0.0029162676041640926,424

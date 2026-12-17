@@ -1,0 +1,18 @@
+concept,source,latest,month
+Months' supply,"Redfin (all homes, SA)",4.6,2026-11
+Months' supply,"NAR existing homes (FRED, SA)",5.2,2026-11
+Months' supply,Census new homes (SA),8.0,2026-10
+Months' supply,Realtor.com active/pending (not months' supply; ratio),3.291331510575302,2026-11
+Months' supply,Zillow inventory / sales count,5.6314574338286345,2026-11
+Days on market,Redfin median DOM (SA),52.0,2026-11
+Days on market,Realtor.com median DOM (active listings),67.0,2026-11
+Price YoY %,Case-Shiller National (SA),2.099501425587391,2026-09
+Price YoY %,FHFA purchase-only (SA),2.521279785933439,2026-09
+Price YoY %,Zillow ZHVI,0.7732194238640133,2026-11
+Price YoY %,Redfin median sale price (SA),-0.903793400939179,2026-11
+Price YoY %,Redfin RHPI repeat-sales,3.201076779026213,2026-10
+Price-cut share %,Redfin share of active listings with price drop,20.32,2026-11
+Price-cut share %,Realtor.com price-reduced share,19.040000000000003,2026-11
+Price-cut share %,Zillow share of listings with price cut,25.35436532282475,2026-11
+Sale-to-list %,Redfin (SA),98.37,2026-11
+Sale-to-list %,Zillow mean sale-to-list,98.30342001311952,2026-10

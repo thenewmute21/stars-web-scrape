@@ -1,0 +1,38 @@
+metric,variant,today,ref_2008,worse_today
+Census new-home months' supply,worst 3-mo avg 2007-07..2011-12 (pre-registered),8.6,11.6,False
+Census new-home months' supply,worst single month 2007-07..2011-12,8.6,12.2,False
+Census new-home months' supply,calendar 2008 average,8.6,10.674999999999999,False
+Census new-home months' supply,same-calendar-months 2008 (Sep-Nov) average,8.6,11.299999999999999,False
+Census new-home months' supply,least-bad 3-mo in 2008 (harshest test for 'not worse'),8.6,9.833333333333334,False
+Real Case-Shiller YoY,worst 3-mo avg 2007-07..2011-12 (pre-registered),-1.444111117886952,-13.73311259805083,False
+Real Case-Shiller YoY,worst single month 2007-07..2011-12,-1.444111117886952,-13.976275033924868,False
+Real Case-Shiller YoY,calendar 2008 average,-1.444111117886952,-12.19890159159641,False
+Real Case-Shiller YoY,same-calendar-months 2008 (Sep-Nov) average,-1.444111117886952,-13.126575453106755,False
+Real Case-Shiller YoY,least-bad 3-mo in 2008 (harshest test for 'not worse'),-1.444111117886952,-10.663357229533702,False
+NMDB 90+ dlq,worst 3-mo avg 2007-07..2011-12 (pre-registered),1.0,4.6,False
+NMDB 90+ dlq,worst single month 2007-07..2011-12,1.0,4.6,False
+NMDB 90+ dlq,calendar 2008 average,1.0,1.9750000000000003,False
+NMDB 90+ dlq,same-calendar-months 2008 (Sep-Nov) average,1.0,2.4,False
+NMDB 90+ dlq,least-bad 3-mo in 2008 (harshest test for 'not worse'),1.0,1.6,False
+Zillow sales count,worst 3-mo avg 2007-07..2011-12 (pre-registered),313618.4722222222,244736.75,False
+Zillow sales count,worst single month 2007-07..2011-12,313618.4722222222,243738.58333333334,False
+CA C.A.R. UII,worst 3-mo avg 2007-07..2011-12 (pre-registered),3.733333333333333,15.166666666666666,False
+CA C.A.R. UII,worst single month 2007-07..2011-12,3.733333333333333,16.6,False
+CA C.A.R. UII,calendar 2008 average,3.733333333333333,9.116666666666665,False
+CA C.A.R. UII,same-calendar-months 2008 (Sep-Nov) average,3.733333333333333,6.566666666666666,False
+CA C.A.R. UII,least-bad 3-mo in 2008 (harshest test for 'not worse'),3.733333333333333,6.266666666666666,False
+CA C.A.R. DOM,worst 3-mo avg 2007-07..2011-12 (pre-registered),28.666666666666668,68.93333333333334,False
+CA C.A.R. DOM,worst single month 2007-07..2011-12,28.666666666666668,70.8,False
+CA C.A.R. DOM,calendar 2008 average,28.666666666666668,52.05833333333333,False
+CA C.A.R. DOM,same-calendar-months 2008 (Sep-Nov) average,28.666666666666668,45.36666666666667,False
+CA C.A.R. DOM,least-bad 3-mo in 2008 (harshest test for 'not worse'),28.666666666666668,45.366666666666674,False
+OC C.A.R. UII,worst 3-mo avg 2007-07..2011-12 (pre-registered),3.1999999999999997,17.133333333333333,False
+OC C.A.R. UII,worst single month 2007-07..2011-12,3.1999999999999997,21.5,False
+OC C.A.R. UII,calendar 2008 average,3.1999999999999997,10.416666666666666,False
+OC C.A.R. UII,same-calendar-months 2008 (Sep-Nov) average,3.1999999999999997,7.666666666666667,False
+OC C.A.R. UII,least-bad 3-mo in 2008 (harshest test for 'not worse'),3.1999999999999997,7.433333333333333,False
+Riverside C.A.R. UII,worst 3-mo avg 2007-07..2011-12 (pre-registered),4.3999999999999995,22.044261497113386,False
+Riverside C.A.R. UII,worst single month 2007-07..2011-12,4.3999999999999995,23.82274247491639,False
+Riverside C.A.R. UII,calendar 2008 average,4.3999999999999995,8.72554120222775,False
+Riverside C.A.R. UII,same-calendar-months 2008 (Sep-Nov) average,4.3999999999999995,5.326534338375665,False
+Riverside C.A.R. UII,least-bad 3-mo in 2008 (harshest test for 'not worse'),4.3999999999999995,4.9467109854468,False

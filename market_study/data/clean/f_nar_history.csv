@@ -1,0 +1,441 @@
+date,freq,geo_level,geo,source,series,value,units,sa,vintage
+2008-11-01,M,nation,United States,NAR (via CNNMoney),nar_distressed_share,45.0,percent of sales,NSA,2026-12-17
+2009-01-01,A,nation,United States,NAR (via RISMedia),nar_distressed_share,36.0,percent of sales,NSA,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,45.0,percent of sales,NSA,2026-12-17
+2009-06-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,31.0,percent of sales,NSA,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,31.0,percent of sales,NSA,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,29.0,percent of sales,NSA,2026-12-17
+2009-10-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,30.0,percent of sales,NSA,2026-12-17
+2010-02-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,35.0,percent of sales,NSA,2026-12-17
+2010-03-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,35.0,percent of sales,NSA,2026-12-17
+2010-07-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,32.0,percent of sales,NSA,2026-12-17
+2010-08-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,34.0,percent of sales,NSA,2026-12-17
+2010-09-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,35.0,percent of sales,NSA,2026-12-17
+2010-10-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,34.0,percent of sales,NSA,2026-12-17
+2010-12-01,M,nation,United States,NAR (via CNBC),nar_distressed_share,36.0,percent of sales,NSA,2026-12-17
+2011-02-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,39.0,percent of sales,NSA,2026-12-17
+2011-03-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,40.0,percent of sales,NSA,2026-12-17
+2011-04-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,37.0,percent of sales,NSA,2026-12-17
+2011-05-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,31.0,percent of sales,NSA,2026-12-17
+2011-06-01,M,nation,United States,NAR (via CNNMoney),nar_distressed_share,30.0,percent of sales,NSA,2026-12-17
+2011-07-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,29.0,percent of sales,NSA,2026-12-17
+2011-08-01,M,nation,United States,NAR (Realtors Confidence Index),nar_distressed_share,31.0,percent of sales,NSA,2026-12-17
+2011-09-01,M,nation,United States,NAR (Realtors Confidence Index),nar_distressed_share,30.0,percent of sales,NSA,2026-12-17
+2012-01-01,M,nation,United States,NAR (via CNNMoney),nar_distressed_share,35.0,percent of sales,NSA,2026-12-17
+2012-02-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,34.0,percent of sales,NSA,2026-12-17
+2012-03-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,29.0,percent of sales,NSA,2026-12-17
+2012-04-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,28.0,percent of sales,NSA,2026-12-17
+2012-05-01,M,nation,United States,NAR (via HousingWire),nar_distressed_share,25.0,percent of sales,NSA,2026-12-17
+2012-06-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,25.0,percent of sales,NSA,2026-12-17
+2012-07-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,24.0,percent of sales,NSA,2026-12-17
+2012-08-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,22.0,percent of sales,NSA,2026-12-17
+2012-09-01,M,nation,United States,NAR (via Calculated Risk),nar_distressed_share,24.0,percent of sales,NSA,2026-12-17
+2006-03-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3190000.0,units,NSA,2026-12-17
+2006-04-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3380000.0,units,NSA,2026-12-17
+2006-05-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3600000.0,units,NSA,2026-12-17
+2006-06-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3730000.0,units,NSA,2026-12-17
+2006-07-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3860000.0,units,NSA,2026-12-17
+2006-09-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3750000.0,units,NSA,2026-12-17
+2006-10-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3850000.0,units,NSA,2026-12-17
+2007-01-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3550000.0,units,NSA,2026-12-17
+2007-02-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3750000.0,units,NSA,2026-12-17
+2007-03-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3750000.0,units,NSA,2026-12-17
+2007-05-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4431000.0,units,NSA,2026-12-17
+2007-06-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4196000.0,units,NSA,2026-12-17
+2007-10-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4450000.0,units,NSA,2026-12-17
+2007-11-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4270000.0,units,NSA,2026-12-17
+2008-02-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4030000.0,units,NSA,2026-12-17
+2008-04-01,M,nation,United States,NAR (via CNNMoney),nar_inventory,4550000.0,units,NSA,2026-12-17
+2008-05-01,M,nation,United States,NAR (via CNNMoney),nar_inventory,4490000.0,units,NSA,2026-12-17
+2008-06-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4490000.0,units,NSA,2026-12-17
+2008-07-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4570000.0,units,NSA,2026-12-17
+2008-10-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4230000.0,units,NSA,2026-12-17
+2008-11-01,M,nation,United States,NAR (via CNNMoney),nar_inventory,4200000.0,units,NSA,2026-12-17
+2008-12-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3680000.0,units,NSA,2026-12-17
+2009-01-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3600000.0,units,NSA,2026-12-17
+2009-02-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3800000.0,units,NSA,2026-12-17
+2009-03-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3740000.0,units,NSA,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3970000.0,units,NSA,2026-12-17
+2009-07-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4090000.0,units,NSA,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3620000.0,units,NSA,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3630000.0,units,NSA,2026-12-17
+2009-10-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3570000.0,units,NSA,2026-12-17
+2009-12-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3290000.0,units,NSA,2026-12-17
+2010-01-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3270000.0,units,NSA,2026-12-17
+2010-02-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3590000.0,units,NSA,2026-12-17
+2010-03-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3630000.0,units,NSA,2026-12-17
+2010-07-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,3980000.0,units,NSA,2026-12-17
+2010-09-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,4040000.0,units,NSA,2026-12-17
+2011-12-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,2320000.0,units,NSA,2026-12-17
+2012-01-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,2310000.0,units,NSA,2026-12-17
+2012-08-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,2400000.0,units,NSA,2026-12-17
+2012-09-01,M,nation,United States,NAR (via Calculated Risk),nar_inventory,2320000.0,units,NSA,2026-12-17
+2011-08-01,M,nation,United States,NAR (via National Mortgage Professional),nar_median_dom,92.0,days,NSA,2026-12-17
+2012-01-01,M,nation,United States,NAR (via RISMedia),nar_median_dom,99.0,days,NSA,2026-12-17
+2012-07-01,M,nation,United States,NAR (via National Mortgage Professional),nar_median_dom,69.0,days,NSA,2026-12-17
+2012-08-01,M,nation,United States,NAR (via National Mortgage Professional),nar_median_dom,70.0,days,NSA,2026-12-17
+2012-12-01,M,nation,United States,NAR (via RISMedia),nar_median_dom,73.0,days,NSA,2026-12-17
+2006-07-01,M,nation,United States,NAR (via HousingWire),nar_median_price,230400.0,USD,NSA,2026-12-17
+2007-01-01,A,nation,United States,NAR (via CNNMoney),nar_median_price,218900.0,USD,NSA,2026-12-17
+2007-05-01,M,nation,United States,NAR (via CNNMoney),nar_median_price,222700.0,USD,NSA,2026-12-17
+2008-01-01,A,nation,United States,NAR (via RISMedia),nar_median_price,198100.0,USD,NSA,2026-12-17
+2008-05-01,M,nation,United States,NAR (via CNNMoney),nar_median_price,208600.0,USD,NSA,2026-12-17
+2008-11-01,M,nation,United States,NAR (via CNNMoney),nar_median_price,181300.0,USD,NSA,2026-12-17
+2009-01-01,A,nation,United States,NAR (via RISMedia),nar_median_price,173500.0,USD,NSA,2026-12-17
+2011-12-01,M,nation,United States,NAR (via National Mortgage Professional),nar_median_price,164500.0,USD,NSA,2026-12-17
+2012-01-01,M,nation,United States,NAR (via CNNMoney),nar_median_price,154700.0,USD,NSA,2026-12-17
+2012-04-01,M,nation,United States,NAR (via HousingWire),nar_median_price,177400.0,USD,NSA,2026-12-17
+2006-04-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.0,months,NSA inventory / SA sales,2026-12-17
+2006-05-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.5,months,NSA inventory / SA sales,2026-12-17
+2006-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.8,months,NSA inventory / SA sales,2026-12-17
+2006-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.3,months,NSA inventory / SA sales,2026-12-17
+2006-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.3,months,NSA inventory / SA sales,2026-12-17
+2006-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.4,months,NSA inventory / SA sales,2026-12-17
+2006-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.6,months,NSA inventory / SA sales,2026-12-17
+2007-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.6,months,NSA inventory / SA sales,2026-12-17
+2007-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.8,months,NSA inventory / SA sales,2026-12-17
+2007-03-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.3,months,NSA inventory / SA sales,2026-12-17
+2007-05-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.8,months,NSA inventory / SA sales,2026-12-17
+2007-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.8,months,NSA inventory / SA sales,2026-12-17
+2007-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.4,months,NSA inventory / SA sales,2026-12-17
+2007-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.7,months,NSA inventory / SA sales,2026-12-17
+2007-11-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.3,months,NSA inventory / SA sales,2026-12-17
+2008-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.2,months,NSA inventory / SA sales,2026-12-17
+2008-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.6,months,NSA inventory / SA sales,2026-12-17
+2008-03-01,M,nation,United States,NAR (via CNNMoney),nar_months_supply,10.0,months,NSA inventory / SA sales,2026-12-17
+2008-04-01,M,nation,United States,NAR (via CNNMoney),nar_months_supply,11.2,months,NSA inventory / SA sales,2026-12-17
+2008-05-01,M,nation,United States,NAR (via CNNMoney),nar_months_supply,10.8,months,NSA inventory / SA sales,2026-12-17
+2008-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,11.1,months,NSA inventory / SA sales,2026-12-17
+2008-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,11.2,months,NSA inventory / SA sales,2026-12-17
+2008-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.0,months,NSA inventory / SA sales,2026-12-17
+2008-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.2,months,NSA inventory / SA sales,2026-12-17
+2008-11-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,11.2,months,NSA inventory / SA sales,2026-12-17
+2008-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.3,months,NSA inventory / SA sales,2026-12-17
+2009-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.7,months,NSA inventory / SA sales,2026-12-17
+2009-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.7,months,NSA inventory / SA sales,2026-12-17
+2009-03-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.8,months,NSA inventory / SA sales,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.2,months,NSA inventory / SA sales,2026-12-17
+2009-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.4,months,NSA inventory / SA sales,2026-12-17
+2009-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.3,months,NSA inventory / SA sales,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.5,months,NSA inventory / SA sales,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.8,months,NSA inventory / SA sales,2026-12-17
+2009-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.0,months,NSA inventory / SA sales,2026-12-17
+2009-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.2,months,NSA inventory / SA sales,2026-12-17
+2010-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.8,months,NSA inventory / SA sales,2026-12-17
+2010-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.6,months,NSA inventory / SA sales,2026-12-17
+2010-03-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.1,months,NSA inventory / SA sales,2026-12-17
+2010-04-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.4,months,NSA inventory / SA sales,2026-12-17
+2010-05-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.3,months,NSA inventory / SA sales,2026-12-17
+2010-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.9,months,NSA inventory / SA sales,2026-12-17
+2010-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,12.5,months,NSA inventory / SA sales,2026-12-17
+2010-08-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,12.0,months,NSA inventory / SA sales,2026-12-17
+2010-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.6,months,NSA inventory / SA sales,2026-12-17
+2010-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,10.5,months,NSA inventory / SA sales,2026-12-17
+2010-11-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.5,months,NSA inventory / SA sales,2026-12-17
+2010-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.1,months,NSA inventory / SA sales,2026-12-17
+2011-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.5,months,NSA inventory / SA sales,2026-12-17
+2011-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.6,months,NSA inventory / SA sales,2026-12-17
+2011-03-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.3,months,NSA inventory / SA sales,2026-12-17
+2011-04-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.0,months,NSA inventory / SA sales,2026-12-17
+2011-05-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.3,months,NSA inventory / SA sales,2026-12-17
+2011-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.2,months,NSA inventory / SA sales,2026-12-17
+2011-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,9.5,months,NSA inventory / SA sales,2026-12-17
+2011-08-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.5,months,NSA inventory / SA sales,2026-12-17
+2011-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,8.3,months,NSA inventory / SA sales,2026-12-17
+2011-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.7,months,NSA inventory / SA sales,2026-12-17
+2011-11-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,7.0,months,NSA inventory / SA sales,2026-12-17
+2011-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.4,months,NSA inventory / SA sales,2026-12-17
+2012-01-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.1,months,NSA inventory / SA sales,2026-12-17
+2012-02-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.4,months,NSA inventory / SA sales,2026-12-17
+2012-04-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.5,months,NSA inventory / SA sales,2026-12-17
+2012-05-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.6,months,NSA inventory / SA sales,2026-12-17
+2012-06-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.5,months,NSA inventory / SA sales,2026-12-17
+2012-07-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.4,months,NSA inventory / SA sales,2026-12-17
+2012-08-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,6.1,months,NSA inventory / SA sales,2026-12-17
+2012-09-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,5.9,months,NSA inventory / SA sales,2026-12-17
+2012-10-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,5.4,months,NSA inventory / SA sales,2026-12-17
+2012-11-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,4.8,months,NSA inventory / SA sales,2026-12-17
+2012-12-01,M,nation,United States,NAR (via Calculated Risk),nar_months_supply,4.4,months,NSA inventory / SA sales,2026-12-17
+2002-01-01,A,nation,United States,NAR (via CNNMoney),nar_sales_annual,5560000.0,units,NSA,2026-12-17
+2003-01-01,A,nation,United States,NAR (via CNNMoney),nar_sales_annual,6100000.0,units,NSA,2026-12-17
+2005-01-01,A,nation,United States,NAR (via CNNMoney),nar_sales_annual,7070000.0,units,NSA,2026-12-17
+2007-01-01,A,nation,United States,NAR (via Calculated Risk),nar_sales_annual,5022000.0,units,NSA,2026-12-17
+2008-01-01,A,nation,United States,NAR (via Calculated Risk),nar_sales_annual,4124000.0,units,NSA,2026-12-17
+2009-01-01,A,nation,United States,NAR (via Calculated Risk),nar_sales_annual,4334000.0,units,NSA,2026-12-17
+2010-01-01,A,nation,United States,NAR (via U.S. House Oversight Committee (NAR testimony doc)),nar_sales_annual,4190000.0,units,NSA,2026-12-17
+2011-01-01,A,nation,United States,NAR (via Calculated Risk),nar_sales_annual,4260000.0,units,NSA,2026-12-17
+2012-01-01,A,nation,United States,NAR (via Calculated Risk),nar_sales_annual,4650000.0,units,NSA,2026-12-17
+1999-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5230000.0,"units, SAAR",SA,2026-12-17
+1999-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5100000.0,"units, SAAR",SA,2026-12-17
+1999-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5150000.0,"units, SAAR",SA,2026-12-17
+1999-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5080000.0,"units, SAAR",SA,2026-12-17
+1999-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5190000.0,"units, SAAR",SA,2026-12-17
+1999-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5430000.0,"units, SAAR",SA,2026-12-17
+1999-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5250000.0,"units, SAAR",SA,2026-12-17
+1999-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5230000.0,"units, SAAR",SA,2026-12-17
+1999-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5120000.0,"units, SAAR",SA,2026-12-17
+1999-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5110000.0,"units, SAAR",SA,2026-12-17
+1999-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5090000.0,"units, SAAR",SA,2026-12-17
+1999-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5080000.0,"units, SAAR",SA,2026-12-17
+2000-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5230000.0,"units, SAAR",SA,2026-12-17
+2000-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5120000.0,"units, SAAR",SA,2026-12-17
+2000-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5190000.0,"units, SAAR",SA,2026-12-17
+2000-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5200000.0,"units, SAAR",SA,2026-12-17
+2000-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5110000.0,"units, SAAR",SA,2026-12-17
+2000-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5130000.0,"units, SAAR",SA,2026-12-17
+2000-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5110000.0,"units, SAAR",SA,2026-12-17
+2000-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5170000.0,"units, SAAR",SA,2026-12-17
+2000-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5290000.0,"units, SAAR",SA,2026-12-17
+2000-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5250000.0,"units, SAAR",SA,2026-12-17
+2000-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5350000.0,"units, SAAR",SA,2026-12-17
+2000-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5100000.0,"units, SAAR",SA,2026-12-17
+2001-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5100000.0,"units, SAAR",SA,2026-12-17
+2001-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5230000.0,"units, SAAR",SA,2026-12-17
+2001-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5450000.0,"units, SAAR",SA,2026-12-17
+2001-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5320000.0,"units, SAAR",SA,2026-12-17
+2001-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5270000.0,"units, SAAR",SA,2026-12-17
+2001-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5430000.0,"units, SAAR",SA,2026-12-17
+2001-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5430000.0,"units, SAAR",SA,2026-12-17
+2001-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5480000.0,"units, SAAR",SA,2026-12-17
+2001-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5230000.0,"units, SAAR",SA,2026-12-17
+2001-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5250000.0,"units, SAAR",SA,2026-12-17
+2001-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5240000.0,"units, SAAR",SA,2026-12-17
+2001-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5490000.0,"units, SAAR",SA,2026-12-17
+2002-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5860000.0,"units, SAAR",SA,2026-12-17
+2002-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5900000.0,"units, SAAR",SA,2026-12-17
+2002-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5630000.0,"units, SAAR",SA,2026-12-17
+2002-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5670000.0,"units, SAAR",SA,2026-12-17
+2002-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5640000.0,"units, SAAR",SA,2026-12-17
+2002-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5510000.0,"units, SAAR",SA,2026-12-17
+2002-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5410000.0,"units, SAAR",SA,2026-12-17
+2002-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5360000.0,"units, SAAR",SA,2026-12-17
+2002-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5520000.0,"units, SAAR",SA,2026-12-17
+2002-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5680000.0,"units, SAAR",SA,2026-12-17
+2002-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5730000.0,"units, SAAR",SA,2026-12-17
+2002-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5970000.0,"units, SAAR",SA,2026-12-17
+2003-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6030000.0,"units, SAAR",SA,2026-12-17
+2003-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6020000.0,"units, SAAR",SA,2026-12-17
+2003-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5860000.0,"units, SAAR",SA,2026-12-17
+2003-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5840000.0,"units, SAAR",SA,2026-12-17
+2003-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5940000.0,"units, SAAR",SA,2026-12-17
+2003-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5940000.0,"units, SAAR",SA,2026-12-17
+2003-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6270000.0,"units, SAAR",SA,2026-12-17
+2003-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6520000.0,"units, SAAR",SA,2026-12-17
+2003-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6580000.0,"units, SAAR",SA,2026-12-17
+2003-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6390000.0,"units, SAAR",SA,2026-12-17
+2003-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6230000.0,"units, SAAR",SA,2026-12-17
+2003-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6490000.0,"units, SAAR",SA,2026-12-17
+2004-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6230000.0,"units, SAAR",SA,2026-12-17
+2004-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6410000.0,"units, SAAR",SA,2026-12-17
+2004-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6660000.0,"units, SAAR",SA,2026-12-17
+2004-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6730000.0,"units, SAAR",SA,2026-12-17
+2004-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6850000.0,"units, SAAR",SA,2026-12-17
+2004-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6920000.0,"units, SAAR",SA,2026-12-17
+2004-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6840000.0,"units, SAAR",SA,2026-12-17
+2004-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6700000.0,"units, SAAR",SA,2026-12-17
+2004-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6680000.0,"units, SAAR",SA,2026-12-17
+2004-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6850000.0,"units, SAAR",SA,2026-12-17
+2004-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6960000.0,"units, SAAR",SA,2026-12-17
+2004-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6890000.0,"units, SAAR",SA,2026-12-17
+2005-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7100000.0,"units, SAAR",SA,2026-12-17
+2005-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6880000.0,"units, SAAR",SA,2026-12-17
+2005-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6960000.0,"units, SAAR",SA,2026-12-17
+2005-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7120000.0,"units, SAAR",SA,2026-12-17
+2005-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7080000.0,"units, SAAR",SA,2026-12-17
+2005-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7180000.0,"units, SAAR",SA,2026-12-17
+2005-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7140000.0,"units, SAAR",SA,2026-12-17
+2005-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7230000.0,"units, SAAR",SA,2026-12-17
+2005-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7250000.0,"units, SAAR",SA,2026-12-17
+2005-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7100000.0,"units, SAAR",SA,2026-12-17
+2005-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,7030000.0,"units, SAAR",SA,2026-12-17
+2005-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6840000.0,"units, SAAR",SA,2026-12-17
+2006-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6720000.0,"units, SAAR",SA,2026-12-17
+2006-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6840000.0,"units, SAAR",SA,2026-12-17
+2006-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6830000.0,"units, SAAR",SA,2026-12-17
+2006-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6700000.0,"units, SAAR",SA,2026-12-17
+2006-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6580000.0,"units, SAAR",SA,2026-12-17
+2006-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6480000.0,"units, SAAR",SA,2026-12-17
+2006-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6320000.0,"units, SAAR",SA,2026-12-17
+2006-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6340000.0,"units, SAAR",SA,2026-12-17
+2006-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6280000.0,"units, SAAR",SA,2026-12-17
+2006-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6360000.0,"units, SAAR",SA,2026-12-17
+2006-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6340000.0,"units, SAAR",SA,2026-12-17
+2006-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,6400000.0,"units, SAAR",SA,2026-12-17
+2007-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5740000.0,"units, SAAR",SA,2026-12-17
+2007-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5790000.0,"units, SAAR",SA,2026-12-17
+2007-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5460000.0,"units, SAAR",SA,2026-12-17
+2007-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5290000.0,"units, SAAR",SA,2026-12-17
+2007-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5270000.0,"units, SAAR",SA,2026-12-17
+2007-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5120000.0,"units, SAAR",SA,2026-12-17
+2007-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5070000.0,"units, SAAR",SA,2026-12-17
+2007-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4870000.0,"units, SAAR",SA,2026-12-17
+2007-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4580000.0,"units, SAAR",SA,2026-12-17
+2007-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4430000.0,"units, SAAR",SA,2026-12-17
+2007-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4460000.0,"units, SAAR",SA,2026-12-17
+2007-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4410000.0,"units, SAAR",SA,2026-12-17
+2008-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4170000.0,"units, SAAR",SA,2026-12-17
+2008-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4120000.0,"units, SAAR",SA,2026-12-17
+2008-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4160000.0,"units, SAAR",SA,2026-12-17
+2008-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4110000.0,"units, SAAR",SA,2026-12-17
+2008-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4140000.0,"units, SAAR",SA,2026-12-17
+2008-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4090000.0,"units, SAAR",SA,2026-12-17
+2008-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4150000.0,"units, SAAR",SA,2026-12-17
+2008-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4190000.0,"units, SAAR",SA,2026-12-17
+2008-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4270000.0,"units, SAAR",SA,2026-12-17
+2008-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4090000.0,"units, SAAR",SA,2026-12-17
+2008-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3770000.0,"units, SAAR",SA,2026-12-17
+2008-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4010000.0,"units, SAAR",SA,2026-12-17
+2009-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3820000.0,"units, SAAR",SA,2026-12-17
+2009-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3970000.0,"units, SAAR",SA,2026-12-17
+2009-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3860000.0,"units, SAAR",SA,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3900000.0,"units, SAAR",SA,2026-12-17
+2009-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4000000.0,"units, SAAR",SA,2026-12-17
+2009-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4100000.0,"units, SAAR",SA,2026-12-17
+2009-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4370000.0,"units, SAAR",SA,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4450000.0,"units, SAAR",SA,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4620000.0,"units, SAAR",SA,2026-12-17
+2009-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5020000.0,"units, SAAR",SA,2026-12-17
+2009-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,5440000.0,"units, SAAR",SA,2026-12-17
+2009-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4400000.0,"units, SAAR",SA,2026-12-17
+2010-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4190000.0,"units, SAAR",SA,2026-12-17
+2010-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4270000.0,"units, SAAR",SA,2026-12-17
+2010-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4490000.0,"units, SAAR",SA,2026-12-17
+2010-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4820000.0,"units, SAAR",SA,2026-12-17
+2010-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4880000.0,"units, SAAR",SA,2026-12-17
+2010-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4450000.0,"units, SAAR",SA,2026-12-17
+2010-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3450000.0,"units, SAAR",SA,2026-12-17
+2010-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3680000.0,"units, SAAR",SA,2026-12-17
+2010-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3840000.0,"units, SAAR",SA,2026-12-17
+2010-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,3830000.0,"units, SAAR",SA,2026-12-17
+2010-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4020000.0,"units, SAAR",SA,2026-12-17
+2010-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4270000.0,"units, SAAR",SA,2026-12-17
+2011-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4420000.0,"units, SAAR",SA,2026-12-17
+2011-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4160000.0,"units, SAAR",SA,2026-12-17
+2011-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4260000.0,"units, SAAR",SA,2026-12-17
+2011-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4170000.0,"units, SAAR",SA,2026-12-17
+2011-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4140000.0,"units, SAAR",SA,2026-12-17
+2011-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4230000.0,"units, SAAR",SA,2026-12-17
+2011-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4150000.0,"units, SAAR",SA,2026-12-17
+2011-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4380000.0,"units, SAAR",SA,2026-12-17
+2011-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4330000.0,"units, SAAR",SA,2026-12-17
+2011-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4340000.0,"units, SAAR",SA,2026-12-17
+2011-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4390000.0,"units, SAAR",SA,2026-12-17
+2011-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4350000.0,"units, SAAR",SA,2026-12-17
+2012-01-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4480000.0,"units, SAAR",SA,2026-12-17
+2012-02-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4580000.0,"units, SAAR",SA,2026-12-17
+2012-03-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4520000.0,"units, SAAR",SA,2026-12-17
+2012-04-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4590000.0,"units, SAAR",SA,2026-12-17
+2012-05-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4600000.0,"units, SAAR",SA,2026-12-17
+2012-06-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4470000.0,"units, SAAR",SA,2026-12-17
+2012-07-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4530000.0,"units, SAAR",SA,2026-12-17
+2012-08-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4760000.0,"units, SAAR",SA,2026-12-17
+2012-09-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4710000.0,"units, SAAR",SA,2026-12-17
+2012-10-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4790000.0,"units, SAAR",SA,2026-12-17
+2012-11-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4960000.0,"units, SAAR",SA,2026-12-17
+2012-12-01,M,nation,United States,NAR (via Trading Economics CSV on GitHub),nar_sales_saar,4890000.0,"units, SAAR",SA,2026-12-17
+2005-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,4.8,months,SA,2026-12-17
+2005-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,4.9,months,SA,2026-12-17
+2005-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,4.9,months,SA,2026-12-17
+2006-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,5.1,months,SA,2026-12-17
+2006-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,5.1,months,SA,2026-12-17
+2006-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,5.4,months,SA,2026-12-17
+2006-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,5.9,months,SA,2026-12-17
+2006-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.2,months,SA,2026-12-17
+2006-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.7,months,SA,2026-12-17
+2006-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.2,months,SA,2026-12-17
+2006-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.88,months,SA,2026-12-17
+2006-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.21,months,SA,2026-12-17
+2006-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.03,months,SA,2026-12-17
+2006-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.93,months,SA,2026-12-17
+2006-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.85,months,SA,2026-12-17
+2007-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.87,months,SA,2026-12-17
+2007-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.78,months,SA,2026-12-17
+2007-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.53,months,SA,2026-12-17
+2007-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.02,months,SA,2026-12-17
+2007-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.4,months,SA,2026-12-17
+2007-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.55,months,SA,2026-12-17
+2007-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.75,months,SA,2026-12-17
+2007-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.96,months,SA,2026-12-17
+2007-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.1,months,SA,2026-12-17
+2007-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.12,months,SA,2026-12-17
+2007-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.74,months,SA,2026-12-17
+2007-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.32,months,SA,2026-12-17
+2008-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.74,months,SA,2026-12-17
+2008-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.77,months,SA,2026-12-17
+2008-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.18,months,SA,2026-12-17
+2008-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.51,months,SA,2026-12-17
+2008-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.02,months,SA,2026-12-17
+2008-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.39,months,SA,2026-12-17
+2008-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.73,months,SA,2026-12-17
+2008-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.59,months,SA,2026-12-17
+2008-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.27,months,SA,2026-12-17
+2008-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.43,months,SA,2026-12-17
+2008-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,10.32,months,SA,2026-12-17
+2008-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.69,months,SA,2026-12-17
+2009-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.99,months,SA,2026-12-17
+2009-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.66,months,SA,2026-12-17
+2009-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.56,months,SA,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,9.18,months,SA,2026-12-17
+2009-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.82,months,SA,2026-12-17
+2009-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.39,months,SA,2026-12-17
+2009-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.03,months,SA,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.6,months,SA,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.51,months,SA,2026-12-17
+2009-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.68,months,SA,2026-12-17
+2009-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,6.26,months,SA,2026-12-17
+2009-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,7.62,months,SA,2026-12-17
+2010-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.2,months,SA,2026-12-17
+2010-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_months_supply_frbsa,8.48,months,SA,2026-12-17
+2005-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,6230000.0,"units, SAAR",SA,2026-12-17
+2005-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,6140000.0,"units, SAAR",SA,2026-12-17
+2005-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5860000.0,"units, SAAR",SA,2026-12-17
+2006-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5790000.0,"units, SAAR",SA,2026-12-17
+2006-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,6050000.0,"units, SAAR",SA,2026-12-17
+2006-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,6040000.0,"units, SAAR",SA,2026-12-17
+2006-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5910000.0,"units, SAAR",SA,2026-12-17
+2006-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5860000.0,"units, SAAR",SA,2026-12-17
+2006-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5800000.0,"units, SAAR",SA,2026-12-17
+2006-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5510000.0,"units, SAAR",SA,2026-12-17
+2006-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5510000.0,"units, SAAR",SA,2026-12-17
+2006-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5430000.0,"units, SAAR",SA,2026-12-17
+2006-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5510000.0,"units, SAAR",SA,2026-12-17
+2006-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5490000.0,"units, SAAR",SA,2026-12-17
+2006-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5500000.0,"units, SAAR",SA,2026-12-17
+2007-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5670000.0,"units, SAAR",SA,2026-12-17
+2007-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5880000.0,"units, SAAR",SA,2026-12-17
+2007-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5350000.0,"units, SAAR",SA,2026-12-17
+2007-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5240000.0,"units, SAAR",SA,2026-12-17
+2007-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5190000.0,"units, SAAR",SA,2026-12-17
+2007-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5020000.0,"units, SAAR",SA,2026-12-17
+2007-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5000000.0,"units, SAAR",SA,2026-12-17
+2007-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4790000.0,"units, SAAR",SA,2026-12-17
+2007-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4370000.0,"units, SAAR",SA,2026-12-17
+2007-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4370000.0,"units, SAAR",SA,2026-12-17
+2007-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4410000.0,"units, SAAR",SA,2026-12-17
+2007-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4320000.0,"units, SAAR",SA,2026-12-17
+2008-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4350000.0,"units, SAAR",SA,2026-12-17
+2008-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4470000.0,"units, SAAR",SA,2026-12-17
+2008-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4360000.0,"units, SAAR",SA,2026-12-17
+2008-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4340000.0,"units, SAAR",SA,2026-12-17
+2008-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4410000.0,"units, SAAR",SA,2026-12-17
+2008-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4260000.0,"units, SAAR",SA,2026-12-17
+2008-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4410000.0,"units, SAAR",SA,2026-12-17
+2008-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4350000.0,"units, SAAR",SA,2026-12-17
+2008-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4580000.0,"units, SAAR",SA,2026-12-17
+2008-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4370000.0,"units, SAAR",SA,2026-12-17
+2008-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4059999.9999999995,"units, SAAR",SA,2026-12-17
+2008-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4250000.0,"units, SAAR",SA,2026-12-17
+2009-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4050000.0,"units, SAAR",SA,2026-12-17
+2009-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4230000.0,"units, SAAR",SA,2026-12-17
+2009-03-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4080000.0,"units, SAAR",SA,2026-12-17
+2009-04-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4170000.0,"units, SAAR",SA,2026-12-17
+2009-05-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4220000.0,"units, SAAR",SA,2026-12-17
+2009-06-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4330000.0,"units, SAAR",SA,2026-12-17
+2009-07-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4610000.0,"units, SAAR",SA,2026-12-17
+2009-08-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4470000.0,"units, SAAR",SA,2026-12-17
+2009-09-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4860000.0,"units, SAAR",SA,2026-12-17
+2009-10-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5320000.0,"units, SAAR",SA,2026-12-17
+2009-11-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,5710000.0,"units, SAAR",SA,2026-12-17
+2009-12-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4760000.0,"units, SAAR",SA,2026-12-17
+2010-01-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4430000.0,"units, SAAR",SA,2026-12-17
+2010-02-01,M,nation,United States,NAR (via Federal Reserve Board Greenbook),nar_sf_sales_saar_frb,4370000.0,"units, SAAR",SA,2026-12-17

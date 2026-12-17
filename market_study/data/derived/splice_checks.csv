@@ -1,0 +1,19 @@
+check,a,b,n_overlap,first,last,unit,mean_diff,max_abs_diff,corr,note
+NAR existing-home sales SAAR,FRED EXHOSLUSM495S,NAR release PDFs (c_),13,2025-11-01,2026-11-01,%,0.0,0.0,1.0,
+NAR months' supply,FRED HOSSUPUSM673N,NAR release PDFs (c_),13,2025-11-01,2026-11-01,%,0.0,0.0,1.0,
+NAR sales: history (f_) vs FRED,f_nar_history (post-benchmark TE vintage),FRED (13 months),0,,,,,,,no overlap; different eras; level comparison relies on NAR's Dec-2011 re-benchmark being carried in both
+"NAR months' supply 2006-10: total (f_, mixed vintages) vs Fed Board single-family (pre-benchmark)",f_ nar_months_supply,Fed Board SF months' supply,38,2006-04-01,2010-02-01,%,2.99,15.82,0.953,different coverage (total vs single-family); gauges vintage/definition noise
+New-home months' supply,Census NRS workbook,FRED MSACSR,766,1963-01-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. UII, California",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.11,4.0,0.999,
+"C.A.R. UII, Orange County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. UII, Los Angeles County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. UII, Riverside County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,-0.09,3.23,1.0,
+"C.A.R. median price, California",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.13,1.0,
+"C.A.R. median price, Orange County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. median price, Los Angeles County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. median price, Riverside County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. days on market, California",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.09,3.12,1.0,
+"C.A.R. days on market, Orange County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. days on market, Los Angeles County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+"C.A.R. days on market, Riverside County, CA",C.A.R. releases (c_),C.A.R. history workbook (e_),35,2023-12-01,2026-10-01,%,0.0,0.0,1.0,
+Redfin US sellers-vs-buyers gap,Redfin articles (quoted),Redfin Data Center CSV,25,2018-12-01,2026-11-01,pp,-4.92,11.68,0.972,articles may quote NSA figures or earlier vintages; difference in percentage points

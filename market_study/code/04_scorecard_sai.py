@@ -163,16 +163,28 @@ rows.append(compare(nat["nh_median_months_for_sale"], +1, "Median months on mark
 rows.append(compare(nat["nh_sales_saar"], -1, "New-home sales, SAAR (Census)", "Liquidity", G, "Census NRS via FRED HSN1F"))
 rows.append(compare(sa(nat["z_sales_count"]), -1, "Existing-home sales count (Zillow, STL-SA)", "Liquidity", G, "Zillow sales count (raw, all homes)", "STL SA; series starts 2008-02"))
 fpath = CLEAN / "f_nar_history.parquet"
+NAR_DISTRESS = None
 if fpath.exists():
     f = pd.read_parquet(fpath)
+    f = f[f.freq == "M"]
     f["date"] = pd.to_datetime(f["date"]).dt.to_period("M").dt.to_timestamp()
-    for ser, d, lab in [("nar_months_supply", +1, "Months' supply — existing homes (NAR, published figures)"),
-                        ("nar_existing_sales_saar", -1, "Existing-home sales SAAR (NAR, published figures)")]:
-        q = f[(f.series == ser)].groupby("date").value.last()
-        if len(q):
-            recent = nat["nar_ms_fred" if "months" in ser else "nar_sales_saar_fred"].dropna()
-            q = pd.concat([q, recent]).groupby(level=0).last().sort_index().asfreq("MS")
-            rows.append(compare(q, d, lab, "Liquidity", G, "NAR (quoted press releases) + FRED (13-mo window)"))
+    cn = pd.read_parquet(CLEAN / "c_nar_monthly.parquet")
+    cn = cn[cn.geo == "United States"]
+    cn["date"] = pd.to_datetime(cn["date"]).dt.to_period("M").dt.to_timestamp()
+
+    def nar(fs, cs, fred_col=None):
+        parts = [f[f.series == fs].groupby("date").value.last(), cn[cn.series == cs].groupby("date").value.last()]
+        if fred_col:
+            parts.append(nat[fred_col].dropna())
+        return pd.concat(parts).groupby(level=0).last().sort_index()
+
+    rows.append(compare(nar("nar_months_supply", "nar_months_supply", "nar_ms_fred"), +1,
+                        "Months' supply — existing homes (NAR; 2006-12 from quoted releases)", "Liquidity", G,
+                        "NAR via Calculated Risk/press releases (2006-12, 71 of 84 months); NAR/FRED 2025-26",
+                        "pre-Dec-2011 NAR inventory not re-benchmarked (~14% high)"))
+    rows.append(compare(nar("nar_sales_saar", "nar_sales_saar", "nar_sales_saar_fred"), -1,
+                        "Existing-home sales SAAR (NAR)", "Liquidity", G, "NAR via Trading Economics archive (1999-2012); NAR/FRED 2025-26"))
+    NAR_DISTRESS = nar("nar_distressed_share", "nar_rci_distressed_share")
 rows.append(compare(nat["real_cs_nat_yoy"].interpolate(limit=1), -1, "Real home-price YoY — Case-Shiller National (CPI-deflated)", "Pricing power", G, "S&P CoreLogic Case-Shiller via FRED; BLS CPI-U", "Oct-2025 CPI interpolated"))
 rows.append(compare(real_yoy(nat["real_fhfa_po"] * nat["cpi"] / 100, nat["cpi"].interpolate(limit=1)), -1, "Real home-price YoY — FHFA purchase-only (CPI-deflated)", "Pricing power", G, "FHFA HPI PO SA; BLS CPI-U"))
 rows.append(compare(real_yoy(nat["z_zhvi"], nat["cpi"].interpolate(limit=1)), -1, "Real home-value YoY — Zillow ZHVI (CPI-deflated)", "Pricing power", G, "Zillow ZHVI; BLS CPI-U"))
@@ -204,6 +216,22 @@ rows.append(dict(geo=G, dimension="Supply imbalance", metric="Proxy-implied gap,
                  today_value=float(bdf["latest_fit"].mean()), w2008_value=float(bdf["mean"].mean()),
                  worse_today=bool(bdf["latest_fit"].mean() > bdf["mean"].mean()),
                  status="worse today" if bdf["latest_fit"].mean() > bdf["mean"].mean() else "better today"))
+# Robustness: same test with the existing-home proxy (NAR months' supply bridged to Redfin months' supply).
+# Not scored: it became available only after the scored metric was fixed, and most of its 2008 points extrapolate.
+_nb_path = DERIVED / "backcast_gap_national.csv"
+if _nb_path.exists():
+    nb = pd.read_csv(_nb_path, index_col=0, parse_dates=True)
+    w = nb.loc[W0:W1, ["mean", "lo80", "hi80"]].rolling(3).mean()
+    m = w["mean"].idxmax()
+    rows.append(dict(geo=G, dimension="Supply imbalance",
+                     metric="Sellers-vs-buyers gap: published today vs 2008-window backcast on NAR existing-home months' supply — robustness",
+                     source="Redfin buyers/sellers (published) vs proxy on NAR months' supply bridged to Redfin months' supply",
+                     direction="higher=worse", counts_toward_verdict=False, today_value=pub, today_window="2026-09..2026-11",
+                     w2008_value=float(w.loc[m, "mean"]), w2008_month_end=str(m.date())[:7], w2008_hi80=float(w.loc[m, "hi80"]),
+                     worse_today=bool(pub > w.loc[m, "hi80"]), confidence="low",
+                     status=("worse today (outside 80% band)" if pub > w.loc[m, "hi80"] else "not distinguishable (inside 80% band)") +
+                     f"; 80% band {w.loc[m, 'lo80']:.0f}–{w.loc[m, 'hi80']:.0f}; "
+                     f"{nb.loc[W0:W1, 'extrapolated'].mean():.0%} of window months extrapolate beyond the 2013-26 fit range"))
 rows.append(compare(fser("fred_homeowner_vacancy_rate"), +1, "Homeowner vacancy rate (Census HVS) — context", "Supply imbalance", G, "Census HVS via FRED RHVRUSQ156N", "quarterly", counts=False))
 rows.append(compare(nat["nh_for_sale"], +1, "New homes for sale, count (Census) — context", "Supply imbalance", G, "Census NRS", counts=False))
 
@@ -211,6 +239,9 @@ rows.append(compare(nat["nmdb_90plus_dlq"], +1, "Mortgages 90+ days delinquent (
 rows.append(compare(nat["nmdb_in_foreclosure"], +1, "Mortgages in foreclosure (NMDB, % of loans)", "Financial stress", G, "FHFA/CFPB NMDB", "quarterly"))
 rows.append(compare(nat["nyfed_new_foreclosures_q"], +1, "New foreclosures (NY Fed CCP, thousands/quarter)", "Financial stress", G, "NY Fed HHDC", "quarterly"))
 rows.append(compare(fser("fred_delinq_sfr_mort_banks"), +1, "SFR mortgage delinquency at banks (Fed Board, %)", "Financial stress", G, "Federal Reserve via FRED DRSFRMACBS", "quarterly"))
+if NAR_DISTRESS is not None:
+    rows.append(compare(NAR_DISTRESS, +1, "Distressed share of existing-home sales (NAR REALTORS Confidence Index, %)", "Financial stress", G,
+                        "NAR RCI via quoted releases (2008-12, 30 months) and NAR 2025-26", "sparse monthly points"))
 rows.append(compare(nat["nmdb_neg_equity"], +1, "Negative-equity share (NMDB, from 2013)", "Financial stress", G, "FHFA/CFPB NMDB", "quarterly"))
 rows.append(compare(nat["unrate"], +1, "Unemployment rate — context", "Financial stress", G, "BLS via FRED UNRATE", counts=False))
 rows.append(compare(nat["mort30"], +1, "30-yr mortgage rate (Freddie Mac PMMS) — context", "Affordability (context)", G, "Freddie Mac PMMS", counts=False))

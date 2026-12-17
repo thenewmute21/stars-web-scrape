@@ -10,3 +10,4 @@ market_study/data/clean/b_zillow.csv
 market_study/data/clean/b_zillow_zip.csv
 market_study/data/clean/b_realtor.csv
 market_study/data/clean/b_redfin_tracker_cityzip.csv
+market_study/code/deck/node_modules/

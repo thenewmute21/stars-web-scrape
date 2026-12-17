@@ -1,0 +1,24 @@
+id,claim,stated,recomputed_from_raw,tolerance,result,raw_file
+1.0,"Redfin US % more sellers than buyers, Nov 2026",72.6,72.61,0.05,PASS,redfin/data_center/buyers_and_sellers/monthly/country.csv
+2.0,"Redfin US % more sellers than buyers, Nov 2025",46.4,46.36,0.05,PASS,redfin/data_center/buyers_and_sellers/monthly/country.csv
+3.0,Nov 2026 is the max of the Redfin US series (2013+),72.61,72.61,0.01,PASS,redfin/data_center/buyers_and_sellers/monthly/country.csv
+4.0,"Redfin Riverside metro gap, Nov 2026",93.63,93.63,0.01,PASS,redfin/data_center/buyers_and_sellers/monthly/top_50_metros.csv
+5.0,"Redfin San Diego metro gap, Nov 2026",46.98,46.98,0.01,PASS,redfin/data_center/buyers_and_sellers/monthly/top_50_metros.csv
+6.0,"Redfin share of actives with a price drop, Nov 2026 (SA)",20.3,20.32,0.05,PASS,redfin/data_center/price_drops/monthly/country.csv
+7.0,"NAR existing-home sales, Nov 2026 (M SAAR)",3.49,3.49,0.005,PASS,fred/EXHOSLUSM495S.csv
+8.0,"NAR existing-home sales, Jul 2010 (M SAAR, post-benchmark vintage)",3.45,3.45,0.005,PASS,nar_history/github/te_existing_home_sales_vechenn.csv
+8.1,"  same month, NAR first print (pre-benchmark, quoted) - context only",3.83,3.83,0.005,PASS,nar_history/quoted_figures.csv
+9.0,"30-yr mortgage rate, 1980–82 monthly-average peak (%)",18.45,18.454,0.01,PASS,fred/MORTGAGE30US.csv
+10.0,"30-yr mortgage rate, 2022–26 monthly-average peak (%)",7.62,7.62,0.01,PASS,fred/MORTGAGE30US.csv
+11.0,US unemployment peak 1980–82 (%),10.8,10.8,0.01,PASS,fred/UNRATE.csv
+12.0,US unemployment peak 2006–12 (%),10.0,10.0,0.01,PASS,fred/UNRATE.csv
+13.0,"New-home months' supply, worst 3-mo avg Jul 2007–Dec 2011",11.6,11.6,0.06,PASS,fred/MSACSR.csv
+14.0,"New-home sales, worst 3-mo avg Jul 2007–Dec 2011 (k SAAR)",289.0,289.333,1.0,PASS,fred/HSN1F.csv
+15.0,"NY Fed new foreclosures, 2026Q3 (thousands)",61.9,61.9,0.05,PASS,nyfed/hhd_c_report_2026q3.xlsx (Page 17)
+16.0,"NY Fed new foreclosures, 2008–11 worst quarter (thousands)",566.2,566.18,0.6,PASS,nyfed/hhd_c_report_2026q3.xlsx (Page 17)
+17.0,"Shiller real home price drawdown, 2006 peak to 2012 trough (%)",-35.7,-35.688,0.1,PASS,shiller/Fig3-1.xls
+18.0,"C.A.R. California Unsold Inventory Index, max 1990–96 (3-mo avg, months)",16.3,16.333,0.05,PASS,car/history/UnsoldInventoryIndex...xlsx
+19.0,"C.A.R. California Unsold Inventory Index, max 2006–12 (3-mo avg, months)",15.2,15.167,0.05,PASS,car/history/UnsoldInventoryIndex...xlsx
+20.0,"C.A.R. California median days on market, max 2006–12 (3-mo avg)",70.0,69.533,0.5,PASS,car/history/MedianTimeonMarket...xlsx
+21.0,"C.A.R. California median days on market, max 2022–26 (3-mo avg)",36.0,36.0,0.5,PASS,car/history/MedianTimeonMarket...xlsx
+22.0,"NAR distressed share of sales, 2008–12 peak (%, quoted; report says ~40%)",40.0,45.0,6.0,PASS,nar_history/quoted_figures.csv

@@ -3,7 +3,7 @@
   "dimensions": {
    "Liquidity": {
     "weight": 0.3,
-    "metrics_compared": 4,
+    "metrics_compared": 6,
     "worse": 0,
     "h1_holds": false,
     "confidence": "high"
@@ -24,7 +24,7 @@
    },
    "Financial stress": {
     "weight": 0.2,
-    "metrics_compared": 4,
+    "metrics_compared": 5,
     "worse": 0,
     "h1_holds": false,
     "confidence": "high"
