@@ -2,3 +2,11 @@ venv/
 __pycache__/
 .vscode
 market_study/data/raw/
+# market study: listing-level MLS data is never committed (IDX licence; public repo)
+market_study/data/clean/d_*
+# CSV twins of large tidy files (parquet versions are committed)
+market_study/data/clean/b_redfin_tracker.csv
+market_study/data/clean/b_zillow.csv
+market_study/data/clean/b_zillow_zip.csv
+market_study/data/clean/b_realtor.csv
+market_study/data/clean/b_redfin_tracker_cityzip.csv

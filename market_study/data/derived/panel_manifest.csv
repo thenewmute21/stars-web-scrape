@@ -1,0 +1,320 @@
+column,file,series,geo,sa,freq,start,end,n
+mort30,a_fred,fred_mortgage30us_m,United States,,,1971-04-01,2026-12-01,669
+unrate,a_fred,fred_unrate,United States,,,1948-01-01,2026-11-01,946
+cpi,a_fred,fred_cpiaucsl,United States,,,1947-01-01,2026-11-01,958
+usrec,a_fred,fred_usrec,United States,,,1854-12-01,2026-11-01,2064
+cs_nat_sa,a_fred,fred_cs_national_sa,United States,,,1987-01-01,2026-09-01,477
+cs20_sa,a_fred,fred_cs_20city_sa,United States,,,2000-01-01,2026-09-01,321
+fhfa_po_sa,a_fred,fred_fhfa_hpi_po_sa,United States,,,1991-01-01,2026-09-01,429
+dgs10,a_fred,fred_dgs10_m,United States,,,1962-01-01,2026-12-01,780
+umcsent,a_fred,fred_umcsent,United States,,,1952-11-01,2026-10-01,678
+nar_sales_saar_fred,a_fred,fred_nar_existing_sales,United States,,,2025-11-01,2026-11-01,13
+nar_ms_fred,a_fred,fred_nar_months_supply,United States,,,2025-11-01,2026-11-01,13
+payems,a_fred,fred_payems,United States,,,1939-01-01,2026-11-01,1055
+ahe,a_fred,fred_ahe_private,United States,,,2006-03-01,2026-11-01,249
+mspus_q,a_fred,fred_mspus,United States,,,1963-01-01,2026-07-01,255
+nh_months_supply,a_census,census_nrs_months_supply_sa,United States,,,1963-01-01,2026-10-01,766
+nh_sales_saar,a_census,census_nrs_sold_saar,United States,,,1963-01-01,2026-10-01,766
+nh_for_sale,a_census,census_nrs_for_sale_sa,United States,,,1963-01-01,2026-10-01,766
+nh_median_months_for_sale,a_census,census_nrs_median_months_for_sale,United States,,,1975-01-01,2026-10-01,622
+nh_for_sale_completed,a_census,census_nrs_for_sale_completed_sa,United States,,,1999-01-01,2026-10-01,334
+starts_1u,a_census,census_nrc_starts_1unit_saar,United States,,,1959-01-01,2026-10-01,814
+rf_months_supply,b_redfin_tracker,rf_months_of_supply,United States,SA,,2012-01-01,2026-11-01,179
+rf_months_supply_nsa,b_redfin_tracker,rf_months_of_supply,United States,NSA,,2012-01-01,2026-11-01,179
+rf_dom,b_redfin_tracker,rf_median_days_on_market,United States,SA,,2012-01-01,2026-11-01,179
+rf_dom_nsa,b_redfin_tracker,rf_median_days_on_market,United States,NSA,,2012-01-01,2026-11-01,179
+rf_sale_to_list,b_redfin_tracker,rf_average_sale_to_list_ratio,United States,SA,,2012-01-01,2026-11-01,179
+rf_sale_to_list_nsa,b_redfin_tracker,rf_average_sale_to_list_ratio,United States,NSA,,2012-01-01,2026-11-01,179
+rf_sold,b_redfin_tracker,rf_homes_sold,United States,SA,,2012-01-01,2026-11-01,179
+rf_sold_nsa,b_redfin_tracker,rf_homes_sold,United States,NSA,,2012-01-01,2026-11-01,179
+rf_pending,b_redfin_tracker,rf_pending_sales,United States,SA,,2012-01-01,2026-11-01,179
+rf_pending_nsa,b_redfin_tracker,rf_pending_sales,United States,NSA,,2012-01-01,2026-11-01,179
+rf_active,b_redfin_tracker,rf_active_listings,United States,SA,,2012-01-01,2026-11-01,179
+rf_active_nsa,b_redfin_tracker,rf_active_listings,United States,NSA,,2012-01-01,2026-11-01,179
+rf_inventory,b_redfin_tracker,rf_inventory,United States,SA,,2012-01-01,2026-11-01,179
+rf_inventory_nsa,b_redfin_tracker,rf_inventory,United States,NSA,,2012-01-01,2026-11-01,179
+rf_new_listings,b_redfin_tracker,rf_new_listings,United States,SA,,2012-01-01,2026-11-01,179
+rf_new_listings_nsa,b_redfin_tracker,rf_new_listings,United States,NSA,,2012-01-01,2026-11-01,179
+rf_pct_active_price_drop,b_redfin_tracker,rf_pd_percent_active_with_price_drops,United States,SA,,2012-01-01,2026-11-01,179
+rf_pct_active_price_drop_nsa,b_redfin_tracker,rf_pd_percent_active_with_price_drops,United States,NSA,,2012-01-01,2026-11-01,179
+rf_share_above_list,b_redfin_tracker,rf_share_sold_above_list,United States,SA,,2012-01-01,2026-11-01,179
+rf_share_above_list_nsa,b_redfin_tracker,rf_share_sold_above_list,United States,NSA,,2012-01-01,2026-11-01,179
+rf_delisted_share,b_redfin_tracker,rf_dl_share_of_listings_delisted,United States,SA,,2016-01-01,2025-10-01,118
+rf_delisted_share_nsa,b_redfin_tracker,rf_dl_share_of_listings_delisted,United States,NSA,,2016-01-01,2025-10-01,118
+rf_rhpi,b_redfin_tracker,rf_rhpi_redfin_home_price_index,United States,SA,,2012-01-01,2026-10-01,178
+rf_rhpi_nsa,b_redfin_tracker,rf_rhpi_redfin_home_price_index,United States,NSA,,2012-01-01,2026-10-01,178
+rf_median_sale_price,b_redfin_tracker,rf_median_sale_price,United States,SA,,2012-01-01,2026-11-01,179
+rf_median_sale_price_nsa,b_redfin_tracker,rf_median_sale_price,United States,NSA,,2012-01-01,2026-11-01,179
+rf_pct_inv_over60,b_redfin_tracker,rf_percent_inventory_over_60_days,United States,SA,,2012-01-01,2026-11-01,179
+rf_pct_inv_over60_nsa,b_redfin_tracker,rf_percent_inventory_over_60_days,United States,NSA,,2012-01-01,2026-11-01,179
+rf_age_inventory,b_redfin_tracker,rf_age_of_inventory,United States,SA,,2012-01-01,2026-11-01,179
+rf_age_inventory_nsa,b_redfin_tracker,rf_age_of_inventory,United States,NSA,,2012-01-01,2026-11-01,179
+rf_cancel_pct_pending,b_redfin_tracker,rf_cc_percent_of_pending_sales,United States,SA,,2012-01-01,2026-11-01,179
+rf_cancel_pct_pending_nsa,b_redfin_tracker,rf_cc_percent_of_pending_sales,United States,NSA,,2012-01-01,2026-11-01,179
+rf_gap,b_redfin_buyers_sellers,rf_bs_seller_buyer_pct_difference,United States,,,2013-01-01,2026-11-01,167
+rf_sellers,b_redfin_buyers_sellers,rf_bs_sellers,United States,,,2013-01-01,2026-11-01,167
+rf_buyers,b_redfin_buyers_sellers,rf_bs_buyers,United States,,,2013-01-01,2026-11-01,167
+rdc_active,b_realtor,rdc_active_listing_count,United States,,,2016-07-01,2026-11-01,125
+rdc_new,b_realtor,rdc_new_listing_count,United States,,,2016-07-01,2026-11-01,125
+rdc_pending,b_realtor,rdc_pending_listing_count,United States,,,2016-07-01,2026-11-01,125
+rdc_dom,b_realtor,rdc_median_days_on_market,United States,,,2016-07-01,2026-11-01,125
+rdc_price_reduced_share,b_realtor,rdc_price_reduced_share,United States,,,2016-07-01,2026-11-01,125
+rdc_pending_ratio,b_realtor,rdc_pending_ratio,United States,,,2016-07-01,2026-11-01,125
+rdc_median_list_price,b_realtor,rdc_median_listing_price,United States,,,2016-07-01,2026-11-01,125
+z_sales_count,b_zillow,zillow_sales_count_nowcast,United States,,,2008-02-01,2026-11-01,226
+z_share_price_cut,b_zillow,zillow_share_listings_price_cut_sm,United States,,,2018-03-01,2026-11-01,105
+z_inventory,b_zillow,zillow_for_sale_inventory_sm,United States,,,2018-03-01,2026-11-01,105
+z_newly_pending,b_zillow,zillow_newly_pending_sm,United States,,,2018-03-01,2026-11-01,105
+z_zhvi,b_zillow,zillow_zhvi_all_mid_sm_sa,United States,,,2000-03-01,2026-11-01,321
+z_sale_to_list,b_zillow,zillow_mean_sale_to_list_sm,United States,,,2018-03-01,2026-10-01,104
+nmdb_90plus_dlq,a_fhfa,nmdb_perf_p90dl,United States,,,2002-01-01,2026-04-01,98
+nmdb_in_foreclosure,a_fhfa,nmdb_perf_pforecl,United States,,,2002-01-01,2026-04-01,98
+nmdb_neg_equity,a_fhfa,nmdb_out_pct_mtmltv_gt100,United States,,,2013-01-01,2026-04-01,54
+nmdb_rate_lt3,a_fhfa,nmdb_out_pct_intrate_lt_3,United States,,,2013-01-01,2026-04-01,54
+nmdb_rate_3_4,a_fhfa,nmdb_out_pct_intrate_3_4,United States,,,2013-01-01,2026-04-01,54
+nmdb_rate_4_5,a_fhfa,nmdb_out_pct_intrate_4_5,United States,,,2013-01-01,2026-04-01,54
+nmdb_rate_5_6,a_fhfa,nmdb_out_pct_intrate_5_6,United States,,,2013-01-01,2026-04-01,54
+nmdb_rate_ge6,a_fhfa,nmdb_out_pct_intrate_ge_6,United States,,,2013-01-01,2026-04-01,54
+nmdb_avg_rate,a_fhfa,nmdb_out_ave_intrate,United States,,,2013-01-01,2026-04-01,54
+nyfed_new_foreclosures_q,a_nyfed_hhdc,nyfed_new_foreclosures,United States,,,2003-01-01,2026-07-01,95
+nyfed_mort_90plus_pct,a_nyfed_hhdc,nyfed_pct_bal_90plus_mortgage,United States,,,2003-01-01,2026-07-01,95
+attom_fc_starts_annual,c_attom_annual,attom_foreclosure_starts,United States,,,2009-01-01,2025-01-01,11
+"car_months_supply|Los Angeles County, CA",e_car_history,car_unsold_inventory_index_sfh,"Los Angeles County, CA",,,1990-01-01,2026-10-01,442
+"car_dom|Los Angeles County, CA",e_car_history,car_median_time_on_market_sfh,"Los Angeles County, CA",,,1990-01-01,2026-10-01,442
+"car_median_price|Los Angeles County, CA",e_car_history,car_median_price_sfh,"Los Angeles County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|Los Angeles County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"Los Angeles County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|Los Angeles County, CA",e_car_history,car_sale_to_list_ratio_sfh,"Los Angeles County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|Los Angeles County, CA",e_car_history,car_share_listings_price_reduced_sfh,"Los Angeles County, CA",,,,,0
+"car_hai|Los Angeles County, CA",e_car_history,car_hai_sfh,"Los Angeles County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|Los Angeles County, CA",e_car_history,car_sales_saar_sfh,"Los Angeles County, CA",,,,,0
+"rf_months_supply|Los Angeles County, CA",b_redfin_tracker,rf_months_of_supply,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|Los Angeles County, CA",b_redfin_tracker,rf_median_days_on_market,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|Los Angeles County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|Los Angeles County, CA",b_redfin_tracker,rf_homes_sold,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|Los Angeles County, CA",b_redfin_tracker,rf_pending_sales,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|Los Angeles County, CA",b_redfin_tracker,rf_active_listings,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|Los Angeles County, CA",b_redfin_tracker,rf_new_listings,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|Los Angeles County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|Los Angeles County, CA",b_redfin_tracker,rf_share_sold_above_list,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|Los Angeles County, CA",b_redfin_tracker,rf_median_sale_price,"Los Angeles County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|Los Angeles County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"Los Angeles County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|Los Angeles County, CA",b_realtor,rdc_active_listing_count,"Los Angeles County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|Los Angeles County, CA",b_realtor,rdc_pending_listing_count,"Los Angeles County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|Los Angeles County, CA",b_realtor,rdc_median_days_on_market,"Los Angeles County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|Los Angeles County, CA",b_realtor,rdc_price_reduced_share,"Los Angeles County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|Los Angeles County, CA",b_realtor,rdc_new_listing_count,"Los Angeles County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|Los Angeles County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"Los Angeles County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|Los Angeles County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"Los Angeles County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|Los Angeles County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"Los Angeles County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|Los Angeles County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"Los Angeles County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|Los Angeles County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"Los Angeles County, CA",,,2000-03-01,2026-11-01,321
+"car_months_supply|Orange County, CA",e_car_history,car_unsold_inventory_index_sfh,"Orange County, CA",,,1992-01-01,2026-10-01,415
+"car_dom|Orange County, CA",e_car_history,car_median_time_on_market_sfh,"Orange County, CA",,,1990-01-01,2026-10-01,442
+"car_median_price|Orange County, CA",e_car_history,car_median_price_sfh,"Orange County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|Orange County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"Orange County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|Orange County, CA",e_car_history,car_sale_to_list_ratio_sfh,"Orange County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|Orange County, CA",e_car_history,car_share_listings_price_reduced_sfh,"Orange County, CA",,,,,0
+"car_hai|Orange County, CA",e_car_history,car_hai_sfh,"Orange County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|Orange County, CA",e_car_history,car_sales_saar_sfh,"Orange County, CA",,,,,0
+"rf_months_supply|Orange County, CA",b_redfin_tracker,rf_months_of_supply,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|Orange County, CA",b_redfin_tracker,rf_median_days_on_market,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|Orange County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|Orange County, CA",b_redfin_tracker,rf_homes_sold,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|Orange County, CA",b_redfin_tracker,rf_pending_sales,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|Orange County, CA",b_redfin_tracker,rf_active_listings,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|Orange County, CA",b_redfin_tracker,rf_new_listings,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|Orange County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|Orange County, CA",b_redfin_tracker,rf_share_sold_above_list,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|Orange County, CA",b_redfin_tracker,rf_median_sale_price,"Orange County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|Orange County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"Orange County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|Orange County, CA",b_realtor,rdc_active_listing_count,"Orange County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|Orange County, CA",b_realtor,rdc_pending_listing_count,"Orange County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|Orange County, CA",b_realtor,rdc_median_days_on_market,"Orange County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|Orange County, CA",b_realtor,rdc_price_reduced_share,"Orange County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|Orange County, CA",b_realtor,rdc_new_listing_count,"Orange County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|Orange County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"Orange County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|Orange County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"Orange County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|Orange County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"Orange County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|Orange County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"Orange County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|Orange County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"Orange County, CA",,,2000-03-01,2026-11-01,321
+"car_months_supply|San Diego County, CA",e_car_history,car_unsold_inventory_index_sfh,"San Diego County, CA",,,1992-01-01,2026-10-01,417
+"car_dom|San Diego County, CA",e_car_history,car_median_time_on_market_sfh,"San Diego County, CA",,,1990-01-01,2026-10-01,441
+"car_median_price|San Diego County, CA",e_car_history,car_median_price_sfh,"San Diego County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|San Diego County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"San Diego County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|San Diego County, CA",e_car_history,car_sale_to_list_ratio_sfh,"San Diego County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|San Diego County, CA",e_car_history,car_share_listings_price_reduced_sfh,"San Diego County, CA",,,,,0
+"car_hai|San Diego County, CA",e_car_history,car_hai_sfh,"San Diego County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|San Diego County, CA",e_car_history,car_sales_saar_sfh,"San Diego County, CA",,,,,0
+"rf_months_supply|San Diego County, CA",b_redfin_tracker,rf_months_of_supply,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|San Diego County, CA",b_redfin_tracker,rf_median_days_on_market,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|San Diego County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|San Diego County, CA",b_redfin_tracker,rf_homes_sold,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|San Diego County, CA",b_redfin_tracker,rf_pending_sales,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|San Diego County, CA",b_redfin_tracker,rf_active_listings,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|San Diego County, CA",b_redfin_tracker,rf_new_listings,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|San Diego County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|San Diego County, CA",b_redfin_tracker,rf_share_sold_above_list,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|San Diego County, CA",b_redfin_tracker,rf_median_sale_price,"San Diego County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|San Diego County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"San Diego County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|San Diego County, CA",b_realtor,rdc_active_listing_count,"San Diego County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|San Diego County, CA",b_realtor,rdc_pending_listing_count,"San Diego County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|San Diego County, CA",b_realtor,rdc_median_days_on_market,"San Diego County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|San Diego County, CA",b_realtor,rdc_price_reduced_share,"San Diego County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|San Diego County, CA",b_realtor,rdc_new_listing_count,"San Diego County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|San Diego County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"San Diego County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|San Diego County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"San Diego County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|San Diego County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"San Diego County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|San Diego County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"San Diego County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|San Diego County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"San Diego County, CA",,,2000-03-01,2026-11-01,321
+"car_months_supply|Riverside County, CA",e_car_history,car_unsold_inventory_index_sfh,"Riverside County, CA",,,1997-01-01,2026-10-01,358
+"car_dom|Riverside County, CA",e_car_history,car_median_time_on_market_sfh,"Riverside County, CA",,,1990-01-01,2026-10-01,442
+"car_median_price|Riverside County, CA",e_car_history,car_median_price_sfh,"Riverside County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|Riverside County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"Riverside County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|Riverside County, CA",e_car_history,car_sale_to_list_ratio_sfh,"Riverside County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|Riverside County, CA",e_car_history,car_share_listings_price_reduced_sfh,"Riverside County, CA",,,,,0
+"car_hai|Riverside County, CA",e_car_history,car_hai_sfh,"Riverside County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|Riverside County, CA",e_car_history,car_sales_saar_sfh,"Riverside County, CA",,,,,0
+"rf_months_supply|Riverside County, CA",b_redfin_tracker,rf_months_of_supply,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|Riverside County, CA",b_redfin_tracker,rf_median_days_on_market,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|Riverside County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|Riverside County, CA",b_redfin_tracker,rf_homes_sold,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|Riverside County, CA",b_redfin_tracker,rf_pending_sales,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|Riverside County, CA",b_redfin_tracker,rf_active_listings,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|Riverside County, CA",b_redfin_tracker,rf_new_listings,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|Riverside County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|Riverside County, CA",b_redfin_tracker,rf_share_sold_above_list,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|Riverside County, CA",b_redfin_tracker,rf_median_sale_price,"Riverside County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|Riverside County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"Riverside County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|Riverside County, CA",b_realtor,rdc_active_listing_count,"Riverside County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|Riverside County, CA",b_realtor,rdc_pending_listing_count,"Riverside County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|Riverside County, CA",b_realtor,rdc_median_days_on_market,"Riverside County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|Riverside County, CA",b_realtor,rdc_price_reduced_share,"Riverside County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|Riverside County, CA",b_realtor,rdc_new_listing_count,"Riverside County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|Riverside County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"Riverside County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|Riverside County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"Riverside County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|Riverside County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"Riverside County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|Riverside County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"Riverside County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|Riverside County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"Riverside County, CA",,,2000-03-01,2026-11-01,321
+"car_months_supply|San Bernardino County, CA",e_car_history,car_unsold_inventory_index_sfh,"San Bernardino County, CA",,,1998-01-01,2026-10-01,346
+"car_dom|San Bernardino County, CA",e_car_history,car_median_time_on_market_sfh,"San Bernardino County, CA",,,1990-01-01,2026-10-01,442
+"car_median_price|San Bernardino County, CA",e_car_history,car_median_price_sfh,"San Bernardino County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|San Bernardino County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"San Bernardino County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|San Bernardino County, CA",e_car_history,car_sale_to_list_ratio_sfh,"San Bernardino County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|San Bernardino County, CA",e_car_history,car_share_listings_price_reduced_sfh,"San Bernardino County, CA",,,,,0
+"car_hai|San Bernardino County, CA",e_car_history,car_hai_sfh,"San Bernardino County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|San Bernardino County, CA",e_car_history,car_sales_saar_sfh,"San Bernardino County, CA",,,,,0
+"rf_months_supply|San Bernardino County, CA",b_redfin_tracker,rf_months_of_supply,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|San Bernardino County, CA",b_redfin_tracker,rf_median_days_on_market,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|San Bernardino County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|San Bernardino County, CA",b_redfin_tracker,rf_homes_sold,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|San Bernardino County, CA",b_redfin_tracker,rf_pending_sales,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|San Bernardino County, CA",b_redfin_tracker,rf_active_listings,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|San Bernardino County, CA",b_redfin_tracker,rf_new_listings,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|San Bernardino County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|San Bernardino County, CA",b_redfin_tracker,rf_share_sold_above_list,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|San Bernardino County, CA",b_redfin_tracker,rf_median_sale_price,"San Bernardino County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|San Bernardino County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"San Bernardino County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|San Bernardino County, CA",b_realtor,rdc_active_listing_count,"San Bernardino County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|San Bernardino County, CA",b_realtor,rdc_pending_listing_count,"San Bernardino County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|San Bernardino County, CA",b_realtor,rdc_median_days_on_market,"San Bernardino County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|San Bernardino County, CA",b_realtor,rdc_price_reduced_share,"San Bernardino County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|San Bernardino County, CA",b_realtor,rdc_new_listing_count,"San Bernardino County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|San Bernardino County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"San Bernardino County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|San Bernardino County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"San Bernardino County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|San Bernardino County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"San Bernardino County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|San Bernardino County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"San Bernardino County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|San Bernardino County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"San Bernardino County, CA",,,2000-03-01,2026-11-01,321
+"car_months_supply|Ventura County, CA",e_car_history,car_unsold_inventory_index_sfh,"Ventura County, CA",,,1990-01-01,2026-10-01,433
+"car_dom|Ventura County, CA",e_car_history,car_median_time_on_market_sfh,"Ventura County, CA",,,1990-01-01,2026-10-01,434
+"car_median_price|Ventura County, CA",e_car_history,car_median_price_sfh,"Ventura County, CA",,,1990-01-01,2026-10-01,442
+"car_sales_yoy|Ventura County, CA",e_car_history,car_sales_pct_chg_yoy_sfh,"Ventura County, CA",,,1991-01-01,2026-10-01,430
+"car_sale_to_list|Ventura County, CA",e_car_history,car_sale_to_list_ratio_sfh,"Ventura County, CA",,,2025-10-01,2026-10-01,3
+"car_price_reduced_share|Ventura County, CA",e_car_history,car_share_listings_price_reduced_sfh,"Ventura County, CA",,,,,0
+"car_hai|Ventura County, CA",e_car_history,car_hai_sfh,"Ventura County, CA",,,1991-01-01,2026-07-01,263
+"car_sales_saar|Ventura County, CA",e_car_history,car_sales_saar_sfh,"Ventura County, CA",,,,,0
+"rf_months_supply|Ventura County, CA",b_redfin_tracker,rf_months_of_supply,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_dom|Ventura County, CA",b_redfin_tracker,rf_median_days_on_market,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sale_to_list|Ventura County, CA",b_redfin_tracker,rf_average_sale_to_list_ratio,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_sold|Ventura County, CA",b_redfin_tracker,rf_homes_sold,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pending|Ventura County, CA",b_redfin_tracker,rf_pending_sales,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_active|Ventura County, CA",b_redfin_tracker,rf_active_listings,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_new_listings|Ventura County, CA",b_redfin_tracker,rf_new_listings,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_pct_active_price_drop|Ventura County, CA",b_redfin_tracker,rf_pd_percent_active_with_price_drops,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_share_above_list|Ventura County, CA",b_redfin_tracker,rf_share_sold_above_list,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_median_sale_price|Ventura County, CA",b_redfin_tracker,rf_median_sale_price,"Ventura County, CA",NSA,,2012-01-01,2026-11-01,179
+"rf_delisted_share|Ventura County, CA",b_redfin_tracker,rf_dl_share_of_listings_delisted,"Ventura County, CA",NSA,,2016-01-01,2026-11-01,131
+"rdc_active|Ventura County, CA",b_realtor,rdc_active_listing_count,"Ventura County, CA",,,2016-07-01,2026-11-01,125
+"rdc_pending|Ventura County, CA",b_realtor,rdc_pending_listing_count,"Ventura County, CA",,,2016-07-01,2026-11-01,125
+"rdc_dom|Ventura County, CA",b_realtor,rdc_median_days_on_market,"Ventura County, CA",,,2016-07-01,2026-11-01,125
+"rdc_price_reduced_share|Ventura County, CA",b_realtor,rdc_price_reduced_share,"Ventura County, CA",,,2016-07-01,2026-11-01,125
+"rdc_new|Ventura County, CA",b_realtor,rdc_new_listing_count,"Ventura County, CA",,,2016-07-01,2026-11-01,125
+"z_zhvi|Ventura County, CA",b_zillow,zillow_zhvi_all_mid_sm_sa,"Ventura County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_bottom|Ventura County, CA",b_zillow,zillow_zhvi_all_bottom_sm_sa,"Ventura County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_top|Ventura County, CA",b_zillow,zillow_zhvi_all_top_sm_sa,"Ventura County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_condo|Ventura County, CA",b_zillow,zillow_zhvi_condo_sm_sa,"Ventura County, CA",,,2000-03-01,2026-11-01,321
+"z_zhvi_sfr|Ventura County, CA",b_zillow,zillow_zhvi_sfr_sm_sa,"Ventura County, CA",,,2000-03-01,2026-11-01,321
+car_months_supply|California,e_car_history,car_unsold_inventory_index_sfh,California,,,1988-01-01,2026-10-01,466
+car_dom|California,e_car_history,car_median_time_on_market_sfh,California,,,1988-01-01,2026-10-01,466
+car_median_price|California,e_car_history,car_median_price_sfh,California,,,1990-01-01,2026-10-01,442
+car_sales_yoy|California,e_car_history,car_sales_pct_chg_yoy_sfh,California,,,1991-01-01,2026-10-01,430
+car_sale_to_list|California,e_car_history,car_sale_to_list_ratio_sfh,California,,,2007-01-01,2026-10-01,238
+car_price_reduced_share|California,e_car_history,car_share_listings_price_reduced_sfh,California,,,2010-01-01,2026-10-01,202
+car_hai|California,e_car_history,car_hai_sfh,California,,,1984-01-01,2026-07-01,270
+car_sales_saar|California,e_car_history,car_sales_saar_sfh,California,,,1979-01-01,2026-10-01,574
+rf_months_supply|California,b_redfin_tracker,rf_months_of_supply,California,NSA,,2012-01-01,2026-11-01,179
+rf_dom|California,b_redfin_tracker,rf_median_days_on_market,California,NSA,,2012-01-01,2026-11-01,179
+rf_sale_to_list|California,b_redfin_tracker,rf_average_sale_to_list_ratio,California,NSA,,2012-01-01,2026-11-01,179
+rf_sold|California,b_redfin_tracker,rf_homes_sold,California,NSA,,2012-01-01,2026-11-01,179
+rf_pending|California,b_redfin_tracker,rf_pending_sales,California,NSA,,2012-01-01,2026-11-01,179
+rf_active|California,b_redfin_tracker,rf_active_listings,California,NSA,,2012-01-01,2026-11-01,179
+rf_new_listings|California,b_redfin_tracker,rf_new_listings,California,NSA,,2012-01-01,2026-11-01,179
+rf_pct_active_price_drop|California,b_redfin_tracker,rf_pd_percent_active_with_price_drops,California,NSA,,2012-01-01,2026-11-01,179
+rf_share_above_list|California,b_redfin_tracker,rf_share_sold_above_list,California,NSA,,2012-01-01,2026-11-01,179
+rf_median_sale_price|California,b_redfin_tracker,rf_median_sale_price,California,NSA,,2012-01-01,2026-11-01,179
+rf_delisted_share|California,b_redfin_tracker,rf_dl_share_of_listings_delisted,California,NSA,,2016-01-01,2026-11-01,131
+rdc_active|California,b_realtor,rdc_active_listing_count,California,,,2016-07-01,2026-11-01,125
+rdc_pending|California,b_realtor,rdc_pending_listing_count,California,,,2016-07-01,2026-11-01,125
+rdc_dom|California,b_realtor,rdc_median_days_on_market,California,,,2016-07-01,2026-11-01,125
+rdc_price_reduced_share|California,b_realtor,rdc_price_reduced_share,California,,,2016-07-01,2026-11-01,125
+rdc_new|California,b_realtor,rdc_new_listing_count,California,,,2016-07-01,2026-11-01,125
+z_zhvi|California,b_zillow,zillow_zhvi_all_mid_sm_sa,California,,,2000-03-01,2026-11-01,321
+z_zhvi_bottom|California,b_zillow,zillow_zhvi_all_bottom_sm_sa,California,,,2000-03-01,2026-11-01,321
+z_zhvi_top|California,b_zillow,zillow_zhvi_all_top_sm_sa,California,,,2000-03-01,2026-11-01,321
+z_zhvi_condo|California,b_zillow,zillow_zhvi_condo_sm_sa,California,,,2000-03-01,2026-11-01,321
+z_zhvi_sfr|California,b_zillow,zillow_zhvi_sfr_sm_sa,California,,,2000-03-01,2026-11-01,321
+car_months_supply|Southern California (C.A.R. region),e_car_history,car_unsold_inventory_index_sfh,Southern California (C.A.R. region),,,2008-01-01,2026-10-01,226
+car_dom|Southern California (C.A.R. region),e_car_history,car_median_time_on_market_sfh,Southern California (C.A.R. region),,,1995-01-01,2026-10-01,382
+car_median_price|Southern California (C.A.R. region),e_car_history,car_median_price_sfh,Southern California (C.A.R. region),,,1995-01-01,2026-10-01,382
+car_sales_yoy|Southern California (C.A.R. region),e_car_history,car_sales_pct_chg_yoy_sfh,Southern California (C.A.R. region),,,1991-01-01,2026-10-01,430
+car_sale_to_list|Southern California (C.A.R. region),e_car_history,car_sale_to_list_ratio_sfh,Southern California (C.A.R. region),,,2025-10-01,2026-10-01,3
+car_price_reduced_share|Southern California (C.A.R. region),e_car_history,car_share_listings_price_reduced_sfh,Southern California (C.A.R. region),,,,,0
+car_hai|Southern California (C.A.R. region),e_car_history,car_hai_sfh,Southern California (C.A.R. region),,,,,0
+car_sales_saar|Southern California (C.A.R. region),e_car_history,car_sales_saar_sfh,Southern California (C.A.R. region),,,,,0
+rf_months_supply|Southern California (C.A.R. region),b_redfin_tracker,rf_months_of_supply,Southern California (C.A.R. region),NSA,,,,0
+rf_dom|Southern California (C.A.R. region),b_redfin_tracker,rf_median_days_on_market,Southern California (C.A.R. region),NSA,,,,0
+rf_sale_to_list|Southern California (C.A.R. region),b_redfin_tracker,rf_average_sale_to_list_ratio,Southern California (C.A.R. region),NSA,,,,0
+rf_sold|Southern California (C.A.R. region),b_redfin_tracker,rf_homes_sold,Southern California (C.A.R. region),NSA,,,,0
+rf_pending|Southern California (C.A.R. region),b_redfin_tracker,rf_pending_sales,Southern California (C.A.R. region),NSA,,,,0
+rf_active|Southern California (C.A.R. region),b_redfin_tracker,rf_active_listings,Southern California (C.A.R. region),NSA,,,,0
+rf_new_listings|Southern California (C.A.R. region),b_redfin_tracker,rf_new_listings,Southern California (C.A.R. region),NSA,,,,0
+rf_pct_active_price_drop|Southern California (C.A.R. region),b_redfin_tracker,rf_pd_percent_active_with_price_drops,Southern California (C.A.R. region),NSA,,,,0
+rf_share_above_list|Southern California (C.A.R. region),b_redfin_tracker,rf_share_sold_above_list,Southern California (C.A.R. region),NSA,,,,0
+rf_median_sale_price|Southern California (C.A.R. region),b_redfin_tracker,rf_median_sale_price,Southern California (C.A.R. region),NSA,,,,0
+rf_delisted_share|Southern California (C.A.R. region),b_redfin_tracker,rf_dl_share_of_listings_delisted,Southern California (C.A.R. region),NSA,,,,0
+rdc_active|Southern California (C.A.R. region),b_realtor,rdc_active_listing_count,Southern California (C.A.R. region),,,,,0
+rdc_pending|Southern California (C.A.R. region),b_realtor,rdc_pending_listing_count,Southern California (C.A.R. region),,,,,0
+rdc_dom|Southern California (C.A.R. region),b_realtor,rdc_median_days_on_market,Southern California (C.A.R. region),,,,,0
+rdc_price_reduced_share|Southern California (C.A.R. region),b_realtor,rdc_price_reduced_share,Southern California (C.A.R. region),,,,,0
+rdc_new|Southern California (C.A.R. region),b_realtor,rdc_new_listing_count,Southern California (C.A.R. region),,,,,0
+z_zhvi|Southern California (C.A.R. region),b_zillow,zillow_zhvi_all_mid_sm_sa,Southern California (C.A.R. region),,,,,0
+z_zhvi_bottom|Southern California (C.A.R. region),b_zillow,zillow_zhvi_all_bottom_sm_sa,Southern California (C.A.R. region),,,,,0
+z_zhvi_top|Southern California (C.A.R. region),b_zillow,zillow_zhvi_all_top_sm_sa,Southern California (C.A.R. region),,,,,0
+z_zhvi_condo|Southern California (C.A.R. region),b_zillow,zillow_zhvi_condo_sm_sa,Southern California (C.A.R. region),,,,,0
+z_zhvi_sfr|Southern California (C.A.R. region),b_zillow,zillow_zhvi_sfr_sm_sa,Southern California (C.A.R. region),,,,,0
+"unrate|Los Angeles County, CA",a_fred,fred_unrate,"Los Angeles County, CA",,,1990-01-01,2026-10-01,441
+"unrate|Orange County, CA",a_fred,fred_unrate,"Orange County, CA",,,1990-01-01,2026-10-01,441
+"unrate|San Diego County, CA",a_fred,fred_unrate,"San Diego County, CA",,,1990-01-01,2026-10-01,441
+"unrate|Riverside County, CA",a_fred,fred_unrate,"Riverside County, CA",,,1990-01-01,2026-10-01,441
+"unrate|San Bernardino County, CA",a_fred,fred_unrate,"San Bernardino County, CA",,,1990-01-01,2026-10-01,441
+"unrate|Ventura County, CA",a_fred,fred_unrate,"Ventura County, CA",,,1990-01-01,2026-10-01,441
+unrate|California,a_fred,fred_unrate,California,,,1976-01-01,2026-10-01,609

@@ -1,0 +1,1889 @@
+date,freq,geo_level,geo,source,series,value,units,sa,vintage
+2023-10-01,Q,state,California,CAR,car_hai_condo,22.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,state,California,CAR,car_hai_condo,24.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,state,California,CAR,car_hai_condo,22.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,state,California,CAR,car_hai_condo,25.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_condo,24.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_condo,24.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_condo,25.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_condo,30.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_condo,31.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_condo,32.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,state,California,CAR,car_hai_condo,30.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_condo,31.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_median_price_condo,670000.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_median_price_condo,670000.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_median_price_condo,670000.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_median_price_condo,649990.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_median_price_condo,650000.0,USD,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_median_price_condo,648000.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_median_price_condo,640000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1250000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1350000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1250000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1225000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Alameda County, CA",CAR,car_hai_median_price_sfh,1274500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,436000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,435000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,437500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,420000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,445000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Amador County, CA",CAR,car_hai_median_price_sfh,446750.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,445000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,484500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,461000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,430000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Butte County, CA",CAR,car_hai_median_price_sfh,445000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,437000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,468000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,472000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,439000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,470000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_median_price_sfh,459500.0,USD,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_median_price_sfh,874290.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_median_price_sfh,846830.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_median_price_sfh,905680.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_median_price_sfh,887380.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_median_price_sfh,869300.0,USD,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_median_price_sfh,843390.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_median_price_sfh,894630.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,875000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,850000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,915000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,860000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,860000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,840000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_median_price_sfh,875000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,369950.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,330000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,410000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,384000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,379000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,367500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_median_price_sfh,425000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,675000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,685000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,699500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,690000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,675000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,690000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_median_price_sfh,698500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,421070.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,435000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,435000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,443000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,430000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,430000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Fresno County, CA",CAR,car_hai_median_price_sfh,435000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,371000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,325000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,335900.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,365500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,342750.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,342500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Glenn County, CA",CAR,car_hai_median_price_sfh,420000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,402000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,445000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,446620.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,413000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,406000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_median_price_sfh,430000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,387000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,399000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,397450.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,418500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,435000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Imperial County, CA",CAR,car_hai_median_price_sfh,420000.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,597500.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,609160.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,610000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,595000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,595000.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,599930.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_median_price_sfh,600000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,404950.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,400000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,405000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,400000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,397490.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,407500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kern County, CA",CAR,car_hai_median_price_sfh,411000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,365000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,370000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,365000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,377000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,370000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,380500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kings County, CA",CAR,car_hai_median_price_sfh,383800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,350000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,335000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,329000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,358250.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,332000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,327500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lake County, CA",CAR,car_hai_median_price_sfh,320000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,265000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,234000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,285000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,257500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,229000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,217000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lassen County, CA",CAR,car_hai_median_price_sfh,220000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,939690.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,862570.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,879900.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,954130.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,939690.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,858510.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_median_price_sfh,958450.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,825000.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,830000.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,850000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,837060.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,830000.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,825000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_median_price_sfh,847030.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,429000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,446750.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,440000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,430750.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Madera County, CA",CAR,car_hai_median_price_sfh,449000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1650000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1650000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1770000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1612500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1527500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1649000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Marin County, CA",CAR,car_hai_median_price_sfh,1700000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,465000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,425000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,438500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,425000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,441000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_median_price_sfh,370000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,500000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,531000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,525000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,470000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,492500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,484500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_median_price_sfh,525000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,415000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,415000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,425000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,427250.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,420000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,406000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Merced County, CA",CAR,car_hai_median_price_sfh,420000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,927500.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,1263650.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,906500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,1079000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,923000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,1650000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mono County, CA",CAR,car_hai_median_price_sfh,1399000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,930000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,932000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,935000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,1001500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,925000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,902500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Monterey County, CA",CAR,car_hai_median_price_sfh,939750.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,895000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,975000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,950000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,940000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,924000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,900000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Napa County, CA",CAR,car_hai_median_price_sfh,900000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,537500.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,524000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,570000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Nevada County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1360000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1450000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1431500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1400000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1396500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1442930.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Orange County, CA",CAR,car_hai_median_price_sfh,1470000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,647250.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,654000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,675000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,675000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,655000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,649000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Placer County, CA",CAR,car_hai_median_price_sfh,685000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,379000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,359500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,410000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,466500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,399500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,355000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Plumas County, CA",CAR,car_hai_median_price_sfh,545000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,629000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,640000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,640000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,625000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,633580.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,639990.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Riverside County, CA",CAR,car_hai_median_price_sfh,632990.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,550000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,539000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,545000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_median_price_sfh,549990.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,830000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,777500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,820000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,750000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,750000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,800000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Benito County, CA",CAR,car_hai_median_price_sfh,803600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,499000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,500000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,491000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,497800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,497000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,500000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_median_price_sfh,514390.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,985000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,1036500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,1025000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,1009500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,994000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,1050000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Diego County, CA",CAR,car_hai_median_price_sfh,1075000.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1288000.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1400000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1295000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1263900.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1600000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1627500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1788000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1626500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1800000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,1975500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_median_price_sfh,2000000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,540170.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,535000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,565000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,545000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,540000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,540000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_median_price_sfh,555000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,930000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,955480.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,920000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,929350.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,905000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,980500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_median_price_sfh,950000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2021000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2182380.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2200000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2080000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2070000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2200000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_median_price_sfh,2270000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1187500.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1507500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1397000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1220000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1250000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1342500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_median_price_sfh,1240000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,1920000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,2020000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,2138000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,1915000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,1920000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,2030000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_median_price_sfh,1920000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1309000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1300000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1320000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1304220.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1287500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1276500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_median_price_sfh,1305000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,368000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,385000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,378000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,375000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,370000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,396500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Shasta County, CA",CAR,car_hai_median_price_sfh,395000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,319000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,320000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,302500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,329500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,302500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,337500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_median_price_sfh,315000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,595000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,585900.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,583940.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,606000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,580000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,570000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Solano County, CA",CAR,car_hai_median_price_sfh,590000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,830000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,838500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,855000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,825780.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,821000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,826000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_median_price_sfh,833000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,470000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,470000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,495000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,485000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,465000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,472125.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_median_price_sfh,485000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,445500.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,416750.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,455000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,457500.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sutter County, CA",CAR,car_hai_median_price_sfh,449500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,325000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,350000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,380350.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,341500.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,322000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,325000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tehama County, CA",CAR,car_hai_median_price_sfh,315000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,299300.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,269000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,315500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,302480.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,250000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,308850.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Trinity County, CA",CAR,car_hai_median_price_sfh,270000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,385000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,380000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,385000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,380000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,381500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,392764.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tulare County, CA",CAR,car_hai_median_price_sfh,396500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,410000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,389500.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,405000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,430000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,380000.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,390000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_median_price_sfh,390000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,410100.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,402300.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,429400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,426800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,414900.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,404300.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"United States County, CA",CAR,car_hai_median_price_sfh,432900.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,915000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,930000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,965750.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,926000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,932500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,945000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Ventura County, CA",CAR,car_hai_median_price_sfh,940000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,599000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,620000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,659000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,620000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,622500.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,605000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yolo County, CA",CAR,car_hai_median_price_sfh,640000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,438900.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,450000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,443500.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,437000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,442750.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,449900.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yuba County, CA",CAR,car_hai_median_price_sfh,457000.0,USD,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,170000.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,172400.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,172000.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,163600.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,159200.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_min_qualifying_income_condo,163200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,317200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,334400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,346400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,314800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,300400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Alameda County, CA",CAR,car_hai_min_qualifying_income_sfh,324800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,110800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,113200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,111600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,110000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,102800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Amador County, CA",CAR,car_hai_min_qualifying_income_sfh,113600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,124400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,116000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,108000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Butte County, CA",CAR,car_hai_min_qualifying_income_sfh,113200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,112400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,120000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,118800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,107600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_min_qualifying_income_sfh,117200.0,USD,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,222000.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,218000.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,232400.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,223600.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,213200.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_min_qualifying_income_sfh,228000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,222000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,218800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,234800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,216800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,210800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_min_qualifying_income_sfh,222800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,94000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,84800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,105200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,96800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,92800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_min_qualifying_income_sfh,108400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,171200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,176400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,179600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,173600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,165600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_min_qualifying_income_sfh,178000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,112000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,111600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,111600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,105600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Fresno County, CA",CAR,car_hai_min_qualifying_income_sfh,110800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,94000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,83600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,86400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,92000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,84000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Glenn County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,111600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,103600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,112400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,101200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_min_qualifying_income_sfh,109600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,98400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,102800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,102000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,105600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Imperial County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,151600.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,156800.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,156400.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,150000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,146000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,152800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,102800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,102800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,104000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,100800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,97600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kern County, CA",CAR,car_hai_min_qualifying_income_sfh,104800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,92800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,95200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,93600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,94800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,90800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kings County, CA",CAR,car_hai_min_qualifying_income_sfh,97600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,88800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,86400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,84400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,90400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,81200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lake County, CA",CAR,car_hai_min_qualifying_income_sfh,81600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,67200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,60400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,73200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,64800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,56000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lassen County, CA",CAR,car_hai_min_qualifying_income_sfh,56000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,238400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,222000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,226000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,240400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,230400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_min_qualifying_income_sfh,244000.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,209600.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,213600.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,218400.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,210800.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,203600.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_min_qualifying_income_sfh,215600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,108800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,113200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,112800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,112400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,108000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Madera County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,418800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,424800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,454400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,406000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,374400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Marin County, CA",CAR,car_hai_min_qualifying_income_sfh,433200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,118000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,109200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,112400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,107200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,108000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_min_qualifying_income_sfh,94400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,126800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,136800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,134800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,118400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,120800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_min_qualifying_income_sfh,133600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,105200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,109200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,107600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,102800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Merced County, CA",CAR,car_hai_min_qualifying_income_sfh,106800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,235600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,325200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,232800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,271600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,226400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mono County, CA",CAR,car_hai_min_qualifying_income_sfh,356400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,236000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,240000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,240000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,252400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,226800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Monterey County, CA",CAR,car_hai_min_qualifying_income_sfh,239200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,227200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,250800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,244000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,236800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,226400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Napa County, CA",CAR,car_hai_min_qualifying_income_sfh,229200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,136400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,134800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,146400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,138400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,134800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Nevada County, CA",CAR,car_hai_min_qualifying_income_sfh,140000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,345200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,373200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,367600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,352800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,342400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Orange County, CA",CAR,car_hai_min_qualifying_income_sfh,374400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,164400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,168400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,173200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,170000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,160400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Placer County, CA",CAR,car_hai_min_qualifying_income_sfh,174400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,96400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,92400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,105200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,117600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,98000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Plumas County, CA",CAR,car_hai_min_qualifying_income_sfh,138800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,159600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,164800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,164400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,157600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,155200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Riverside County, CA",CAR,car_hai_min_qualifying_income_sfh,161200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,139600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,141600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,141200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,138400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,132000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_min_qualifying_income_sfh,140000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,210800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,200000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,210400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,188800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,184000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Benito County, CA",CAR,car_hai_min_qualifying_income_sfh,204800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,126800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,128800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,126000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,125200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,122000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_min_qualifying_income_sfh,131200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,250000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,266800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,263200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,254400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,243600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Diego County, CA",CAR,car_hai_min_qualifying_income_sfh,274000.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,326800.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,334400.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,359200.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,326000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,310000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_min_qualifying_income_sfh,331200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,406000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,418800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,459200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,409600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,441200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_min_qualifying_income_sfh,509600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,137200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,137600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,145200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,137200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,132400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_min_qualifying_income_sfh,141200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,236000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,246000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,236000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,234000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,222000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_min_qualifying_income_sfh,242000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,513200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,561600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,564800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,524000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,507600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_min_qualifying_income_sfh,578400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,301600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,388000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,358800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,307200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,306400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_min_qualifying_income_sfh,316000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,487600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,520000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,548800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,482400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,470800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_min_qualifying_income_sfh,489200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,332400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,334400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,338800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,328400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,315600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_min_qualifying_income_sfh,332400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,93600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,99200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,97200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,94400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,90800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Shasta County, CA",CAR,car_hai_min_qualifying_income_sfh,100800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,80800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,82400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,77600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,82800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,74000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_min_qualifying_income_sfh,80400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,151200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,150800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,150000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,152800.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,142000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Solano County, CA",CAR,car_hai_min_qualifying_income_sfh,150400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,210800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,215600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,219600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,208000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,201200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_min_qualifying_income_sfh,212000.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,119200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,120800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,127200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,122000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,114000.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_min_qualifying_income_sfh,123600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,113200.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,107200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,115600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,110400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sutter County, CA",CAR,car_hai_min_qualifying_income_sfh,114400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,82400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,90000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,97600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,86000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,78800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tehama County, CA",CAR,car_hai_min_qualifying_income_sfh,80400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,76000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,69200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,80800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,76000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,61200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Trinity County, CA",CAR,car_hai_min_qualifying_income_sfh,68800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,97600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,97600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,98800.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,95600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,93600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tulare County, CA",CAR,car_hai_min_qualifying_income_sfh,100800.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,104000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,100400.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,104000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,108400.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,93200.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_min_qualifying_income_sfh,99200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,104000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,103600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,110400.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,107600.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,101600.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"United States County, CA",CAR,car_hai_min_qualifying_income_sfh,110400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,232400.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,239200.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,248000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,233200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,228800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Ventura County, CA",CAR,car_hai_min_qualifying_income_sfh,239600.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,152000.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,159600.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,169200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,156000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,152800.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yolo County, CA",CAR,car_hai_min_qualifying_income_sfh,163200.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,111600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,116000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,114000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,110000.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,108400.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yuba County, CA",CAR,car_hai_min_qualifying_income_sfh,116400.0,USD,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,4250.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,4310.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,4300.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,4090.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,3980.0,USD,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,3930.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_monthly_payment_piti_condo,4080.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,7930.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,8360.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,8660.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,7870.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,7510.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,7890.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Alameda County, CA",CAR,car_hai_monthly_payment_piti_sfh,8120.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2770.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2830.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2790.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2750.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2570.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2700.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Amador County, CA",CAR,car_hai_monthly_payment_piti_sfh,2840.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,3110.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2900.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2700.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2610.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Butte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2830.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2810.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,3000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2970.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2690.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2850.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_monthly_payment_piti_sfh,2930.0,USD,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5550.0,USD,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5450.0,USD,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5810.0,USD,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5590.0,USD,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5330.0,USD,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5120.0,USD,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_monthly_payment_piti_sfh,5700.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5550.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5470.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5870.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5420.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5270.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5100.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5570.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2350.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2120.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2630.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2420.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2320.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2230.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_monthly_payment_piti_sfh,2710.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4280.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4410.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4490.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4340.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4140.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4190.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_monthly_payment_piti_sfh,4450.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2800.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2790.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2790.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2640.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2610.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Fresno County, CA",CAR,car_hai_monthly_payment_piti_sfh,2770.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2350.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2090.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2160.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2300.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2100.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2080.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Glenn County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2790.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2590.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2810.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2530.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2460.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_monthly_payment_piti_sfh,2740.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2460.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2570.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2550.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2640.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Imperial County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3790.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3920.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3910.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3750.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3650.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3640.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,3820.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2570.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2570.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2520.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2440.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2470.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kern County, CA",CAR,car_hai_monthly_payment_piti_sfh,2620.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2320.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2380.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2340.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2370.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2270.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2310.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Kings County, CA",CAR,car_hai_monthly_payment_piti_sfh,2440.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2220.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2160.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2110.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2260.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2030.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,1990.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lake County, CA",CAR,car_hai_monthly_payment_piti_sfh,2040.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1680.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1510.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1830.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1620.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1400.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1320.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Lassen County, CA",CAR,car_hai_monthly_payment_piti_sfh,1400.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,5960.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,5550.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,5650.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,6010.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,5760.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,5210.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_monthly_payment_piti_sfh,6100.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5240.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5340.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5460.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5270.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5090.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5010.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_monthly_payment_piti_sfh,5390.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2720.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2830.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2820.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2810.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2700.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2620.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Madera County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,10470.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,10620.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,11360.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,10150.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,9360.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,10010.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Marin County, CA",CAR,car_hai_monthly_payment_piti_sfh,10830.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2950.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2730.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2810.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2680.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2700.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2730.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_monthly_payment_piti_sfh,2360.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3170.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3420.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3370.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,2960.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3020.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,2940.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3340.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2630.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2730.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2690.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2570.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2460.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Merced County, CA",CAR,car_hai_monthly_payment_piti_sfh,2670.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,5890.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,8130.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,5820.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,6790.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,5660.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,10020.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Mono County, CA",CAR,car_hai_monthly_payment_piti_sfh,8910.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,5900.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,6000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,6000.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,6310.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,5670.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,5480.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Monterey County, CA",CAR,car_hai_monthly_payment_piti_sfh,5980.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5680.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,6270.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,6100.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5920.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5660.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5460.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Napa County, CA",CAR,car_hai_monthly_payment_piti_sfh,5730.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3410.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3370.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3660.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3460.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3370.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3340.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Nevada County, CA",CAR,car_hai_monthly_payment_piti_sfh,3500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,8630.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,9330.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,9190.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,8820.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,8560.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,8760.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Orange County, CA",CAR,car_hai_monthly_payment_piti_sfh,9360.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4110.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4210.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4330.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4250.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4010.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,3940.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Placer County, CA",CAR,car_hai_monthly_payment_piti_sfh,4360.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2410.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2310.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2630.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2940.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2450.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,2160.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Plumas County, CA",CAR,car_hai_monthly_payment_piti_sfh,3470.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,3990.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,4120.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,4110.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,3940.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,3880.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,3890.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Riverside County, CA",CAR,car_hai_monthly_payment_piti_sfh,4030.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3490.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3540.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3530.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3460.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3300.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3310.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_monthly_payment_piti_sfh,3500.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,5270.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,5000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,5260.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,4720.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,4600.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,4860.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Benito County, CA",CAR,car_hai_monthly_payment_piti_sfh,5120.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3170.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3220.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3150.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3130.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3050.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3040.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_monthly_payment_piti_sfh,3280.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6250.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6670.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6580.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6360.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6090.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6370.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Diego County, CA",CAR,car_hai_monthly_payment_piti_sfh,6850.0,USD,NSA,2026-12-16
+2024-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,8170.0,USD,NSA,2026-12-16
+2025-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,8360.0,USD,NSA,2026-12-16
+2025-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,8980.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,8150.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,7750.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,7890.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_monthly_payment_piti_sfh,8280.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,10150.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,10470.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,11480.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,10240.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,11030.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,11990.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_monthly_payment_piti_sfh,12740.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3430.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3440.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3630.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3430.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3310.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3280.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_monthly_payment_piti_sfh,3530.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,5900.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,6150.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,5900.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,5850.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,5550.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,5950.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_monthly_payment_piti_sfh,6050.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,12830.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,14040.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,14120.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,13100.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,12690.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,13360.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_monthly_payment_piti_sfh,14460.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,7540.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,9700.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,8970.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,7680.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,7660.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,8150.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_monthly_payment_piti_sfh,7900.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,12190.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,13000.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,13720.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,12060.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,11770.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,12320.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_monthly_payment_piti_sfh,12230.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,8310.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,8360.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,8470.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,8210.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,7890.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,7750.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_monthly_payment_piti_sfh,8310.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2340.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2480.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2430.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2360.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2270.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2410.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Shasta County, CA",CAR,car_hai_monthly_payment_piti_sfh,2520.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,2020.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,2060.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,1940.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,2070.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,1850.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,2050.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_monthly_payment_piti_sfh,2010.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3780.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3770.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3750.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3820.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3550.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3460.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Solano County, CA",CAR,car_hai_monthly_payment_piti_sfh,3760.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5270.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5390.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5490.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5200.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5030.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5010.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_monthly_payment_piti_sfh,5300.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,2980.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,3020.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,3180.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,3050.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,2850.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,2870.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_monthly_payment_piti_sfh,3090.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2830.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2680.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2890.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2760.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2780.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Sutter County, CA",CAR,car_hai_monthly_payment_piti_sfh,2860.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,2060.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,2250.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,2440.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,2150.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,1970.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,1970.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tehama County, CA",CAR,car_hai_monthly_payment_piti_sfh,2010.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1900.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1730.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,2020.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1900.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1530.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1870.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Trinity County, CA",CAR,car_hai_monthly_payment_piti_sfh,1720.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2440.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2440.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2470.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2390.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2340.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2380.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tulare County, CA",CAR,car_hai_monthly_payment_piti_sfh,2520.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2510.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2600.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2710.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2330.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2370.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_monthly_payment_piti_sfh,2480.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2600.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2590.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2760.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2690.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2540.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2450.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"United States County, CA",CAR,car_hai_monthly_payment_piti_sfh,2760.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5810.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5980.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,6200.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5830.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5720.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5740.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Ventura County, CA",CAR,car_hai_monthly_payment_piti_sfh,5990.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,3800.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,3990.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,4230.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,3900.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,3820.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,3670.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yolo County, CA",CAR,car_hai_monthly_payment_piti_sfh,4080.0,USD,NSA,2026-12-16
+2024-10-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2790.0,USD,NSA,2026-12-16
+2025-01-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2900.0,USD,NSA,2026-12-16
+2025-04-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2850.0,USD,NSA,2026-12-16
+2025-07-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2750.0,USD,NSA,2026-12-16
+2025-10-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2710.0,USD,NSA,2026-12-16
+2026-01-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2730.0,USD,NSA,2026-12-16
+2026-07-01,Q,county,"Yuba County, CA",CAR,car_hai_monthly_payment_piti_sfh,2910.0,USD,NSA,2026-12-16
+2023-10-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Alameda County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Amador County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Butte County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Calaveras County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,state,California,CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,state,California,CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,state,California,CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,state,California,CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,state,California,CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,state,California,CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,state,California,CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,state,California,CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,state,California,CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,state,California,CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,state,California,CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,state,California,CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Contra Costa County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Del Norte County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"El Dorado County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Fresno County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,42.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,44.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,43.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Glenn County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Humboldt County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Imperial County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,metro,Inland Empire (C.A.R. region),CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Kern County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,41.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,42.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Kings County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Lake County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,49.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,51.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,52.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,52.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,50.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,56.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,46.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,52.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,57.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,61.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,49.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Lassen County, CA",CAR,car_hai_sfh,61.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Los Angeles County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,metro,Los Angeles Metro Area (C.A.R. 5-county),CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Madera County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Marin County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Mariposa County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Mendocino County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Merced County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,5.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,4.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,5.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,7.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,6.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,5.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,8.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,7.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,6.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,6.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Mono County, CA",CAR,car_hai_sfh,8.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,8.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,8.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Monterey County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Napa County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Nevada County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Orange County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Placer County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,45.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Plumas County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Riverside County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Sacramento County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Benito County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Bernardino County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Diego County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,metro,San Francisco Bay Area (C.A.R. region),CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Francisco County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Joaquin County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,8.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Luis Obispo County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"San Mateo County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,11.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,9.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,9.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,10.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Barbara County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Clara County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Santa Cruz County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,41.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,41.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Shasta County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Siskiyou County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Solano County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,16.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,18.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,17.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,21.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Sonoma County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Stanislaus County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Sutter County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,42.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,41.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Tehama County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,34.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,44.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Trinity County, CA",CAR,car_hai_sfh,43.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,41.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Tulare County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,31.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,43.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,43.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Tuolumne County, CA",CAR,car_hai_sfh,42.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"United States County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"United States County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"United States County, CA",CAR,car_hai_sfh,33.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"United States County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"United States County, CA",CAR,car_hai_sfh,36.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"United States County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"United States County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"United States County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"United States County, CA",CAR,car_hai_sfh,42.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"United States County, CA",CAR,car_hai_sfh,44.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"United States County, CA",CAR,car_hai_sfh,40.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"United States County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,15.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,12.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,13.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,14.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,20.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Ventura County, CA",CAR,car_hai_sfh,19.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,23.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,22.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,28.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,30.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,32.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Yolo County, CA",CAR,car_hai_sfh,29.0,percent of households,NSA,2026-12-16
+2023-10-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,24.0,percent of households,NSA,2026-12-16
+2024-01-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2024-04-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2024-07-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2024-10-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,27.0,percent of households,NSA,2026-12-16
+2025-01-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,25.0,percent of households,NSA,2026-12-16
+2025-04-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,26.0,percent of households,NSA,2026-12-16
+2025-07-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2025-10-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,39.0,percent of households,NSA,2026-12-16
+2026-01-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,38.0,percent of households,NSA,2026-12-16
+2026-04-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,37.0,percent of households,NSA,2026-12-16
+2026-07-01,Q,county,"Yuba County, CA",CAR,car_hai_sfh,35.0,percent of households,NSA,2026-12-16

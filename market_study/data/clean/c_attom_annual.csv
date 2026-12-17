@@ -1,0 +1,65 @@
+date,freq,geo_level,geo,source,series,value,units,sa,vintage
+2005-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.46,percent of housing units,NSA,2026-12-16
+2006-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.58,percent of housing units,NSA,2026-12-16
+2007-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,1.03,percent of housing units,NSA,2026-12-16
+2008-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,1.84,percent of housing units,NSA,2026-12-16
+2009-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,2.21,percent of housing units,NSA,2026-12-16
+2010-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,2.23,percent of housing units,NSA,2026-12-16
+2011-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,1.45,percent of housing units,NSA,2026-12-16
+2012-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,1.39,percent of housing units,NSA,2026-12-16
+2013-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,1.04,percent of housing units,NSA,2026-12-16
+2014-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.85,percent of housing units,NSA,2026-12-16
+2015-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.82,percent of housing units,NSA,2026-12-16
+2016-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.7,percent of housing units,NSA,2026-12-16
+2017-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.51,percent of housing units,NSA,2026-12-16
+2018-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.47,percent of housing units,NSA,2026-12-16
+2019-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.36,percent of housing units,NSA,2026-12-16
+2020-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.16,percent of housing units,NSA,2026-12-16
+2021-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.11,percent of housing units,NSA,2026-12-16
+2022-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.23,percent of housing units,NSA,2026-12-16
+2023-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.26,percent of housing units,NSA,2026-12-16
+2024-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.23,percent of housing units,NSA,2026-12-16
+2025-01-01,A,nation,United States,ATTOM,attom_foreclosure_rate_pct_housing_units,0.26,percent of housing units,NSA,2026-12-16
+2009-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,2139005.0,properties,NSA,2026-12-16
+2016-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,478857.0,properties,NSA,2026-12-16
+2017-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,383701.0,properties,NSA,2026-12-16
+2018-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,369170.0,properties,NSA,2026-12-16
+2019-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,335985.0,properties,NSA,2026-12-16
+2020-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,131372.0,properties,NSA,2026-12-16
+2021-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,92346.0,properties,NSA,2026-12-16
+2022-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,248170.0,properties,NSA,2026-12-16
+2023-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,270222.0,properties,NSA,2026-12-16
+2024-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,253306.0,properties,NSA,2026-12-16
+2025-01-01,A,nation,United States,ATTOM,attom_foreclosure_starts,289441.0,properties,NSA,2026-12-16
+2005-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,532833.0,properties,NSA,2026-12-16
+2006-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,717522.0,properties,NSA,2026-12-16
+2007-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1285873.0,properties,NSA,2026-12-16
+2008-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,2330483.0,properties,NSA,2026-12-16
+2009-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,2824674.0,properties,NSA,2026-12-16
+2010-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,2871891.0,properties,NSA,2026-12-16
+2011-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1887777.0,properties,NSA,2026-12-16
+2012-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1836634.0,properties,NSA,2026-12-16
+2013-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1361795.0,properties,NSA,2026-12-16
+2014-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1117426.0,properties,NSA,2026-12-16
+2015-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,1083572.0,properties,NSA,2026-12-16
+2016-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,933045.0,properties,NSA,2026-12-16
+2017-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,676535.0,properties,NSA,2026-12-16
+2018-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,624753.0,properties,NSA,2026-12-16
+2019-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,493066.0,properties,NSA,2026-12-16
+2020-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,214323.0,properties,NSA,2026-12-16
+2021-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,151153.0,properties,NSA,2026-12-16
+2022-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,324237.0,properties,NSA,2026-12-16
+2023-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,357062.0,properties,NSA,2026-12-16
+2024-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,322103.0,properties,NSA,2026-12-16
+2025-01-01,A,nation,United States,ATTOM,attom_properties_with_foreclosure_filings,367460.0,properties,NSA,2026-12-16
+2010-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,1050500.0,properties,NSA,2026-12-16
+2016-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,379437.0,properties,NSA,2026-12-16
+2017-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,291579.0,properties,NSA,2026-12-16
+2018-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,230305.0,properties,NSA,2026-12-16
+2019-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,143955.0,properties,NSA,2026-12-16
+2020-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,50238.0,properties,NSA,2026-12-16
+2021-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,25662.0,properties,NSA,2026-12-16
+2022-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,42854.0,properties,NSA,2026-12-16
+2023-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,42090.0,properties,NSA,2026-12-16
+2024-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,36505.0,properties,NSA,2026-12-16
+2025-01-01,A,nation,United States,ATTOM,attom_reo_completed_foreclosures,46439.0,properties,NSA,2026-12-16

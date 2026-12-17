@@ -1,0 +1,835 @@
+date,freq,geo_level,geo,source,series,value,units,sa,vintage
+2025-11-01,M,nation,United States,NAR,nar_condo_inventory,186000.0,units,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_condo_inventory,166000.0,units,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_condo_inventory,165000.0,units,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_condo_inventory,167000.0,units,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_condo_inventory,185000.0,units,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_condo_inventory,195000.0,units,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_condo_inventory,198000.0,units,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_condo_inventory,200000.0,units,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_condo_inventory,195000.0,units,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_condo_inventory,198000.0,units,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_condo_inventory,195000.0,units,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_condo_inventory,202000.0,units,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_condo_inventory,180000.0,units,NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,265500.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,266600.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,261200.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,260200.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,277500.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,279500.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,287800.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,287000.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,285300.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,279500.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,278500.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,267900.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_condo_median_price,280000.0,USD,NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,428900.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,420000.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,437800.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,398400.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,420700.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,449600.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,462000.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,480400.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,464300.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,449400.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,426700.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,427900.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_condo_median_price,433200.0,USD,NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_condo_median_price,286500.0,USD,NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_condo_median_price,297300.0,USD,NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_condo_median_price,296300.0,USD,NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_condo_median_price,297500.0,USD,NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_condo_median_price,299500.0,USD,NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_condo_median_price,297000.0,USD,NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_condo_median_price,296900.0,USD,NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_condo_median_price,298700.0,USD,NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_condo_median_price,288500.0,USD,NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_condo_median_price,286000.0,USD,NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_condo_median_price,285400.0,USD,NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_condo_median_price,282700.0,USD,NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_condo_median_price,280600.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_condo_median_price,359800.0,USD,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_condo_median_price,361200.0,USD,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_condo_median_price,365000.0,USD,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_condo_median_price,354400.0,USD,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_condo_median_price,368100.0,USD,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_condo_median_price,373900.0,USD,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_condo_median_price,377800.0,USD,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_condo_median_price,382100.0,USD,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_condo_median_price,375000.0,USD,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_condo_median_price,370000.0,USD,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_condo_median_price,362400.0,USD,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_condo_median_price,361000.0,USD,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_condo_median_price,361500.0,USD,NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_condo_median_price,517900.0,USD,NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_condo_median_price,490300.0,USD,NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_condo_median_price,498000.0,USD,NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_condo_median_price,499000.0,USD,NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_condo_median_price,522500.0,USD,NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_condo_median_price,515700.0,USD,NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_condo_median_price,521900.0,USD,NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_condo_median_price,504400.0,USD,NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_condo_median_price,504400.0,USD,NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_condo_median_price,517200.0,USD,NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_condo_median_price,505400.0,USD,NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_condo_median_price,497500.0,USD,NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_condo_median_price,515600.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_condo_months_supply,5.9,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_condo_months_supply,5.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_condo_months_supply,5.2,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_condo_months_supply,5.4,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_condo_months_supply,6.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_condo_months_supply,6.3,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_condo_months_supply,6.4,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_condo_months_supply,6.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_condo_months_supply,6.3,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_condo_months_supply,6.6,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_condo_months_supply,6.7,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_condo_months_supply,7.1,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_condo_months_supply,6.8,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,3000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,3000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_condo_sales_nsa,3000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,8000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,8000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,8000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,8000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,12000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,15000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,10000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,11000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,15000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,16000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,16000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,16000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,16000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,14000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,13000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,13000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_condo_sales_nsa,11000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_condo_sales_nsa,26000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_condo_sales_nsa,32000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_condo_sales_nsa,21000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_condo_sales_nsa,23000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_condo_sales_nsa,31000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_condo_sales_nsa,34000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_condo_sales_nsa,35000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_condo_sales_nsa,38000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_condo_sales_nsa,36000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_condo_sales_nsa,33000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_condo_sales_nsa,30000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_condo_sales_nsa,30000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_condo_sales_nsa,23000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,4000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,5000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,8000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,7000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,6000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_condo_sales_nsa,3000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,60000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,60000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_condo_sales_saar,180000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_condo_sales_saar,180000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_condo_sales_saar,160000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_condo_sales_saar,170000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_condo_sales_saar,160000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_condo_sales_saar,160000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_condo_sales_saar,160000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_condo_sales_saar,150000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_condo_sales_saar,390000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_condo_sales_saar,380000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_condo_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_condo_sales_saar,360000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_condo_sales_saar,350000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_condo_sales_saar,340000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_condo_sales_saar,320000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_condo_sales_saar,80000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_condo_sales_saar,70000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_condo_sales_saar,60000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_condo_sales_saar,50000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_inventory,1440000.0,units,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_inventory,1230000.0,units,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_inventory,1260000.0,units,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_inventory,1320000.0,units,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_inventory,1390000.0,units,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_inventory,1500000.0,units,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_inventory,1570000.0,units,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_inventory,1570000.0,units,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_inventory,1570000.0,units,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_inventory,1570000.0,units,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_inventory,1570000.0,units,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_inventory,1550000.0,units,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_inventory,1500000.0,units,NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_median_price,317100.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_median_price,306400.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_median_price,298100.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_median_price,303900.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_median_price,318600.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_median_price,326900.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_median_price,339600.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_median_price,350100.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_median_price,345000.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_median_price,343100.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_median_price,332300.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_median_price,324400.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_median_price,318200.0,USD,NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_median_price,499800.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_median_price,499900.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_median_price,504000.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_median_price,478000.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_median_price,492800.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_median_price,499400.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_median_price,534900.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_median_price,566000.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_median_price,564400.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_median_price,542100.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_median_price,520700.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_median_price,500900.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_median_price,521000.0,USD,NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_median_price,359700.0,USD,NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_median_price,359400.0,USD,NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_median_price,350900.0,USD,NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_median_price,356600.0,USD,NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_median_price,362400.0,USD,NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_median_price,366900.0,USD,NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_median_price,373800.0,USD,NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_median_price,379200.0,USD,NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_median_price,374100.0,USD,NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_median_price,366300.0,USD,NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_median_price,361400.0,USD,NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_median_price,360700.0,USD,NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_median_price,355400.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_median_price,410000.0,USD,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_median_price,405100.0,USD,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_median_price,395000.0,USD,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_median_price,398000.0,USD,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_median_price,409100.0,USD,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_median_price,417500.0,USD,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_median_price,431200.0,USD,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_median_price,442800.0,USD,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_median_price,436400.0,USD,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_median_price,427700.0,USD,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_median_price,418200.0,USD,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_median_price,413900.0,USD,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_median_price,409400.0,USD,NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_median_price,614900.0,USD,NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_median_price,598300.0,USD,NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_median_price,585600.0,USD,NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_median_price,597200.0,USD,NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_median_price,609100.0,USD,NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_median_price,618400.0,USD,NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_median_price,628600.0,USD,NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_median_price,629100.0,USD,NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_median_price,620300.0,USD,NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_median_price,619300.0,USD,NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_median_price,611900.0,USD,NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_median_price,618400.0,USD,NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_median_price,607600.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_months_supply,4.2,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_months_supply,3.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_months_supply,3.8,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_months_supply,3.8,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_months_supply,4.2,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_months_supply,4.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_months_supply,4.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_months_supply,4.6,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_months_supply,4.6,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_months_supply,4.8,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_months_supply,4.7,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_months_supply,5.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_months_supply,5.2,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-10-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,81.7,index (2001=100),NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,60.0,index (2001=100),NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,43.3,index (2001=100),NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,52.8,index (2001=100),NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,76.9,index (2001=100),NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,87.1,index (2001=100),NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,92.5,index (2001=100),NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,94.7,index (2001=100),NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,92.7,index (2001=100),NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,74.5,index (2001=100),NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,71.1,index (2001=100),NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,59.0,index (2001=100),NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_nsa,70.4,index (2001=100),NSA,2026-12-16
+2025-10-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,72.8,index (2001=100),NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,52.4,index (2001=100),NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,33.5,index (2001=100),NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,40.8,index (2001=100),NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,47.2,index (2001=100),NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,69.4,index (2001=100),NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,70.0,index (2001=100),NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,91.7,index (2001=100),NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,91.8,index (2001=100),NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,70.2,index (2001=100),NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,62.7,index (2001=100),NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,49.2,index (2001=100),NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_nsa,64.1,index (2001=100),NSA,2026-12-16
+2025-10-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,84.9,index (2001=100),NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,70.8,index (2001=100),NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,61.6,index (2001=100),NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,70.8,index (2001=100),NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,78.5,index (2001=100),NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,120.8,index (2001=100),NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,108.7,index (2001=100),NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,100.8,index (2001=100),NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,106.8,index (2001=100),NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,94.4,index (2001=100),NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,87.7,index (2001=100),NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,69.2,index (2001=100),NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_nsa,68.4,index (2001=100),NSA,2026-12-16
+2025-10-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,75.6,index (2001=100),NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,59.7,index (2001=100),NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,46.9,index (2001=100),NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,56.2,index (2001=100),NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,67.4,index (2001=100),NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,91.5,index (2001=100),NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,88.5,index (2001=100),NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,89.3,index (2001=100),NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,90.6,index (2001=100),NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,77.1,index (2001=100),NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,72.4,index (2001=100),NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,58.9,index (2001=100),NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_pending_home_sales_index_nsa,62.7,index (2001=100),NSA,2026-12-16
+2025-10-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,56.8,index (2001=100),NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,47.8,index (2001=100),NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,37.8,index (2001=100),NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,48.8,index (2001=100),NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,55.6,index (2001=100),NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,67.4,index (2001=100),NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,66.9,index (2001=100),NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,63.7,index (2001=100),NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,62.0,index (2001=100),NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,58.0,index (2001=100),NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,57.1,index (2001=100),NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,50.2,index (2001=100),NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_nsa,44.6,index (2001=100),NSA,2026-12-16
+2025-10-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,76.2,index (2001=100),SA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,77.4,index (2001=100),SA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,67.6,index (2001=100),SA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,71.0,index (2001=100),SA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,74.9,index (2001=100),SA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,73.9,index (2001=100),SA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,75.0,index (2001=100),SA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,81.0,index (2001=100),SA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,73.8,index (2001=100),SA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,73.3,index (2001=100),SA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,72.0,index (2001=100),SA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,67.3,index (2001=100),SA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_pending_home_sales_index_sa,65.5,index (2001=100),SA,2026-12-16
+2025-10-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,65.8,index (2001=100),SA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,66.4,index (2001=100),SA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,61.7,index (2001=100),SA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,57.8,index (2001=100),SA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,56.3,index (2001=100),SA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,58.8,index (2001=100),SA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,62.2,index (2001=100),SA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,67.6,index (2001=100),SA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,65.8,index (2001=100),SA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,64.3,index (2001=100),SA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,61.6,index (2001=100),SA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,59.0,index (2001=100),SA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_pending_home_sales_index_sa,58.5,index (2001=100),SA,2026-12-16
+2025-10-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,91.6,index (2001=100),SA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,92.1,index (2001=100),SA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,89.3,index (2001=100),SA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,85.2,index (2001=100),SA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,88.2,index (2001=100),SA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,91.8,index (2001=100),SA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,89.9,index (2001=100),SA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,90.1,index (2001=100),SA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,86.9,index (2001=100),SA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,84.3,index (2001=100),SA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,86.3,index (2001=100),SA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,79.5,index (2001=100),SA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_pending_home_sales_index_sa,74.5,index (2001=100),SA,2026-12-16
+2025-10-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,75.6,index (2001=100),SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,77.2,index (2001=100),SA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,71.5,index (2001=100),SA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,70.8,index (2001=100),SA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,72.6,index (2001=100),SA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,73.8,index (2001=100),SA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,74.0,index (2001=100),SA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,76.6,index (2001=100),SA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,72.9,index (2001=100),SA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,71.0,index (2001=100),SA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,71.2,index (2001=100),SA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,66.1,index (2001=100),SA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_pending_home_sales_index_sa,63.0,index (2001=100),SA,2026-12-16
+2025-10-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,57.5,index (2001=100),SA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,62.1,index (2001=100),SA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,55.5,index (2001=100),SA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,57.9,index (2001=100),SA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,58.4,index (2001=100),SA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,56.9,index (2001=100),SA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,57.1,index (2001=100),SA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,57.6,index (2001=100),SA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,55.3,index (2001=100),SA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,52.7,index (2001=100),SA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,54.3,index (2001=100),SA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,49.2,index (2001=100),SA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_pending_home_sales_index_sa,45.8,index (2001=100),SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_avg_offers,2.2,offers,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_avg_offers,2.0,offers,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_avg_offers,2.1,offers,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_cash_share,27.0,percent of sales,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_cash_share,29.0,percent of sales,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_cash_share,30.0,percent of sales,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_contracts_terminated_share,6.0,percent of contracts,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_contracts_terminated_share,7.0,percent of contracts,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_contracts_terminated_share,6.0,percent of contracts,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_distressed_share,2.0,percent of sales,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_distressed_share,2.0,percent of sales,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_distressed_share,3.0,percent of sales,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_first_time_buyer_share,30.0,percent of sales,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_first_time_buyer_share,29.0,percent of sales,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_first_time_buyer_share,31.0,percent of sales,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_median_days_to_close,30.0,days,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_median_days_to_close,30.0,days,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_median_days_to_close,30.0,days,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_median_dom,36.0,days,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_median_dom,35.0,days,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_median_dom,39.0,days,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_non_primary_share,18.0,percent of sales,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_non_primary_share,20.0,percent of sales,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_non_primary_share,17.0,percent of sales,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_rci_sold_above_list_share,18.0,percent of properties,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_rci_sold_above_list_share,11.0,percent of properties,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_rci_sold_above_list_share,14.0,percent of properties,NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,72000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,77000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,49000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,55000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,70000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,80000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,95000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,107000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,101000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,89000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,82000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,78000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_sales_nsa,65000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,38000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,44000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,29000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,25000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,31000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,34000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,41000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,51000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,53000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,48000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,43000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,42000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_sales_nsa,36000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_sales_nsa,132000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_sales_nsa,163000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_sales_nsa,108000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_sales_nsa,128000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_sales_nsa,161000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_sales_nsa,173000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_sales_nsa,185000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_sales_nsa,192000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_sales_nsa,179000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_sales_nsa,160000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_sales_nsa,154000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_sales_nsa,139000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_sales_nsa,118000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sales_nsa,295000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sales_nsa,346000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sales_nsa,228000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sales_nsa,259000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sales_nsa,329000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sales_nsa,356000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sales_nsa,391000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sales_nsa,424000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sales_nsa,401000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sales_nsa,358000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sales_nsa,340000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sales_nsa,314000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sales_nsa,262000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_sales_nsa,53000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_sales_nsa,62000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_sales_nsa,42000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_sales_nsa,51000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_sales_nsa,67000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_sales_nsa,69000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_sales_nsa,70000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_sales_nsa,74000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_sales_nsa,68000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_sales_nsa,61000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_sales_nsa,61000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_sales_nsa,55000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_sales_nsa,43000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_sales_saar,970000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_sales_saar,990000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_sales_saar,930000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_sales_saar,960000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_sales_saar,930000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_sales_saar,940000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_sales_saar,1010000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_sales_saar,990000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_sales_saar,970000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_sales_saar,930000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_sales_saar,930000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_sales_saar,890000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_sales_saar,860000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_sales_saar,500000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_sales_saar,510000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_sales_saar,500000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_sales_saar,470000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_sales_saar,450000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_sales_saar,450000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_sales_saar,470000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_sales_saar,490000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_sales_saar,500000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_sales_saar,480000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_sales_saar,470000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_sales_saar,470000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_sales_saar,450000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_sales_saar,1870000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_sales_saar,1990000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_sales_saar,1860000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_sales_saar,1920000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_sales_saar,1860000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_sales_saar,1900000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_sales_saar,1960000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_sales_saar,1920000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_sales_saar,1870000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_sales_saar,1810000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_sales_saar,1850000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_sales_saar,1720000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_sales_saar,1590000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sales_saar,4090000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sales_saar,4270000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sales_saar,4020000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sales_saar,4130000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sales_saar,4010000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sales_saar,4040000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sales_saar,4190000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sales_saar,4130000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sales_saar,4060000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sales_saar,3930000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sales_saar,3970000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sales_saar,3720000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sales_saar,3490000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_sales_saar,750000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_sales_saar,780000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_sales_saar,730000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_sales_saar,780000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_sales_saar,770000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_sales_saar,750000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_sales_saar,750000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_sales_saar,730000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_sales_saar,720000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_sales_saar,710000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_sales_saar,720000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_sales_saar,640000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_sales_saar,590000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_inventory,1250000.0,units,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_inventory,1060000.0,units,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_inventory,1090000.0,units,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_inventory,1150000.0,units,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_inventory,1200000.0,units,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_inventory,1300000.0,units,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_inventory,1370000.0,units,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_inventory,1370000.0,units,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_inventory,1370000.0,units,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_inventory,1370000.0,units,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_inventory,1370000.0,units,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_inventory,1350000.0,units,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_inventory,1320000.0,units,NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,319900.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,308900.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,300200.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,306300.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,320900.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,329600.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,342900.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,353500.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,348300.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,346700.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,335400.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,327700.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_sf_median_price,320500.0,USD,NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,513000.0,USD,NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,516600.0,USD,NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,516600.0,USD,NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,494300.0,USD,NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,508400.0,USD,NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,510200.0,USD,NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,547700.0,USD,NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,582700.0,USD,NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,583500.0,USD,NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,560700.0,USD,NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,537200.0,USD,NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,513700.0,USD,NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_sf_median_price,537200.0,USD,NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_sf_median_price,366900.0,USD,NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_sf_median_price,365400.0,USD,NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_sf_median_price,356800.0,USD,NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_sf_median_price,362400.0,USD,NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_sf_median_price,368300.0,USD,NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_sf_median_price,373700.0,USD,NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_sf_median_price,381100.0,USD,NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_sf_median_price,387100.0,USD,NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_sf_median_price,382700.0,USD,NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_sf_median_price,374000.0,USD,NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_sf_median_price,368600.0,USD,NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_sf_median_price,368700.0,USD,NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_sf_median_price,363200.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_median_price,415100.0,USD,NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_median_price,409500.0,USD,NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_median_price,398200.0,USD,NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_median_price,402300.0,USD,NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_median_price,413300.0,USD,NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_median_price,421900.0,USD,NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_median_price,436400.0,USD,NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_median_price,448800.0,USD,NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_median_price,442500.0,USD,NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_median_price,433600.0,USD,NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_median_price,423600.0,USD,NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_median_price,419200.0,USD,NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_median_price,414200.0,USD,NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_sf_median_price,626300.0,USD,NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_sf_median_price,608100.0,USD,NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_sf_median_price,594900.0,USD,NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_sf_median_price,606900.0,USD,NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_sf_median_price,619200.0,USD,NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_sf_median_price,628900.0,USD,NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_sf_median_price,639500.0,USD,NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_sf_median_price,642300.0,USD,NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_sf_median_price,632700.0,USD,NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_sf_median_price,630500.0,USD,NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_sf_median_price,623300.0,USD,NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_sf_median_price,630900.0,USD,NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_sf_median_price,616100.0,USD,NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_months_supply,4.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_months_supply,3.3,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_months_supply,3.6,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_months_supply,3.7,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_months_supply,4.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_months_supply,4.3,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_months_supply,4.3,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_months_supply,4.4,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_months_supply,4.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_months_supply,4.6,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_months_supply,4.5,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_months_supply,4.8,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_months_supply,5.0,months (NSA inventory / SAAR sales),NSA,2026-12-16
+2025-10-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.2,months (SA inventory / SA sales),SA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.0,months (SA inventory / SA sales),SA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.2,months (SA inventory / SA sales),SA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.2,months (SA inventory / SA sales),SA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.3,months (SA inventory / SA sales),SA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.5,months (SA inventory / SA sales),SA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.6,months (SA inventory / SA sales),SA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_months_supply_sa,4.9,months (SA inventory / SA sales),SA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_months_supply_sa,5.2,months (SA inventory / SA sales),SA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,68000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,73000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,46000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,52000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,66000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,75000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,90000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,101000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,96000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,84000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,78000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,74000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_sf_sales_nsa,62000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,32000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,36000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,25000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,21000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,26000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,28000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,34000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,43000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,45000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,40000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,36000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,35000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_sf_sales_nsa,30000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,120000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,148000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,98000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,117000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,146000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,157000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,169000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,176000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,163000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,146000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,141000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,126000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_sf_sales_nsa,107000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_sales_nsa,269000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_sales_nsa,314000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_sales_nsa,207000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_sales_nsa,236000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_sales_nsa,298000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_sales_nsa,322000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_sales_nsa,356000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_sales_nsa,386000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_sales_nsa,365000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_sales_nsa,325000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_sales_nsa,310000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_sales_nsa,284000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_sales_nsa,239000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,49000.0,"units, monthly NSA",NSA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,57000.0,"units, monthly NSA",NSA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,38000.0,"units, monthly NSA",NSA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,46000.0,"units, monthly NSA",NSA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,60000.0,"units, monthly NSA",NSA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,62000.0,"units, monthly NSA",NSA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,63000.0,"units, monthly NSA",NSA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,66000.0,"units, monthly NSA",NSA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,61000.0,"units, monthly NSA",NSA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,55000.0,"units, monthly NSA",NSA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,55000.0,"units, monthly NSA",NSA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,49000.0,"units, monthly NSA",NSA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_sf_sales_nsa,40000.0,"units, monthly NSA",NSA,2026-12-16
+2025-11-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,920000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,930000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,880000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,910000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,880000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,890000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,950000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,940000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,920000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,880000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,880000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,840000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Midwest (Census region),NAR,nar_sf_sales_saar,810000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,420000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,430000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,420000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,390000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,370000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,400000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,410000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,420000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,400000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,400000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,400000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,Northeast (Census region),NAR,nar_sf_sales_saar,380000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1700000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1810000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1680000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1750000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1700000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1730000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1790000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1750000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1700000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1650000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1690000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1560000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,South (Census region),NAR,nar_sf_sales_saar,1440000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,nation,United States,NAR,nar_sf_sales_saar,3720000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,nation,United States,NAR,nar_sf_sales_saar,3880000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,nation,United States,NAR,nar_sf_sales_saar,3640000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,nation,United States,NAR,nar_sf_sales_saar,3760000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,nation,United States,NAR,nar_sf_sales_saar,3640000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,nation,United States,NAR,nar_sf_sales_saar,3670000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,nation,United States,NAR,nar_sf_sales_saar,3820000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,nation,United States,NAR,nar_sf_sales_saar,3760000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,nation,United States,NAR,nar_sf_sales_saar,3690000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,nation,United States,NAR,nar_sf_sales_saar,3570000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,nation,United States,NAR,nar_sf_sales_saar,3620000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,nation,United States,NAR,nar_sf_sales_saar,3380000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,nation,United States,NAR,nar_sf_sales_saar,3170000.0,"units, SAAR",SA,2026-12-16
+2025-11-01,M,region,West (Census region),NAR,nar_sf_sales_saar,680000.0,"units, SAAR",SA,2026-12-16
+2025-12-01,M,region,West (Census region),NAR,nar_sf_sales_saar,710000.0,"units, SAAR",SA,2026-12-16
+2026-01-01,M,region,West (Census region),NAR,nar_sf_sales_saar,660000.0,"units, SAAR",SA,2026-12-16
+2026-02-01,M,region,West (Census region),NAR,nar_sf_sales_saar,710000.0,"units, SAAR",SA,2026-12-16
+2026-03-01,M,region,West (Census region),NAR,nar_sf_sales_saar,690000.0,"units, SAAR",SA,2026-12-16
+2026-04-01,M,region,West (Census region),NAR,nar_sf_sales_saar,680000.0,"units, SAAR",SA,2026-12-16
+2026-05-01,M,region,West (Census region),NAR,nar_sf_sales_saar,680000.0,"units, SAAR",SA,2026-12-16
+2026-06-01,M,region,West (Census region),NAR,nar_sf_sales_saar,660000.0,"units, SAAR",SA,2026-12-16
+2026-07-01,M,region,West (Census region),NAR,nar_sf_sales_saar,650000.0,"units, SAAR",SA,2026-12-16
+2026-08-01,M,region,West (Census region),NAR,nar_sf_sales_saar,640000.0,"units, SAAR",SA,2026-12-16
+2026-09-01,M,region,West (Census region),NAR,nar_sf_sales_saar,650000.0,"units, SAAR",SA,2026-12-16
+2026-10-01,M,region,West (Census region),NAR,nar_sf_sales_saar,580000.0,"units, SAAR",SA,2026-12-16
+2026-11-01,M,region,West (Census region),NAR,nar_sf_sales_saar,540000.0,"units, SAAR",SA,2026-12-16

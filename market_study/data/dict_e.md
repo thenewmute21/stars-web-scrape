@@ -1,0 +1,33 @@
+# Data dictionary: prefix `e` (C.A.R. historical spreadsheets)
+
+Pull date 2026-12-17 (vintage column = run date). Script: `code/01e_pull_car_history.py`. Output: `data/clean/e_car_history.parquet` (+ `.csv`), long format per `code/CONVENTIONS.md`, `source="CAR"`.
+Raw files: `data/raw/car/history/` (20 files, from the carorg.sharepoint.com share links on the saved C.A.R. pages; `_manifest.json` maps each share link to its file).
+Series names and geo labels match `c_car_monthly` / `c_car_hai_quarterly`, so the two can be stacked or compared.
+
+Methodology pages: https://www.car.org/marketdata/data/housingdata (monthly sales and price statistics), https://www.car.org/marketdata/data/countysalesactivity, https://www.car.org/marketdata/data/haimethodology (HAI).
+
+## Sources inside the files (and which wins on overlap)
+1. **Historical workbooks** (win on any overlap): MedianPrices / MedianTimeonMarket / UnsoldInventoryIndex / PercentChangeofSales ...ExistingDetachedHomesHistoricalData.xlsx (monthly, Jan 1990 to Oct 2026, 54 counties + CA + C.A.R. regions + a statewide "Condo" column); Historical Housing Affordability Index.xlsx (monthly 1991 to 2005, quarterly 2006Q1 to 2026Q3).
+2. **Chart workbooks embedded in C.A.R. decks**: Monthly Housing Market Outlook.pptx (October 2026 edition) and Traditional HAI Presentation.pptx (Q3 2026). These are the data behind C.A.R.'s own charts, read from the `ppt/embeddings/*.xlsx` inside the downloaded pptx. They supply statewide SAAR sales (2000+), sale-to-list ratio and $/sq ft (2007+), price reductions (2010+), share sold above asking, pending sales and active listings, CA UII and time on market for 1988 to 1989, and the CA and US annual HAI for 1984 to 2015.
+3. **Chart cache in 2026-10-07 REimagine Forecast.pptx** (chart "California Existing SFR Home Sales"): statewide SAAR for Jan 1979 to Aug 2026. Used only where 1 and 2 have no value, i.e. 1979 to 1999.
+4. **Current-month snapshot workbooks**: County Sales & Price Statistics (Public).xlsx (Oct 2026, Sep 2026 and Oct 2025 by county and region, SFH and condo) and Traditional HAI (without pmt & income sheets).xlsx (Q3 2026, Q2 2026 and Q3 2025). They supply the county-level sale-to-list ratio, $/sq ft and condo series, which exist only for these 3 months.
+
+The cross-file checks are in `data/raw/_logs/e_internal_consistency.csv`. Where the same point appears in two files, the snapshot and historical workbooks agree exactly. The decks differ in places, because they are older vintages or rounded.
+
+## Definitions (as C.A.R. uses them)
+- **Universe:** existing single-family **detached** homes (`_sfh`) and existing condos/townhomes (`_condo`). C.A.R. surveys more than 90 local REALTOR® associations and MLSs (about 90% of transactions). History is revised: the historical workbooks hold C.A.R.'s *current* revised history, while `c_` holds values as first printed in releases.
+- `car_median_price_sfh` / `_condo` (USD, NSA): median sold (closed-escrow) price. It is not quality-adjusted, so it moves with the mix of homes sold.
+- `car_median_time_on_market_sfh` / `_condo` (days, NSA): median days on market of homes sold in the month. Header note: OC was refined to avoid double counting, with history revised back to 1999 only.
+- `car_unsold_inventory_index_sfh` / `_condo` (months, NSA): UII = the number of months it would take to sell the current supply of homes on the market at the current rate of sales (C.A.R.'s months' supply; the exact formula, e.g. the day-count adjustment, is not printed in the workbook). The workbook notes many local revisions (LA history to 1990, OC refined from Jan 2011, Riverside from 1997, San Bernardino from 1998, Sacramento switching to total actives in Aug 2007, and several North Bay counties reporting only "new" listings Apr 2004 to Aug 2007).
+- `car_sales_saar_sfh` (units, SAAR, SA): statewide closed sales of existing SFH, seasonally adjusted and annualized. Statewide only; C.A.R. publishes no county sales levels.
+- `car_sales_pct_chg_mom_sfh`, `car_sales_pct_chg_yoy_sfh` (percent): month-over-month and year-over-year % change in closed sales. The California row is computed on the SAAR (`sa=SA`); counties and regions use raw counts (`sa=NSA`). Stored as percent (x100 of the workbook fraction), same as `c_`.
+- `car_sales_pct_chg_*_condo`: statewide condo sales % change (MoM from May 2014, YoY from Apr 2015), plus Oct 2026 by county from the snapshot.
+- `car_hai_sfh` (percent of households, NSA): Traditional HAI = share of households whose income is at least the minimum needed to buy the median-priced existing SFH. It assumes 20% down, the effective composite 30-yr rate, and PITI no more than 30% of income. freq M for 1991 to 2005 and Q for 2006Q1+ (quarter-start dates), all counties; freq A for 1984 to 2015 (CA and United States only, annual values from the HAI deck). C.A.R. labels the combined Mariposa/Tuolumne column `Mariposa/Tuolumne Counties, CA (C.A.R. combined)`.
+- `car_hai_median_price_*`, `car_hai_monthly_payment_piti_*`, `car_hai_min_qualifying_income_*` (USD): HAI inputs for Q3 2026 only.
+- `car_sale_to_list_ratio_sfh` / `_condo` (percent): median of sold price / list price (deck: "Sales to List Ratio of Existing Single-Family Homes"). CA monthly from 2007; counties and regions for 3 months only. The `c_` dictionary describes the release-text version as relative to the *original* list price; the workbook does not say which list price it uses.
+- `car_median_price_per_sqft_sfh` / `_condo` (USD per sq ft): median price per square foot of living area.
+- `car_share_sold_above_asking_sfh` (percent of sales): share of closed SFH sales with sold price above asking price, CA, 2017+.
+- `car_share_listings_price_reduced_sfh` (percent of active listings) and `car_median_price_reduction_pct_sfh` (percent of list price): deck slide "Reduced-price listings": the share of SFH listings with a reduced price, and the median reduction amount. CA, 2010+.
+- `car_active_listings_sfh` (listings, NSA): statewide active listings of existing SFH, 2018+.
+- `car_pending_sales_sfh` / `_condo` (units, NSA) and `car_pending_sales_pct_chg_yoy_*`: statewide pending (under-contract) sales, 2017+. Recent values are fractional, which suggests C.A.R. estimates or scales them.
+- **Regions (`geo_level=metro`)**: C.A.R. aggregates, not CBSAs. "Southern California (C.A.R. region)" (SoCal column), "Los Angeles Metro Area (C.A.R. 5-county)" (LA, OC, Riverside, San Bernardino, Ventura), "Inland Empire" (Riverside + San Bernardino), "San Francisco Bay Area" (9 counties), Central Coast, Central Valley, Far North.

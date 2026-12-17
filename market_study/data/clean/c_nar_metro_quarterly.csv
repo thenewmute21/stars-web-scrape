@@ -1,0 +1,31 @@
+date,freq,geo_level,geo,source,series,value,units,sa,vintage
+2025-07-01,Q,metro,"Anaheim-Santa Ana-Irvine, CA",NAR,nar_metro_median_price_sf,1400000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,"Anaheim-Santa Ana-Irvine, CA",NAR,nar_metro_median_price_sf,1396500.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,"Anaheim-Santa Ana-Irvine, CA",NAR,nar_metro_median_price_sf,1442900.0,USD,NSA,2026-12-16
+2026-04-01,Q,metro,"Anaheim-Santa Ana-Irvine, CA",NAR,nar_metro_median_price_sf,1485000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,"Anaheim-Santa Ana-Irvine, CA",NAR,nar_metro_median_price_sf,1470000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,"Los Angeles-Long Beach-Glendale, CA",NAR,nar_metro_median_price_sf,954100.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,"Los Angeles-Long Beach-Glendale, CA",NAR,nar_metro_median_price_sf,939700.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,"Los Angeles-Long Beach-Glendale, CA",NAR,nar_metro_median_price_sf,858500.0,USD,NSA,2026-12-16
+2026-04-01,Q,metro,"Los Angeles-Long Beach-Glendale, CA",NAR,nar_metro_median_price_sf,879900.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,"Los Angeles-Long Beach-Glendale, CA",NAR,nar_metro_median_price_sf,958500.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,"Oxnard-Thousand Oaks-Ventura, CA",NAR,nar_metro_median_price_sf,935700.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,"Oxnard-Thousand Oaks-Ventura, CA",NAR,nar_metro_median_price_sf,936700.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,"Oxnard-Thousand Oaks-Ventura, CA",NAR,nar_metro_median_price_sf,944200.0,USD,NSA,2026-12-16
+2026-04-01,Q,metro,"Oxnard-Thousand Oaks-Ventura, CA",NAR,nar_metro_median_price_sf,961800.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,"Oxnard-Thousand Oaks-Ventura, CA",NAR,nar_metro_median_price_sf,940000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,"Riverside-San Bernardino-Ontario, CA",NAR,nar_metro_median_price_sf,595000.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,"Riverside-San Bernardino-Ontario, CA",NAR,nar_metro_median_price_sf,595000.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,"Riverside-San Bernardino-Ontario, CA",NAR,nar_metro_median_price_sf,599900.0,USD,NSA,2026-12-16
+2026-04-01,Q,metro,"Riverside-San Bernardino-Ontario, CA",NAR,nar_metro_median_price_sf,605000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,"Riverside-San Bernardino-Ontario, CA",NAR,nar_metro_median_price_sf,600000.0,USD,NSA,2026-12-16
+2025-07-01,Q,metro,"San Diego-Carlsbad, CA",NAR,nar_metro_median_price_sf,1009500.0,USD,NSA,2026-12-16
+2025-10-01,Q,metro,"San Diego-Carlsbad, CA",NAR,nar_metro_median_price_sf,994000.0,USD,NSA,2026-12-16
+2026-01-01,Q,metro,"San Diego-Carlsbad, CA",NAR,nar_metro_median_price_sf,1050000.0,USD,NSA,2026-12-16
+2026-04-01,Q,metro,"San Diego-Carlsbad, CA",NAR,nar_metro_median_price_sf,1075000.0,USD,NSA,2026-12-16
+2026-07-01,Q,metro,"San Diego-Carlsbad, CA",NAR,nar_metro_median_price_sf,1075000.0,USD,NSA,2026-12-16
+2025-07-01,Q,nation,United States,NAR,nar_metro_median_price_sf,425800.0,USD,NSA,2026-12-16
+2025-10-01,Q,nation,United States,NAR,nar_metro_median_price_sf,414900.0,USD,NSA,2026-12-16
+2026-01-01,Q,nation,United States,NAR,nar_metro_median_price_sf,404600.0,USD,NSA,2026-12-16
+2026-04-01,Q,nation,United States,NAR,nar_metro_median_price_sf,435700.0,USD,NSA,2026-12-16
+2026-07-01,Q,nation,United States,NAR,nar_metro_median_price_sf,432900.0,USD,NSA,2026-12-16
