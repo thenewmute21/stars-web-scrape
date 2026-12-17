@@ -101,7 +101,7 @@ s.addText([
   { text: "What it is: ", options: { bold: true } },
   { text: "the weakest seller's market since about 2012. Existing-home sales (3.49M SAAR in Nov) are the lowest since Jul 2010. Buyers are down about 40% vs 2017–19 while listings are flat; rate lock-in keeps supply tight.", options: { breakLine: true } },
   { text: "Outlook: ", options: { bold: true } },
-  { text: "Base 55% / Bear 30% / Bull 15%. No scenario returns to 2008-style inventory or distress; the Bear risk is a job-loss shock." },
+  { text: "Base 50% / Bear 35% / Bull 15%. No scenario returns to 2008-style inventory or distress; the Bear risk is a job-loss shock (SoCal prices about −8% by 2028)." },
 ], { x: 0.5, y: 3.6, w: 12.3, h: 2.9, fontSize: 16, color: C.text1, paraSpaceAfter: 10, isTextBox: true, valign: "top" });
 source(s, "Sources: Redfin, C.A.R., NY Fed, S&P CoreLogic Case-Shiller, Shiller; study calculations. Forecast = estimate.");
 
@@ -264,18 +264,18 @@ source(s, "Source: CRMLS aggregates via agency IDX gateway; closings Jul–Nov 2
 pres.addSection({ title: "Outlook" });
 s = add("CONTENT", "Outlook", "Base case: a slow, flat 2027; the real risk is a job-loss shock, not a 2008 replay",
   "Ensemble of SARIMAX, damped ETS, structural (lock-in, payment-to-income, unemployment) and historical analogs; 80% intervals from rolling-origin backtests (2016-2024 origins). Probabilities from backtest dispersion and current leading indicators (4 bearish, 1 bullish). ESTIMATES.");
-s.addChart(pres.charts.DOUGHNUT, [{ name: "Probability", labels: ["Base", "Bear", "Bull"], values: [55, 30, 15] }],
+s.addChart(pres.charts.DOUGHNUT, [{ name: "Probability", labels: ["Base", "Bear", "Bull"], values: [50, 35, 15] }],
   { x: 0.5, y: 1.4, w: 4.2, h: 4.8, chartColors: [HEX.accent1, HEX.accent2, HEX.accent3], showPercent: true, showLegend: true, legendPos: "b", holeSize: 55,
     dataLabelColor: "FFFFFF", dataLabelFontSize: 14, dataLabelFontFace: "+mn-lt", legendFontFace: "+mn-lt", legendFontSize: 13 });
 const hdr = (t) => ({ text: t, options: { bold: true, fill: { color: HEX.lt2 } } });
 s.addTable([
-  [hdr("Base case (55%)"), hdr("2027"), hdr("2028")],
-  ["US existing sales (Redfin count)", "3.19M (2.94–3.45M)", "3.29M (2.47–3.79M)"],
+  [hdr("Base case (50%)"), hdr("2027"), hdr("2028")],
+  ["US existing sales (NAR basis)", "3.68M (3.42–4.00M)", "3.82M (2.92–4.43M)"],
   ["US months' supply", "4.5 (4.0–5.3)", "4.4 (2.8–6.4)"],
-  ["US median price", "$386k ($372–403k)", "$389k ($362–425k)"],
+  ["US median price", "$386k ($373–405k)", "$391k ($367–429k)"],
   ["30-yr mortgage rate", "7.0% (6.4–7.7)", "6.6% (5.6–7.9)"],
-  ["SoCal median SFH price", "$877k ($844–922k)", "$888k ($807k–1.05M)"],
-  ["SoCal months' supply", "4.2 (3.4–5.5)", "4.0 (2.1–6.0)"],
+  ["SoCal median SFH price", "$877k ($846–923k)", "$890k ($816k–1.04M)"],
+  ["SoCal months' supply", "4.2 (3.3–5.5)", "4.0 (2.2–6.2)"],
 ], { x: 5.0, y: 1.4, w: 7.8, colW: [3.2, 2.3, 2.3], fontSize: 14, rowH: 0.45, border: { type: "solid", pt: 0.75, color: "E6E6E6" }, color: HEX.dk1 });
 s.addText([
   { text: "Watch: ", options: { bold: true } },

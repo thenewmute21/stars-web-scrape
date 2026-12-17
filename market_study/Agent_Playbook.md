@@ -40,12 +40,12 @@
 
 **Seller asking "should I wait?"**
 - Inventory is not ballooning, because lock-in keeps supply tight. But buyers are scarce and price-sensitive.
-- Waiting is a bet on rates. Our base case (55%) has rates around 6.7–7.0% through 2027.
+- Waiting is a bet on rates. Our base case (50%) has 30-year rates averaging about 7.0% in 2027 and 6.6% in 2028.
 - Price right from the start: in RSM more than half of actives have cut, and median cuts are about 2.6%.
 
 **Buyer asking "is it going to crash?"**
 - Distress, the ingredient that drove 2008's price collapse, is at about a fifth of 2008 levels or lower.
-- Our Bear case (30%) is a job-loss shock. Even there, modelled SoCal median prices in 2028 are roughly flat in nominal terms: about −1% vs the 2026 average, with an 80% range down to about −10%.
+- Our Bear case (35%) is a job-loss shock. There, modelled SoCal median prices in 2028 are about 8% below the 2026 average, with an 80% range down to about −15%. That is a correction, not a 2008-style collapse (then: 40–60% real declines).
 
 **Luxury listing (>$3M)**
 - Expect about 7 months of supply and about 97% of list. Plan the pricing strategy and marketing timeline accordingly.

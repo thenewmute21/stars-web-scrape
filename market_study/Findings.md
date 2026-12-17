@@ -123,14 +123,17 @@ Under every definition, none of the eight core metrics turns worse today (`robus
 
 ## Outlook 2027–2029 (ESTIMATE; `output/forecast_notes.md`)
 
-| Scenario | Probability | US existing sales, 2027 (Redfin count) | US months' supply, 2027 | US median price, 2028 | SoCal median, 2028 |
-|---|---|---|---|---|---|
-| Base: rates glide to ~6.7% | **55%** | 3.19M (80% PI 2.94–3.45M) | 4.5 (4.0–5.3) | $389k ($362–425k) | $888k ($807k–1.05M) |
-| Bull: rates 6.0% by end-2027 | **15%** | 3.23M | | $391k | $899k |
-| Bear: layoff shock, US unemployment peaks at 6% | **30%** | 3.18M | | $388k | $878k |
+| Scenario | Probability | US existing sales, 2027 (NAR basis) | US months' supply, 2027 | 30-yr rate, 2027 avg | US median price, 2028 | SoCal median SFH, 2028 |
+|---|---|---|---|---|---|---|
+| Base: rates near 7% in 2027, easing to ~6.6% in 2028 | **50%** | 3.68M (80% PI 3.42–4.00M) | 4.5 (4.0–5.3) | 6.95% (6.4–7.7) | $391k ($367–429k) | $890k ($816k–1.04M) |
+| Bull: rates ~6.5% in 2027, lock-in eases | **15%** | 3.80M (3.53–4.13M) | 4.4 | 6.56% | $394k | $908k ($833k p10) |
+| Bear: job-loss shock (US unemployment ~5.8% in 2028, SoCal ~7.3%) | **35%** | 3.48M (3.24–3.79M) | 4.6 | 7.37% | $380k | $817k ($749k p10) |
+
+*NAR basis = Redfin homes-sold count × 1.148, the 13-month overlap ratio. 80% bands under-cover in backtests (65–76%), so read them as roughly 70% intervals. Probabilities: about half of backtest outcomes moved at least half-way to a Bull/Bear deviation; that share is split by leading indicators (4 bearish, 1 bullish).*
 
 - In the base case the Redfin gap stays around 73% through 2027.
-- Real prices slip about 1% a year while nominal prices stay roughly flat to slightly up.
+- Base 2027: US sales −6.7% and nominal prices −1.4%; SoCal sales −0.8%, prices −0.4%. That is more bearish than Redfin, NAR and C.A.R. on 10 of 16 comparisons, because late-2026 pendings are down 14% YoY.
+- The Bear case takes SoCal medians about 8% below the 2026 average ($886k) by 2028, with an 80% low near −15%. That is a real correction, but a fraction of 2006–12's 40–60% real declines.
 - None of the scenarios reaches 2008-style inventory or distress.
 - The main risk is the Bear labour shock, which would turn a buyer strike into forced selling.
 - **Triggers to watch:**
